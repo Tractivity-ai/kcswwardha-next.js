@@ -69,3 +69,42 @@ export const feedbackDocs: Doc[] = [
   { label: 'Parent feedback form', href: dl('feedback/Parrent_Feedback_Form.pdf') },
   { label: 'Student feedback form', href: dl('feedback/Student_Feedback_Form.pdf') },
 ];
+
+/** Documents supplied by the college for the UGC mandatory disclosure, kept in /public/docs/disclosure. */
+const dd = (file: string, label: string): Doc => ({ label, href: `/docs/disclosure/${file}.pdf` });
+export const disclosure = {
+  sgrc: dd('students-grievance-redressal-committee', 'Students Grievance Redressal Committee'),
+  iqac: dd('iqac-committee', 'IQAC members'),
+  icc: dd('internal-complaints-committee', 'Internal Complaints Committee'),
+  library: dd('library-information-2025-26', 'Library information sheet, 2025-26'),
+  fieldwork: dd('fieldwork-agencies-2025-26', 'Fieldwork agencies, 2025-26'),
+  lab: dd('social-work-practical-laboratory-equipment', 'Social work practical laboratory equipment'),
+  barrierFree: dd('barrier-free-facilities', 'Barrier-free building facilities for Divyangjan'),
+  occupancy: dd('occupancy-certificate', 'Occupancy certificate'),
+  workCompletion: dd('work-completion-certificate', 'Work completion certificate'),
+  buildingPlan: dd('building-plan', 'Building plan of the college'),
+  affiliation: dd('university-affiliation-letter', 'University letter continuing affiliation, 15 May 2025'),
+  ugc2f: dd('ugc-2f-listing', 'UGC letter listing the college under Section 2(f)'),
+  society: dd('society-registration', 'Registration of the society'),
+  facultyAch: [
+    dd('faculty-achievements-2025-26', 'Achievements of faculty members, 2025-26'),
+    dd('faculty-achievements-2024-25', 'Achievements of faculty members, 2024-25'),
+    dd('faculty-achievements-2023-24', 'Achievements of faculty members, 2023-24'),
+    dd('faculty-achievements-2022-23', 'Achievements of faculty members, 2022-23'),
+    dd('faculty-achievements-2021-22', 'Achievements of faculty members, 2021-22'),
+  ],
+  programme: [
+    dd('academic-programme-2025-26', 'Academic programme details, 2025-26'),
+    dd('academic-programme-2024-25', 'Academic programme details, 2024-25'),
+    dd('academic-programme-2023-24', 'Academic programme details, 2023-24'),
+    dd('academic-programme-2020-21', 'Academic programme details, 2020-21'),
+  ],
+  students: [
+    dd('student-achievements-2025-26', 'Achievements of students, 2025-26'),
+    dd('student-achievements-2024-25', 'Achievements of students, 2024-25'),
+    dd('student-achievements-2023-24', 'Achievements of students, 2023-24'),
+    dd('student-achievements-2022-23', 'Achievements of students, 2022-23'),
+    dd('student-achievements-2021-22', 'Achievements of students, 2021-22'),
+    dd('student-achievements-2020-21', 'Achievements of students, 2020-21'),
+  ],
+};
