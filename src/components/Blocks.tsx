@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { tc } from '@/lib/tc';
 import Gallery from '@/components/Gallery';
 import photoTour from '@/assets/img/hero-study-tour.jpg';
 import photoGathering from '@/assets/img/hero-gathering.jpg';
@@ -213,7 +214,7 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
           case 'cta':
             return (
               <p key={i} className="pg__cta">
-                <SmartLink className="btn btn--maroon" href={b.href}><span>{b.label}</span></SmartLink>
+                <SmartLink className="btn btn--maroon" href={b.href}><span>{tc(b.label)}</span></SmartLink>
               </p>
             );
           case 'hub':

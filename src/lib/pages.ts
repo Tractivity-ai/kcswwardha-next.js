@@ -8,6 +8,7 @@ import {
 } from './docs';
 import { layout, oldToNew } from './structure.mjs';
 import { APPLY_FORM } from './content';
+import { tc } from './tc';
 
 export type Block =
   | { t: 'p'; text: string }
@@ -21,7 +22,7 @@ export type Block =
   | { t: 'todo'; text: string }
   | { t: 'embed'; href: string; title: string }
   | { t: 'quote'; text: string; by?: string }
-  | { t: 'gallery'; groups: { title: string; text: string; alt: string; images: { src: string; w: number; h: number }[] }[] }
+  | { t: 'gallery'; groups: { title: string; text: string; alt: string; images: { src: string; w: number; h: number; alt?: string }[] }[] }
   | { t: 'people'; items: { photo: 'principal' | 'prakash' | 'vanita' | 'yugant' | 'rani' | 'sonali' | 'rajesh' | 'ravikant'; name: string; role: string }[] }
   | { t: 'cta'; label: string; href: string; external?: boolean }
   | { t: 'hub'; group: string }
@@ -60,7 +61,7 @@ export type Page = {
 /** Content of every page was moved from the old site on this date. Change a page's date when its text changes. */
 export const CONTENT_DATE = '19 November 2026';
 
-export const groups: Record<GroupId, { label: string; sub: string; href: string }> = {
+const groupsRaw: Record<GroupId, { label: string; sub: string; href: string }> = {
   about: { label: 'About', sub: 'College, leadership, governance', href: '/about' },
   academics: { label: 'Academics', sub: 'Programmes, calendar, faculty, library', href: '/academics' },
   admissions: { label: 'Admissions', sub: 'How to apply, fees, prospectus', href: '/admissions' },
@@ -71,6 +72,43 @@ export const groups: Record<GroupId, { label: string; sub: string; href: string 
   info: { label: 'Information corner', sub: 'Notices, news, gallery, RTI', href: '/information/notices' },
   contact: { label: 'Contact', sub: 'Address, phone, map', href: '/contact' },
 };
+export const groups = Object.fromEntries(Object.entries(groupsRaw).map(([k, g]) => [k, { ...g, label: tc(g.label) }])) as typeof groupsRaw;
+
+
+/** The photo gallery shows a few broad tabs. Each source group below is folded into one tab, and each photo keeps its own caption. */
+type GalleryPart = { title: string; text: string; alt: string; images: { src: string; w: number; h: number; alt?: string }[] };
+const GALLERY_TABS: { title: string; text: string; parts: string[] }[] = [
+  { title: 'Convocation and ceremonies', text: 'The convocation of 1 August 2026, guests on the dais, felicitations and programmes with invited speakers.',
+    parts: ['Convocation, 1 August 2026', 'Programmes and guests', 'New: ceremonies'] },
+  { title: 'Fieldwork and visits', text: 'Hospital, school and village visits, home visits during the baseline survey, institutional visits and study tours.',
+    parts: ['Educational visits', 'Institutional visits and study tours', 'Study tours', 'New: fieldwork'] },
+  { title: 'Awareness campaigns', text: 'Rallies, street campaigns and sessions with communities, including World Toilet Day and the Sustainable Development Goals programmes.',
+    parts: ['Awareness campaigns', 'World Toilet Day, 19 November', 'Programmes for the Sustainable Development Goals', 'New: awareness'] },
+  { title: 'Adopted schools', text: 'The college adopted five schools in Wardha district to raise the quality of education. These photographs are from visits to them.',
+    parts: ['Schools adopted in Wardha district', 'New: schools'] },
+  { title: 'NSS, sports and competitions', text: 'NSS rallies, cricket and other sports, a street play competition and skills training.',
+    parts: ['NSS, sports and student events', 'Sports', 'Competitions and skills training'] },
+  { title: 'Classroom and campus', text: 'Faculty, classroom sessions, orientation and career talks on the campus.',
+    parts: ['Faculty and classroom', 'Orientation and awareness sessions', 'New: campus'] },
+  { title: 'Annual gathering and events', text: 'The annual Sneh Sammelan, the NSS rural camp and the days the college marks through the year.',
+    parts: ['Annual gathering and NSS rural camp', 'Programmes through the year', 'New: year'] },
+];
+function mergeGallery(parts: GalleryPart[]): GalleryPart[] {
+  const byTitle = new Map(parts.map((p) => [p.title, p]));
+  const used = new Set<string>();
+  const tabs = GALLERY_TABS.map((t) => {
+    const images = t.parts.flatMap((name) => {
+      const part = byTitle.get(name);
+      if (!part) throw new Error(`Gallery part not found: ${name}`);
+      used.add(name);
+      return part.images.map((im) => ({ ...im, alt: im.alt ?? part.alt }));
+    });
+    return { title: tc(t.title), text: t.text, alt: t.title, images };
+  });
+  const lost = parts.filter((p) => !used.has(p.title)).map((p) => p.title);
+  if (lost.length) throw new Error(`Gallery parts not in any tab: ${lost.join(', ')}`);
+  return tabs;
+}
 
 const P = (text: string): Block => ({ t: 'p', text });
 const H = (text: string): Block => ({ t: 'h', text });
@@ -675,7 +713,7 @@ const rawPages: RawPage[] = [
     desc: 'Photo gallery of Kumbhalkar College of Social Work, Wardha.',
     blocks: [
       P('Photographs from recent sessions: convocation, programmes and guests, awareness campaigns, educational visits and student achievements.'),
-      { t: 'gallery', groups: [
+      { t: 'gallery', groups: mergeGallery([
         { title: 'Convocation, 1 August 2026', text: 'Graduates of the BSW and MSW programmes with their degree certificates, guests on the dais with the Sankalp 2025-26 issue, guests releasing a prospectus of the Institute of Social Impact and Development, and the audience.', alt: 'Convocation ceremony at the college', images: [{ src: '/gallery/convocation-graduates.jpg', w: 1500, h: 1001 }, { src: '/gallery/convocation-guests.jpg', w: 1500, h: 1001 }, { src: '/gallery/prospectus-release-1.jpg', w: 1500, h: 1001 }, { src: '/gallery/prospectus-release-2.jpg', w: 1500, h: 1001 }, { src: '/gallery/convocation-audience.jpg', w: 1500, h: 1001 }] },
         { title: 'Programmes and guests', text: 'A youth programme with students, faculty and guests, a workshop and a felicitation with invited speakers, the World AIDS Day programme on 1 December 2025, and an exchange of a memorandum of understanding.', alt: 'Students, faculty and guests at a college programme', images: [{ src: '/gallery/youth-programme.jpg', w: 1600, h: 900 }, { src: '/gallery/workshop-certificate.jpg', w: 1400, h: 1054 }, { src: '/gallery/felicitation.jpg', w: 1280, h: 960 }, { src: '/gallery/aids-day.jpg', w: 1400, h: 928 }, { src: '/gallery/mou-exchange.jpg', w: 1400, h: 713 }, { src: '/gallery/workshop-dais.jpg', w: 1600, h: 735 }] },
         { title: 'Faculty and classroom', text: 'Faculty and staff with a newly released book, Empowering Women, and a classroom session with students and faculty.', alt: 'Faculty, staff and students at the college', images: [{ src: '/gallery/book-release.jpg', w: 1400, h: 1050 }, { src: '/gallery/classroom.jpg', w: 1600, h: 814 }, { src: '/gallery/classroom-session.jpg', w: 1480, h: 980 }] },
@@ -692,7 +730,37 @@ const rawPages: RawPage[] = [
         { title: 'Programmes through the year', text: 'Memorial days and commemorations, a cyber safety session, and Reading Inspiration Day, held by the library on the birth anniversary of Dr. A. P. J. Abdul Kalam.', alt: 'Faculty, staff and students at a college programme', images: [{ src: '/gallery/year-1.jpg', w: 720, h: 343 }, { src: '/gallery/year-2.jpg', w: 720, h: 441 }, { src: '/gallery/year-3.jpg', w: 720, h: 441 }, { src: '/gallery/year-4.jpg', w: 720, h: 379 }, { src: '/gallery/year-5.jpg', w: 720, h: 440 }, { src: '/gallery/year-6.jpg', w: 720, h: 440 }] },
         { title: 'NSS, sports and student events', text: 'NSS awareness rallies, university sports, and a state-level college parliament in Baramati.', alt: 'Students at an NSS, sports or student event', images: [{ src: '/gallery/nss-1.jpg', w: 720, h: 440 }, { src: '/gallery/nss-2.jpg', w: 720, h: 379 }, { src: '/gallery/nss-3.jpg', w: 720, h: 441 }, { src: '/gallery/nss-4.jpg', w: 720, h: 441 }, { src: '/gallery/nss-5.jpg', w: 720, h: 440 }, { src: '/gallery/nss-6.jpg', w: 720, h: 440 }] },
         { title: 'Annual gathering and NSS rural camp', text: 'The annual Sneh Sammelan, and the NSS rural camp held at Zadshi (Thakli).', alt: 'Annual gathering or NSS rural camp', images: [{ src: '/gallery/annual-1.jpg', w: 720, h: 448 }, { src: '/gallery/annual-2.jpg', w: 720, h: 394 }, { src: '/gallery/annual-3.jpg', w: 720, h: 383 }, { src: '/gallery/annual-4.jpg', w: 720, h: 448 }, { src: '/gallery/annual-5.jpg', w: 720, h: 448 }, { src: '/gallery/annual-6.jpg', w: 720, h: 447 }] },
-      ] },
+  { title: 'New: ceremonies', text: '', alt: 'Faculty and guests presenting a memento on stage at a college programme', images: [{ src: '/gallery/awards-memento.jpg', w: 1600, h: 1128 }] },
+  { title: 'New: fieldwork', text: '', alt: 'Students on a field visit', images: [
+    { src: '/gallery/hospital-briefing.jpg', w: 1280, h: 864, alt: 'Students in white shirts and red scarves listening to a staff member during a hospital visit' },
+    { src: '/gallery/hospital-bedside.jpg', w: 1280, h: 960, alt: 'Students at a patient\'s bedside during a hospital visit' },
+    { src: '/gallery/village-visit.jpg', w: 1280, h: 892, alt: 'Students speaking with villagers during a field visit' },
+    { src: '/gallery/village-elders.jpg', w: 720, h: 540, alt: 'Student volunteers with elderly residents during a village visit' },
+    { src: '/gallery/home-visit-zadshi.jpg', w: 1280, h: 662, alt: 'Students visiting a woman at her home in Zadshi during the baseline survey' },
+    { src: '/gallery/home-visit-takli-1.jpg', w: 1600, h: 827, alt: 'Students interviewing a woman at her home in Takli during the baseline survey' },
+    { src: '/gallery/home-visit-takli-2.jpg', w: 1600, h: 827, alt: 'Students with a family at their doorway in Takli during the baseline survey' },
+    { src: '/gallery/home-visit-hingni.jpg', w: 1600, h: 827, alt: 'Students recording the answers of a resident of Hingni during the baseline survey' },
+    { src: '/gallery/home-visit-doorway.jpg', w: 1600, h: 900, alt: 'Students speaking with a woman at her doorway during the village survey' },
+    { src: '/gallery/village-office-group.jpg', w: 1280, h: 960, alt: 'Students, faculty and villagers outside a village office' },
+  ] },
+  { title: 'New: awareness', text: '', alt: 'An awareness programme in a village', images: [
+    { src: '/gallery/women-group-banner.jpg', w: 1280, h: 960, alt: 'Students, faculty and village women with a banner after an awareness programme' },
+    { src: '/gallery/anganwadi-session.jpg', w: 1032, h: 774, alt: 'Women attending an awareness session in a community room' },
+  ] },
+  { title: 'New: schools', text: '', alt: 'Students and faculty at a primary school', images: [
+    { src: '/gallery/school-classroom.jpg', w: 1280, h: 691, alt: 'Students and faculty with primary school children in a classroom at Sevagram' },
+    { src: '/gallery/school-field.jpg', w: 1032, h: 774, alt: 'Students and faculty with village children in an open field' },
+    { src: '/gallery/school-group.jpg', w: 1280, h: 960, alt: 'Students, teachers and children outside a Zilla Parishad primary school' },
+    { src: '/gallery/school-yellow-tees.jpg', w: 1600, h: 900, alt: 'Faculty and schoolchildren in yellow T-shirts in a school yard' },
+    { src: '/gallery/school-officials-group.jpg', w: 1599, h: 1066, alt: 'School children with officials and faculty at a school programme' },
+    { src: '/gallery/school-demo.jpg', w: 1600, h: 900, alt: 'A teacher giving a practical demonstration to seated schoolchildren' },
+  ] },
+  { title: 'New: campus', text: '', alt: 'The college campus', images: [
+    { src: '/gallery/students-faculty-group.jpg', w: 720, h: 350, alt: 'Students and faculty together for a group photograph' },
+    { src: '/gallery/seminar-podium.jpg', w: 1600, h: 1008, alt: 'A speaker at the podium during a session in a seminar room' },
+  ] },
+  { title: 'New: year', text: '', alt: 'Staff and students at the college', images: [{ src: '/gallery/building-group.jpg', w: 1600, h: 1008, alt: 'Staff and students in front of the college building decorated with tricolour bunting' }] },
+]) },
       TODO('Photographs from earlier years and from the programmes after the magazine went to print, with the event name and date for each.'),
       { t: 'docs', items: [docs.naacCertificate] },
     ],
@@ -1258,7 +1326,7 @@ function build(e: (typeof layout)[number]): Page {
   parts.forEach((p, i) => {
     const own = p.blocks.filter((b) => b.t !== 'hub').map(fixBlock);
     if (e.toc || i > 0) {
-      blocks.push({ t: 'h', text: p.title, id: p.key });
+      blocks.push({ t: 'h', text: tc(p.title), id: p.key });
       blocks.push(...own.map((b): Block => (b.t === 'h' ? { ...b, sub: true } : b)));
     } else {
       blocks.push(...own);
@@ -1266,7 +1334,7 @@ function build(e: (typeof layout)[number]): Page {
   });
   return {
     path: e.path,
-    title: e.title ?? head.title,
+    title: tc(e.title ?? head.title),
     desc: e.desc ?? head.desc ?? `${e.title ?? head.title} at Kumbhalkar College of Social Work, Wardha.`,
     group: e.group as GroupId,
     lead: e.lead ?? head.lead,
@@ -1294,7 +1362,7 @@ const TOP_PHOTO: Record<string, Extract<Block, { t: 'photo' }>> = {
 };
 
 /** Links to related pages at the foot of key pages. The link text names the destination. */
-const RL = (label: string, href: string) => ({ label, href });
+const RL = (label: string, href: string) => ({ label: tc(label), href });
 const RELATED: Record<string, { label: string; href: string }[]> = {
   '/about': [RL('BSW, MSW and Ph.D. programmes', '/academics'), RL('Admissions 2027-28', '/admissions'), RL('NAAC A+ accreditation', '/quality/naac-nirf-aqar'), RL('Principal and governing body', '/about/leadership'), RL('Contact the college', '/contact')],
   '/academics': [RL('Bachelor of Social Work (BSW)', '/academics/bsw'), RL('Master of Social Work (MSW)', '/academics/msw'), RL('Ph.D. in Social Work', '/research/phd'), RL('Fieldwork and practicum', '/academics/fieldwork'), RL('Apply for admission', '/admissions')],

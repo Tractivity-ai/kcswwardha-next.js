@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-type Img = { src: string; w: number; h: number };
+type Img = { src: string; w: number; h: number; alt?: string };
 type Group = { title: string; text: string; alt: string; images: Img[] };
 
 export default function Gallery({ groups }: { groups: Group[] }) {
@@ -74,7 +74,7 @@ export default function Gallery({ groups }: { groups: Group[] }) {
                 aria-label={`Open photograph ${i + 1} of ${n}`}
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={m.src} width={m.w} height={m.h} alt={`${g.alt}, photograph ${i + 1}`} loading="lazy" decoding="async" style={{ aspectRatio: `${m.w} / ${m.h}` }} />
+                <img src={m.src} width={m.w} height={m.h} alt={m.alt ?? `${g.alt}, photograph ${i + 1}`} loading="lazy" decoding="async" style={{ aspectRatio: `${m.w} / ${m.h}` }} />
               </button>
             </li>
           ))}
@@ -104,7 +104,7 @@ export default function Gallery({ groups }: { groups: Group[] }) {
             </>
           )}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={cur.src} width={cur.w} height={cur.h} alt={`${g.alt}, photograph ${open + 1}`} onClick={(e) => e.stopPropagation()} />
+          <img src={cur.src} width={cur.w} height={cur.h} alt={cur.alt ?? `${g.alt}, photograph ${open + 1}`} onClick={(e) => e.stopPropagation()} />
           <p className="lb__cap" onClick={(e) => e.stopPropagation()}>{g.title} · {open + 1} / {n}</p>
         </div>
       )}

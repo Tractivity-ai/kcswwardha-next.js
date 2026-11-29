@@ -3,12 +3,13 @@
  * Bracketed text is a visible placeholder waiting for the college to confirm.
  */
 import { docs } from './docs';
+import { tc } from './tc';
 
 export const APPLY_FORM = 'https://forms.gle/hwxwjpRg2chMeUoF9';
 
 type Item = readonly [label: string, href: string];
 
-export const nav: readonly { label: string; href: string; items: readonly Item[] }[] = [
+const navRaw: readonly { label: string; href: string; items: readonly Item[] }[] = [
   { label: 'About', href: '/about', items: [
     ['About KCSW', '/about'], ['Vision and mission', '/about#vision-mission'], ['Recognition and approvals', '/about#recognition-approvals'],
     ['About the society (RTMTES)', '/about/society'], ['Leadership and governance', '/about/leadership'],
@@ -44,7 +45,9 @@ export const nav: readonly { label: string; href: string; items: readonly Item[]
   ] },
 ];
 
-export const menuGroups = [
+export const nav = navRaw.map((n) => ({ ...n, label: tc(n.label), items: n.items.map(([l, h]): Item => [tc(l), h]) }));
+
+const menuGroupsRaw = [
   { title: 'About', sub: 'College, leadership, governance', href: '/about' },
   { title: 'Academics', sub: 'Programmes, calendar, faculty, library', href: '/academics' },
   { title: 'Admissions', sub: 'How to apply, fees, prospectus', href: '/admissions' },
@@ -55,6 +58,7 @@ export const menuGroups = [
   { title: 'Information corner', sub: 'Notices, news, gallery, RTI', href: '/information/notices' },
   { title: 'Contact', sub: 'Address, phone, map', href: '/contact' },
 ] as const;
+export const menuGroups = menuGroupsRaw.map((g) => ({ ...g, title: tc(g.title) }));
 
 /** Four facts shown under the hero. */
 export const trust = [
@@ -142,7 +146,7 @@ export const social = [
 ] as const;
 
 /** Eight key links in the footer, as in the website plan. */
-export const quickLinks = [
+const quickLinksRaw = [
   { label: 'NAAC and NIRF', href: '/quality/naac-nirf-aqar' },
   { label: 'AQAR', href: '/quality/naac-nirf-aqar#aqar' },
   { label: 'RTI', href: '/information/rti' },
@@ -152,3 +156,4 @@ export const quickLinks = [
   { label: 'Notices', href: '/information/notices' },
   { label: 'Contact', href: '/contact' },
 ] as const;
+export const quickLinks = quickLinksRaw.map((q) => ({ ...q, label: tc(q.label) }));
