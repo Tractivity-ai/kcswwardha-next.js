@@ -8,6 +8,9 @@ import photoBus2 from '@/assets/img/photo-bus2.jpg';
 import photoToilet from '@/assets/img/photo-toilet.jpg';
 import photoCricket from '@/assets/img/photo-cricket.jpg';
 import photoNssTeam from '@/assets/img/life-nss-team.jpg';
+import photoConvocation from '@/assets/img/photo-convocation.jpg';
+import photoFaculty from '@/assets/img/photo-faculty.jpg';
+import photoMou from '@/assets/img/photo-mou.jpg';
 import gbPrincipal from '@/assets/img/gb-principal.jpg';
 import gbPrakash from '@/assets/img/gb-prakash.jpg';
 import gbVanita from '@/assets/img/gb-vanita.jpg';
@@ -95,7 +98,7 @@ function Contact() {
   );
 }
 
-const PHOTOS = { tour: photoTour, gathering: photoGathering, counselling: photoCounselling, bus1: photoBus1, bus2: photoBus2, toilet: photoToilet, cricket: photoCricket, nssTeam: photoNssTeam } as const;
+const PHOTOS = { tour: photoTour, gathering: photoGathering, counselling: photoCounselling, bus1: photoBus1, bus2: photoBus2, toilet: photoToilet, cricket: photoCricket, nssTeam: photoNssTeam, convocation: photoConvocation, faculty: photoFaculty, mou: photoMou } as const;
 
 export function Blocks({ blocks }: { blocks: Block[] }) {
   return (
@@ -201,9 +204,9 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
                     <p>{g.text}</p>
                     <ul>
                       {g.images.map((m) => (
-                        <li key={m.src}>
+                        <li key={m.src} className={m.w / m.h >= 1.7 ? 'gal__wide' : undefined}>
                           {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img src={m.src} width={m.w} height={m.h} alt={g.alt} loading="lazy" decoding="async" />
+                          <img src={m.src} width={m.w} height={m.h} alt={g.alt} loading="lazy" decoding="async" style={m.w / m.h >= 1.7 ? { aspectRatio: `${m.w} / ${m.h}` } : undefined} />
                         </li>
                       ))}
                     </ul>

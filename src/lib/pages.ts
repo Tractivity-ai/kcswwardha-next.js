@@ -29,7 +29,7 @@ export type Block =
   | { t: 'photo'; key: PhotoKey; alt: string; caption: string }
   | { t: 'related'; links: { label: string; href: string }[] };
 
-export type PhotoKey = 'tour' | 'gathering' | 'counselling' | 'bus1' | 'bus2' | 'toilet' | 'cricket' | 'nssTeam';
+export type PhotoKey = 'tour' | 'gathering' | 'counselling' | 'bus1' | 'bus2' | 'toilet' | 'cricket' | 'nssTeam' | 'convocation' | 'faculty' | 'mou';
 
 export type GroupId = 'about' | 'academics' | 'admissions' | 'research' | 'quality' | 'committees' | 'student' | 'info' | 'contact';
 /** Groups of the first build. Pages are still written under these and regrouped by structure.mjs. */
@@ -582,10 +582,16 @@ const rawPages: RawPage[] = [
     path: '/campus/gallery', title: 'Gallery', group: 'campus',
     desc: 'Photo gallery of Kumbhalkar College of Social Work, Wardha.',
     blocks: [
-      P('Photographs from the 2025-26 session, taken from the Sankalp 2025-26 magazine.'),
+      P('Photographs from recent sessions: convocation, programmes and guests, awareness campaigns, educational visits and student achievements.'),
       { t: 'gallery', groups: [
-        { title: 'World Toilet Day, 19 November', text: 'Students of the college marked World Toilet Day with Sustainable Development Goal posters on sanitation, water and equality.', alt: 'Students holding Sustainable Development Goal posters on World Toilet Day', images: [{ src: '/gallery/toilet-day-1.jpg', w: 1400, h: 788 }, { src: '/gallery/toilet-day-2.jpg', w: 900, h: 1600 }] },
-        { title: 'Orientation and sports', text: 'The orientation for the certificate course in counselling, and the college cricket team with faculty.', alt: 'Faculty, guests and students at a college event', images: [{ src: '/gallery/counselling-orientation.jpg', w: 1400, h: 1050 }, { src: '/gallery/cricket.jpg', w: 1400, h: 784 }] },
+        { title: 'Convocation, 1 August 2026', text: 'Graduates of the BSW and MSW programmes with their degree certificates, and guests on the dais with the Sankalp 2025-26 issue.', alt: 'Convocation ceremony at the college', images: [{ src: '/gallery/convocation-graduates.jpg', w: 1500, h: 1001 }, { src: '/gallery/convocation-guests.jpg', w: 1500, h: 1001 }] },
+        { title: 'Programmes and guests', text: 'A youth programme with students, faculty and guests, a workshop and a felicitation with invited speakers, the World AIDS Day programme on 1 December 2025, and an exchange of a memorandum of understanding.', alt: 'Students, faculty and guests at a college programme', images: [{ src: '/gallery/youth-programme.jpg', w: 1600, h: 900 }, { src: '/gallery/workshop-certificate.jpg', w: 1400, h: 1054 }, { src: '/gallery/felicitation.jpg', w: 1280, h: 960 }, { src: '/gallery/aids-day.jpg', w: 1400, h: 928 }, { src: '/gallery/mou-exchange.jpg', w: 1400, h: 713 }] },
+        { title: 'Faculty and classroom', text: 'Faculty and staff with a newly released book, Empowering Women, and a classroom session with students and faculty.', alt: 'Faculty, staff and students at the college', images: [{ src: '/gallery/book-release.jpg', w: 1400, h: 1050 }, { src: '/gallery/classroom.jpg', w: 1600, h: 814 }] },
+        { title: 'Awareness campaigns', text: 'Students and faculty with Sustainable Development Goal boards, a programme on the elimination of violence against women with a police officer as guest, and a street awareness campaign.', alt: 'Students at an awareness programme', images: [{ src: '/gallery/sdg-group.jpg', w: 1600, h: 900 }, { src: '/gallery/police-awareness.jpg', w: 1600, h: 605 }, { src: '/gallery/street-campaign.jpg', w: 1280, h: 630 }] },
+        { title: 'Educational visits', text: 'Students and faculty at Sanjhagram, with a partner agency, at a workshop at the Gramopayogi Vigyan Kendra in Wardha, and at MGIRI, Wardha.', alt: 'Students and faculty on an educational visit', images: [{ src: '/gallery/sanjhagram.jpg', w: 1600, h: 859 }, { src: '/gallery/agency-visit.jpg', w: 1280, h: 576 }, { src: '/gallery/gramopayogi.jpg', w: 1600, h: 740 }, { src: '/gallery/mgiri.jpg', w: 1280, h: 550 }] },
+        { title: 'Competitions and skills training', text: 'A district-level inter-college street play competition, and certificate distribution at an employability skills training programme.', alt: 'Students with certificates', images: [{ src: '/gallery/drama-competition.jpg', w: 1280, h: 635 }, { src: '/gallery/skills-training.jpg', w: 1600, h: 720 }] },
+        { title: 'World Toilet Day, 19 November', text: 'Students of the college marked World Toilet Day with Sustainable Development Goal posters on sanitation, water and equality.', alt: 'Students holding Sustainable Development Goal posters on World Toilet Day', images: [{ src: '/gallery/toilet-day-1.jpg', w: 1400, h: 788 }, { src: '/gallery/toilet-day-station.jpg', w: 1280, h: 720 }, { src: '/gallery/toilet-day-2.jpg', w: 900, h: 1600 }] },
+        { title: 'Sports', text: 'The college cricket team with faculty, and medal winners at an inter-collegiate sports meet.', alt: 'College sportspersons with faculty', images: [{ src: '/gallery/cricket.jpg', w: 1400, h: 784 }, { src: '/gallery/medalists.jpg', w: 1280, h: 720 }] },
         { title: 'Study tours', text: 'BSW and MSW students and faculty setting out on educational study tours.', alt: 'Students and faculty in front of a study tour bus', images: [{ src: '/gallery/study-tour-1.jpg', w: 1400, h: 1050 }, { src: '/gallery/study-tour-2.jpg', w: 1400, h: 788 }] },
         { title: 'Schools adopted in Wardha district', text: 'The college adopted five schools in Wardha district to raise the quality of education. These photographs are from the opening of a robotics and STEM lab at a municipal primary school.', alt: 'Opening of a robotics and STEM lab at a municipal primary school in Wardha', images: [{ src: '/gallery/school-1.jpg', w: 720, h: 439 }, { src: '/gallery/school-2.jpg', w: 720, h: 439 }, { src: '/gallery/school-3.jpg', w: 720, h: 438 }] },
         { title: 'Programmes for the Sustainable Development Goals', text: 'A cleanliness drive, International Day of Education at a Zilla Parishad school, and a World AIDS Day rally with posters made by social work students.', alt: 'Students and staff at a Sustainable Development Goals programme', images: [{ src: '/gallery/sdg-1.jpg', w: 720, h: 441 }, { src: '/gallery/sdg-2.jpg', w: 720, h: 441 }, { src: '/gallery/sdg-3.jpg', w: 720, h: 440 }] },
@@ -1126,6 +1132,9 @@ const TOP_PHOTO: Record<string, Extract<Block, { t: 'photo' }>> = {
   '/student-life': { t: 'photo', key: 'nssTeam', alt: 'NSS volunteers and faculty at a roadside awareness stall', caption: 'NSS volunteers at an awareness stall' },
   '/student-life/nss-sports': { t: 'photo', key: 'cricket', alt: 'The college cricket team with faculty', caption: 'The college cricket team with faculty' },
   '/committees': { t: 'photo', key: 'counselling', alt: 'Faculty and guests on the dais at a college programme', caption: 'A programme at the college' },
+  '/student-life/alumni': { t: 'photo', key: 'convocation', alt: 'Graduates holding their degree certificates at the convocation ceremony', caption: 'Graduates at the convocation ceremony, 1 August 2026' },
+  '/academics/faculty-staff': { t: 'photo', key: 'faculty', alt: 'Faculty and staff holding copies of a newly released book', caption: 'Faculty and staff with a newly released book' },
+  '/research/collaborations-consultancy': { t: 'photo', key: 'mou', alt: 'Two representatives exchanging a memorandum of understanding document', caption: 'Exchange of a memorandum of understanding' },
   '/information/news-events': { t: 'photo', key: 'gathering', alt: 'Students, faculty and guests at the annual gathering', caption: 'The annual gathering' },
 };
 

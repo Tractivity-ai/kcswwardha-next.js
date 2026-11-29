@@ -665,6 +665,9 @@ body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
 .gal p{margin:6px 0 14px;max-width:62ch}
 .gal ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .gal li img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:3px;background:var(--sand)}
+/* wide photographs keep their own proportions so nobody at the edge is cropped */
+.gal ul{grid-auto-flow:dense}
+.gal li.gal__wide{grid-column:span 2}
 @media (min-width:640px){.gal ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
 
 /* ---------- Hero key stats at the foot of the banner ---------- */
