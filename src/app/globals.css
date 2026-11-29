@@ -801,3 +801,4 @@ body{background:#fff}
 .hdr__login{display:none}
 @media (min-width:900px){.hdr__login{display:inline-flex;margin-right:8px;padding:0 18px}}
 .sheet__foot{display:grid;gap:10px}
+.ftr__legal a{color:inherit;text-decoration:underline;text-underline-offset:3px}

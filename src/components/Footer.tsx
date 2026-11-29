@@ -49,7 +49,7 @@ export function Footer() {
         </div>
         <p className="ftr__legal">
           Affiliated to Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur. Accredited by NAAC with grade A+. Run by Rashtrasant Tukadoji Maharaj Technical and Educational Society.<br />
-          &copy; 2026 Kumbhalkar College of Social Work, Wardha.
+          &copy; 2026 Kumbhalkar College of Social Work, Wardha.<br /><SmartLink href="/privacy-policy">Privacy policy</SmartLink>
         </p>
       </div>
     </footer>

@@ -1004,6 +1004,50 @@ const lastSeg = (p: string) => p.split('/').pop() as string;
 
 /** Pages that are new in this layout. Each is a visible list of what the college must supply. */
 const extras: Record<string, { title: string; blocks: Block[]; lead?: string; desc?: string }> = {
+  '+privacy': {
+    title: 'Privacy policy',
+    lead: 'What we collect on this website, why, and the choices you have.',
+    blocks: [
+      P('This policy covers the website kcswwardha.in of Kumbhalkar College of Social Work, Sevagram Road, Wardha 442001 (the college). It applies to what you share through the website. It does not cover other sites we link to.'),
+      H('What we collect'),
+      P('You can read every page without giving us anything. We collect details only when you choose to send them.'),
+      L(
+        'Admission enquiry form: your name, mobile number and the programme you are interested in. We also note the page you were on and your language choice, so the admission desk knows where the enquiry came from.',
+        'Online application form: the details that form asks for. It is a Google Form, so Google also processes what you enter there under its own privacy policy.',
+        'Email or phone: whatever you tell us when you write or call the college.',
+        'Routine server records: our hosting provider keeps standard logs such as the date and time of a visit, the page requested and the browser used. These are kept for security and to keep the site running.',
+      ),
+      P('The website does not ask for payment details, Aadhaar numbers or passwords, and it does not run advertising trackers.'),
+      H('Why we use it'),
+      L(
+        'To call or message you about admissions, courses, fees and the application process.',
+        'To answer your questions and send the documents you ask for.',
+        'To understand which pages and programmes people ask about, so we can improve the site.',
+      ),
+      P('We do not sell your details, and we do not share them with anyone for marketing.'),
+      H('Who can see it'),
+      P('Enquiries reach the college admission desk and the staff who handle admissions. We share details with a service provider only where it is needed to run the site or the enquiry process, such as our website host or the tool where enquiries are recorded. We may also disclose details where the law or a court requires it.'),
+      H('Links to other sites'),
+      P('The site links to outside services: the Google Form for applications, the Fedena student login, Google Maps, Facebook and YouTube. Each one has its own privacy practices. Please read them before you share anything there.'),
+      H('How long we keep it'),
+      P('We keep admission enquiries for the admission cycle they relate to, and a short time after, then delete them. If you ask us to delete your details sooner, we will do so unless the law requires us to keep them.'),
+      H('Applicants under 18'),
+      P('If you are under 18, please ask a parent or guardian to fill in the form or to agree before you send your details.'),
+      H('Your choices'),
+      L(
+        'Ask what details we hold about you.',
+        'Ask us to correct anything that is wrong.',
+        'Ask us to delete your details, or to stop contacting you.',
+        'Withdraw your consent at any time. This does not affect what we did before you withdrew it.',
+      ),
+      P('Write to kcswwardha@rediffmail.com or info@kcswwardha.in with your name and the mobile number you used. We will reply within a reasonable time. If you are not satisfied with our reply, you may complain to the Data Protection Board of India under the Digital Personal Data Protection Act, 2023.'),
+      H('Who to contact'),
+      P('The Principal, Kumbhalkar College of Social Work, Sevagram Road, Opp. Mahila Ashram, Wardha 442001, Maharashtra. Email: kcswwardha@rediffmail.com.'),
+      H('Changes to this policy'),
+      P('If we change how we handle your details, we will update this page and its date.'),
+      TODO('How long the college keeps enquiry records, and the name of the officer who handles privacy requests. Please have the college\'s legal adviser read this policy before launch.'),
+    ],
+  },
   '+results': {
     title: 'Programme data and student results',
     blocks: [

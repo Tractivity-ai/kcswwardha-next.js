@@ -74,6 +74,8 @@ export const layout = [
     desc: 'News, recent events, achievements and the college magazine of Kumbhalkar College of Social Work, Wardha.', sources: ['/notices/news', '/campus/magazine'] },
   { path: '/information/gallery', group: 'info', owner: 'Media cell', sources: ['/campus/gallery'] },
   { path: '/information/rti', group: 'info', owner: 'Administration', sources: ['/notices/rti'] },
+  { path: '/privacy-policy', group: 'info', owner: 'Administration', title: 'Privacy policy',
+    desc: 'How Kumbhalkar College of Social Work, Wardha collects, uses and protects the details you share on this website.', sources: ['+privacy'] },
   // Contact
   { path: '/contact', group: 'contact', owner: 'Administration', sources: ['/contact', '+directory'] },
 ];

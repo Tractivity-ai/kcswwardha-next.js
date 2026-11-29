@@ -121,7 +121,7 @@ export function LeadForm() {
           </p>
         )}
         <p className="lead__fine">
-          By submitting, you agree to be contacted by KCSW about admissions. [Privacy policy link to be added]{' '}
+          By submitting, you agree to be contacted by KCSW about admissions. Read our <a href="/privacy-policy">privacy policy</a>.{' '}
           Prefer chat? <a href={waLink('admissions')} target="_blank" rel="noopener noreferrer">WhatsApp us</a>
           {!hasWhatsapp && ' [WhatsApp number to be confirmed]'}
         </p>
