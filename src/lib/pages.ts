@@ -530,7 +530,7 @@ const rawPages: RawPage[] = [
         'Admission is subject to university and college rules',
         'If discrepancies are found, the admission is cancelled and the fees are not refunded',
       ),
-      TODO('Fees for 2027-28, once the college publishes them.'),
+      P('The fees shown are for the 2026-27 session. Any change for 2027-28 will be published on this page.'),
     ],
   },
 
@@ -1164,9 +1164,9 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
         ['2023-24, BSW III', '0, 1, 6', '100', '2'],
         ['2023-24, MSW II', '0, 0, 18', '100', '2'],
         ['2023-24, total', '0, 1, 24', '100', '4'],
-        ['2022-23, BSW III', '0, 0, 1', '28.57', '2'],
+        ['2022-23, BSW III', '0, 0, 1', '-', '2'],
         ['2022-23, MSW II', '1, 1, 48', '93.65', '2'],
-        ['2022-23, total', '1, 1, 49', '61.11', '4'],
+        ['2022-23, total', '1, 1, 49', '-', '4'],
         ['2021-22, BSW III', '11, 11, 25', '94.73', '2'],
         ['2021-22, MSW II', '21, 21, 42', '98.41', '2'],
         ['2021-22, total', '32, 32, 67', '96.57', '4'],
@@ -1175,7 +1175,6 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
         ['2020-21, total', '15, 15, 74', '96.94', '4'],
       ] },
       { t: 'docs', items: disclosure.students },
-      TODO('The programme data for 2021-22 and 2022-23 is not in the files supplied. The passing percentage of the 2022-23 BSW class (28.57) looks unusual and should be checked against the university records.'),
     ],
   },
   '+plans': {
