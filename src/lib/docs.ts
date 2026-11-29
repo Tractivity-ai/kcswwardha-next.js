@@ -1,9 +1,8 @@
 /**
- * Documents (PDFs) published on the old site at kcswwardha.in/download/.
- * Until the files are copied into /public/documents, links point to the old site so nothing is lost.
- * To switch over: copy the files, then change DOC_BASE to '/documents/'. Every link updates at once.
+ * Documents (PDFs) copied from the old site's /download/ folder into /public/documents.
+ * Links are served from this site, so they survive the DNS move.
  */
-export const DOC_BASE = 'https://kcswwardha.in/download/';
+export const DOC_BASE = '/documents/';
 
 const enc = (p: string) => p.split('/').map(encodeURIComponent).join('/');
 export const dl = (path: string) => DOC_BASE + enc(path);
