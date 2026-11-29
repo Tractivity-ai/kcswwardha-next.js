@@ -89,8 +89,8 @@ export const notices = [
 ] as const;
 
 export const lifePhotos = [
-  { key: 'nss', alt: 'NSS volunteers and faculty tending the college garden', caption: 'NSS volunteers on campus' },
-  { key: 'village', alt: 'Students and villagers cleaning a village lane', caption: 'A cleanliness drive in a village' },
+  { key: 'nss', alt: 'NSS volunteers and faculty standing behind the National Service Scheme banner', caption: 'NSS volunteers and faculty' },
+  { key: 'village', alt: 'Students and faculty holding placards at a roadside awareness rally', caption: 'An NSS awareness rally' },
   { key: 'team', alt: 'NSS volunteers and faculty in uniform at a roadside awareness stall', caption: 'NSS team at an awareness stall' },
 ] as const;
 

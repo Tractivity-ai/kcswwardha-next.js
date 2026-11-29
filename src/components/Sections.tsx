@@ -9,9 +9,9 @@ import { docs } from '@/lib/docs';
 import { waLink } from '@/lib/site';
 import { Arrow, Icon, Wheel } from './Icon';
 import admBg from '@/assets/img/adm-bg.jpg';
-import storyCamp from '@/assets/img/story-camp.jpg';
+import storyCamp from '@/assets/img/story-visit.jpg';
 import lifeNss from '@/assets/img/life-nss.jpg';
-import lifeVillage from '@/assets/img/life-village.jpg';
+import lifeVillage from '@/assets/img/life-rally.jpg';
 import lifeTeam from '@/assets/img/life-nss-team.jpg';
 import principalPhoto from '@/assets/img/principal.jpg';
 
@@ -59,7 +59,7 @@ export function Story() {
           </div>
           <div className="story__b">
             <div className="ph rv">
-              <Image src={storyCamp} alt="Students and faculty sitting in a circle for a group session by a lake" sizes="(min-width: 900px) 50vw, 100vw" />
+              <Image src={storyCamp} alt="Students, faculty and community members at Sanjhagram holding a framed memento" sizes="(min-width: 900px) 50vw, 100vw" />
               <span className="keyline" />
             </div>
           </div>
