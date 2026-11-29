@@ -3,9 +3,10 @@ import Link from 'next/link';
 import photoTour from '@/assets/img/hero-study-tour.jpg';
 import photoGathering from '@/assets/img/hero-gathering.jpg';
 import photoCounselling from '@/assets/img/photo-counselling.jpg';
-import photoCamp from '@/assets/img/story-camp.jpg';
-import photoNss from '@/assets/img/life-nss.jpg';
-import photoVillage from '@/assets/img/life-village.jpg';
+import photoBus1 from '@/assets/img/photo-bus1.jpg';
+import photoBus2 from '@/assets/img/photo-bus2.jpg';
+import photoToilet from '@/assets/img/photo-toilet.jpg';
+import photoCricket from '@/assets/img/photo-cricket.jpg';
 import photoNssTeam from '@/assets/img/life-nss-team.jpg';
 import gbPrincipal from '@/assets/img/gb-principal.jpg';
 import gbPrakash from '@/assets/img/gb-prakash.jpg';
@@ -94,7 +95,7 @@ function Contact() {
   );
 }
 
-const PHOTOS = { tour: photoTour, gathering: photoGathering, counselling: photoCounselling, camp: photoCamp, nss: photoNss, village: photoVillage, nssTeam: photoNssTeam } as const;
+const PHOTOS = { tour: photoTour, gathering: photoGathering, counselling: photoCounselling, bus1: photoBus1, bus2: photoBus2, toilet: photoToilet, cricket: photoCricket, nssTeam: photoNssTeam } as const;
 
 export function Blocks({ blocks }: { blocks: Block[] }) {
   return (

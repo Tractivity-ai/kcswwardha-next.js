@@ -8,10 +8,9 @@ import stage from '@/assets/img/hero-stage.jpg';
 import stageM from '@/assets/img/hero-stage-m.jpg';
 import hero from '@/assets/img/hero-study-tour.jpg';
 import heroM from '@/assets/img/hero-study-tour-m.jpg';
-import e1 from '@/assets/img/hero-camp.jpg';
-import e2 from '@/assets/img/hero-counselling.jpg';
-import e2m from '@/assets/img/hero-counselling-m.jpg';
-import e3m from '@/assets/img/hero-camp-m.jpg';
+import e1 from '@/assets/img/hero-gathering.jpg';
+import e2 from '@/assets/img/hero-toilet.jpg';
+import e2m from '@/assets/img/hero-toilet-m.jpg';
 
 type Slide = {
   img: StaticImageData;
@@ -33,11 +32,11 @@ const SLIDES: Slide[] = [
     en: { eyebrow: 'Field learning', h: 'Learning beyond the classroom.', sub: 'Study tours and field visits are part of student life at the college.', btn: 'Student life' },
   },
   {
-    img: e2, imgM: e2m, alt: 'Faculty addressing students at the certificate course in counselling orientation', pos: '15% 50%', href: '/academics',
-    en: { eyebrow: 'Short courses', h: 'Certificate course in counselling.', sub: 'Faculty-led sessions for students, alongside the BSW, MSW and Ph.D. programmes.', btn: 'Our programmes' },
+    img: e2, imgM: e2m, alt: 'Students holding Sustainable Development Goal posters on World Toilet Day', pos: '50% 40%', href: '/student-life/nss-sports',
+    en: { eyebrow: 'Community action', h: 'Social work in practice.', sub: 'Students take awareness programmes on sanitation, health and equality to the community.', btn: 'NSS and activities' },
   },
   {
-    img: e1, imgM: e3m, alt: 'Students and faculty sitting in a circle for a group session by a lake', pos: '50% 60%', href: '/information/notices',
+    img: e1, alt: 'Students, faculty and guests at the annual gathering', pos: '50% 50%', href: '/information/notices',
     en: { eyebrow: 'Ph.D. admissions 2025-26', h: 'Ph.D. admission notices are out.', sub: 'Read the provisional admission schedule and the vacant seat status.', btn: 'See notices' },
   },
 ];
