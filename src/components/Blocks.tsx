@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import photoTour from '@/assets/img/hero-study-tour.jpg';
 import photoGathering from '@/assets/img/hero-gathering.jpg';
-import photoCounselling from '@/assets/img/hero-counselling.jpg';
+import photoCounselling from '@/assets/img/photo-counselling.jpg';
 import photoCamp from '@/assets/img/story-camp.jpg';
 import photoNss from '@/assets/img/life-nss.jpg';
 import photoVillage from '@/assets/img/life-village.jpg';

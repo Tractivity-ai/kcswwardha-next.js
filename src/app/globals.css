@@ -764,3 +764,12 @@ body{background:#fff}
 .sheet__contact .i{width:16px;height:16px;color:var(--gold-l)}
 .i--wa,.btn--wa .i,.fab .i{stroke:none}
 .sheet__contact a:last-child{grid-column:1/-1}
+
+/* ERP login and brand colour */
+.brand__a,.brand__b{color:#7E131D}
+.sheet__top .brand__a,.sheet__top .brand__b{color:var(--cream)}
+.btn--line{border:1px solid var(--maroon);color:var(--maroon);background:transparent}
+.btn--line:hover,.btn--line:focus-visible{background:var(--maroon);color:#fff}
+.hdr__login{display:none}
+@media (min-width:900px){.hdr__login{display:inline-flex;margin-right:8px;padding:0 18px}}
+.sheet__foot{display:grid;gap:10px}

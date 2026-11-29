@@ -57,6 +57,7 @@ export function Header() {
         </nav>
         <a className="hdr__search hdr__call" href={telHref} aria-label="Call the college"><Icon name="phone" /></a>
         <Link className="hdr__search" href="/search" aria-label="Search the site"><Icon name="search" /></Link>
+        <a className="btn btn--line hdr__login" href="https://kcsw.fedena.com/" target="_blank" rel="noopener noreferrer"><span>Login</span></a>
         <Link className="btn btn--gold hdr__apply" href="/#callback"><span><T k="applyShort" /></span></Link>
         <MobileMenu />
       </div>

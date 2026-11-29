@@ -63,6 +63,7 @@ export function MobileMenu() {
             {site.phones.map((p) => <a key={p} href={dial(p)}><Icon name="phone" />{p}</a>)}
             {site.emails.map((m) => <a key={m} href={`mailto:${m}`}><Icon name="mail" />{m}</a>)}
           </div>
+          <a className="btn btn--ghost" href="https://kcsw.fedena.com/" target="_blank" rel="noopener noreferrer" onClick={close}><span>Login</span></a>
           <Link className="btn btn--gold" href="/#callback" onClick={close}>
             <span><T k="submit" /></span>
           </Link>

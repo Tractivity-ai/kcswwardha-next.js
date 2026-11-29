@@ -30,8 +30,12 @@ export const nav: readonly { label: string; href: string; items: readonly Item[]
   { label: 'Quality', href: '/quality/iqac', items: [
     ['IQAC and feedback', '/quality/iqac'], ['NAAC, NIRF and AQAR', '/quality/naac-nirf-aqar'],
   ] },
+  { label: 'Committees', href: '/committees', items: [
+    ['All committees', '/committees'], ['Grievance redressal', '/committees#grievance-redressal'], ['Anti-ragging', '/committees#anti-ragging'],
+    ['Internal complaints', '/committees#internal-complaints-committee'], ['Counselling', '/committees#counselling-committee'],
+  ] },
   { label: 'Student life', href: '/student-life', items: [
-    ['Student zone', '/student-life'], ['Support, grievance and cells', '/student-life/support-cells'],
+    ['Student zone', '/student-life'], ['Health, accessibility and support', '/student-life/support-cells'],
     ['NSS, sports and activities', '/student-life/nss-sports'], ['Training and placement', '/student-life/placement'], ['Alumni', '/student-life/alumni'],
   ] },
   { label: 'Information corner', href: '/information/notices', items: [
@@ -46,7 +50,8 @@ export const menuGroups = [
   { title: 'Admissions', sub: 'How to apply, fees, prospectus', href: '/admissions' },
   { title: 'Research', sub: 'Research Center, Ph.D., collaborations', href: '/research/research-centre' },
   { title: 'Quality', sub: 'IQAC, NAAC, NIRF, AQAR', href: '/quality/iqac' },
-  { title: 'Student life', sub: 'Support cells, NSS, placement, alumni', href: '/student-life' },
+  { title: 'Committees', sub: 'Grievance, anti-ragging, internal complaints', href: '/committees' },
+  { title: 'Student life', sub: 'Health, NSS, placement, alumni', href: '/student-life' },
   { title: 'Information corner', sub: 'Notices, news, gallery, RTI', href: '/information/notices' },
   { title: 'Contact', sub: 'Address, phone, map', href: '/contact' },
 ] as const;
@@ -107,7 +112,7 @@ export const quality = [
   { title: 'NAAC', text: 'Accredited with grade A+. Self Study Report, Peer Team Report 2022 and certificate.', href: '/quality/naac-nirf-aqar' },
   { title: 'NIRF', text: 'Submissions for 2026 and 2023.', href: '/quality/naac-nirf-aqar#nirf' },
   { title: 'IQAC and AQAR', text: 'Members, minutes, MOUs and annual reports.', href: '/quality/iqac' },
-  { title: 'Committees and cells', text: 'Grievance, ombudsperson, internal complaints, anti-ragging, counselling and more.', href: '/student-life/support-cells' },
+  { title: 'Committees', text: 'Grievance, ombudsperson, internal complaints, anti-ragging, counselling and more.', href: '/committees' },
 ] as const;
 
 export const faqs = [
@@ -142,7 +147,7 @@ export const quickLinks = [
   { label: 'AQAR', href: '/quality/naac-nirf-aqar#aqar' },
   { label: 'RTI', href: '/information/rti' },
   { label: 'Fee structure', href: '/admissions#fee-structure' },
-  { label: 'Grievance and cells', href: '/student-life/support-cells' },
+  { label: 'Committees', href: '/committees' },
   { label: 'Annual reports and accounts', href: '/about/plans-reports-accounts' },
   { label: 'Notices', href: '/information/notices' },
   { label: 'Contact', href: '/contact' },

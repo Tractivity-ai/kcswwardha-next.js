@@ -31,7 +31,7 @@ export type Block =
 
 export type PhotoKey = 'tour' | 'gathering' | 'counselling' | 'camp' | 'nss' | 'village' | 'nssTeam';
 
-export type GroupId = 'about' | 'academics' | 'admissions' | 'research' | 'quality' | 'student' | 'info' | 'contact';
+export type GroupId = 'about' | 'academics' | 'admissions' | 'research' | 'quality' | 'committees' | 'student' | 'info' | 'contact';
 /** Groups of the first build. Pages are still written under these and regrouped by structure.mjs. */
 type RawGroup = 'about' | 'programmes' | 'admissions' | 'campus' | 'quality' | 'notices' | 'contact';
 
@@ -66,6 +66,7 @@ export const groups: Record<GroupId, { label: string; sub: string; href: string 
   admissions: { label: 'Admissions', sub: 'How to apply, fees, prospectus', href: '/admissions' },
   research: { label: 'Research', sub: 'Research Center, Ph.D., collaborations', href: '/research/research-centre' },
   quality: { label: 'Quality', sub: 'IQAC, NAAC, NIRF, AQAR', href: '/quality/iqac' },
+  committees: { label: 'Committees', sub: 'Grievance, anti-ragging, internal complaints and more', href: '/committees' },
   student: { label: 'Student life', sub: 'Support cells, NSS, placement, alumni', href: '/student-life' },
   info: { label: 'Information corner', sub: 'Notices, news, gallery, RTI', href: '/information/notices' },
   contact: { label: 'Contact', sub: 'Address, phone, map', href: '/contact' },
@@ -553,6 +554,9 @@ const rawPages: RawPage[] = [
     blocks: [
       P('Photographs from the 2025-26 session, taken from the Sankalp 2025-26 magazine.'),
       { t: 'gallery', groups: [
+        { title: 'World Toilet Day, 19 November', text: 'Students of the college marked World Toilet Day with Sustainable Development Goal posters on sanitation, water and equality.', alt: 'Students holding Sustainable Development Goal posters on World Toilet Day', images: [{ src: '/gallery/toilet-day-1.jpg', w: 1400, h: 788 }, { src: '/gallery/toilet-day-2.jpg', w: 900, h: 1600 }] },
+        { title: 'Orientation and sports', text: 'The orientation for the certificate course in counselling, and the college cricket team with faculty.', alt: 'Faculty, guests and students at a college event', images: [{ src: '/gallery/counselling-orientation.jpg', w: 1400, h: 1050 }, { src: '/gallery/cricket.jpg', w: 1400, h: 784 }] },
+        { title: 'Study tours', text: 'BSW and MSW students and faculty setting out on educational study tours.', alt: 'Students and faculty in front of a study tour bus', images: [{ src: '/gallery/study-tour-1.jpg', w: 1400, h: 1050 }, { src: '/gallery/study-tour-2.jpg', w: 1400, h: 788 }] },
         { title: 'Schools adopted in Wardha district', text: 'The college adopted five schools in Wardha district to raise the quality of education. These photographs are from the opening of a robotics and STEM lab at a municipal primary school.', alt: 'Opening of a robotics and STEM lab at a municipal primary school in Wardha', images: [{ src: '/gallery/school-1.jpg', w: 720, h: 439 }, { src: '/gallery/school-2.jpg', w: 720, h: 439 }, { src: '/gallery/school-3.jpg', w: 720, h: 438 }] },
         { title: 'Programmes for the Sustainable Development Goals', text: 'A cleanliness drive, International Day of Education at a Zilla Parishad school, and a World AIDS Day rally with posters made by social work students.', alt: 'Students and staff at a Sustainable Development Goals programme', images: [{ src: '/gallery/sdg-1.jpg', w: 720, h: 441 }, { src: '/gallery/sdg-2.jpg', w: 720, h: 441 }, { src: '/gallery/sdg-3.jpg', w: 720, h: 440 }] },
         { title: 'Orientation and awareness sessions', text: 'Sessions for students on research guidance and SWAYAM online courses, and the Career Cell series where professionals speak with students.', alt: 'Students at an orientation and awareness session in the college', images: [{ src: '/gallery/talks-1.jpg', w: 720, h: 378 }, { src: '/gallery/talks-2.jpg', w: 720, h: 379 }, { src: '/gallery/talks-3.jpg', w: 720, h: 441 }] },
@@ -938,6 +942,14 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
       TODO('Names, phone numbers and emails by office. Three numbers are on the site today (+91 715-224-1848, 9403339741, 9637755310) without saying which office each belongs to.'),
     ],
   },
+  '+bodies': {
+    title: 'Governing, academic and quality bodies',
+    blocks: [
+      P('The governing body, the Internal Quality Assurance Cell and the examination cell have their own pages.'),
+      { t: 'related', links: [{ label: 'Governing body', href: '/about/leadership' }, { label: 'Internal Quality Assurance Cell (IQAC)', href: '/quality/iqac' }, { label: 'Examination cell', href: '/academics/calendar-examinations' }, { label: 'Research Center', href: '/research/research-centre' }] },
+      TODO('Members and meeting dates of the academic council, board of studies, finance committee and examination committee, as required for the UGC mandatory disclosure.'),
+    ],
+  },
   '+accessibility': {
     title: 'Accessibility and Divyang support',
     blocks: [TODO('Facilities for differently abled students (ramps, lifts, accessible toilets, reading support), and a contact person.')],
@@ -992,7 +1004,7 @@ const TOP_PHOTO: Record<string, Extract<Block, { t: 'photo' }>> = {
   '/admissions': { t: 'photo', key: 'counselling', alt: 'Faculty addressing students at the certificate course in counselling orientation', caption: 'Orientation for the certificate course in counselling' },
   '/student-life': { t: 'photo', key: 'nssTeam', alt: 'NSS volunteers and faculty at a roadside awareness stall', caption: 'NSS volunteers at an awareness stall' },
   '/student-life/nss-sports': { t: 'photo', key: 'nss', alt: 'NSS volunteers and faculty tending the college garden', caption: 'NSS volunteers on campus' },
-  '/student-life/support-cells': { t: 'photo', key: 'counselling', alt: 'Faculty addressing students at the certificate course in counselling orientation', caption: 'A counselling course session' },
+  '/committees': { t: 'photo', key: 'counselling', alt: 'Faculty addressing students at the certificate course in counselling orientation', caption: 'A counselling course session' },
   '/information/news-events': { t: 'photo', key: 'gathering', alt: 'Students, faculty and guests at the annual gathering', caption: 'The annual gathering' },
 };
 
@@ -1009,7 +1021,7 @@ const RELATED: Record<string, { label: string; href: string }[]> = {
   '/research/phd': [RL('Dr. Kailash Satyarthi Research Center', '/research/research-centre'), RL('Research projects and publications', '/research/projects-publications'), RL('Apply for admission', '/admissions'), RL('Notices and circulars', '/information/notices')],
   '/research/research-centre': [RL('Ph.D. in Social Work', '/research/phd'), RL('Research projects and publications', '/research/projects-publications'), RL('Collaborations and consultancy', '/research/collaborations-consultancy')],
   '/student-life/placement': [RL('Bachelor of Social Work (BSW)', '/academics/bsw'), RL('Master of Social Work (MSW)', '/academics/msw'), RL('Alumni association', '/student-life/alumni'), RL('Fieldwork and practicum', '/academics/fieldwork')],
-  '/student-life/nss-sports': [RL('Fieldwork and practicum', '/academics/fieldwork'), RL('Support, grievance and student cells', '/student-life/support-cells'), RL('Photo gallery', '/information/gallery'), RL('Training and placement', '/student-life/placement')],
+  '/student-life/nss-sports': [RL('Fieldwork and practicum', '/academics/fieldwork'), RL('Committees', '/committees'), RL('Photo gallery', '/information/gallery'), RL('Training and placement', '/student-life/placement')],
   '/quality/naac-nirf-aqar': [RL('Internal Quality Assurance Cell (IQAC)', '/quality/iqac'), RL('About the college', '/about'), RL('Admissions 2026-27', '/admissions'), RL('Annual reports and accounts', '/about/plans-reports-accounts')],
   '/quality/iqac': [RL('NAAC accreditation, NIRF and AQAR', '/quality/naac-nirf-aqar'), RL('Faculty and staff', '/academics/faculty-staff'), RL('About the college', '/about')],
   '/contact': [RL('Admissions 2026-27', '/admissions'), RL('Apply online', '/admissions/apply'), RL('BSW, MSW and Ph.D. programmes', '/academics')],
