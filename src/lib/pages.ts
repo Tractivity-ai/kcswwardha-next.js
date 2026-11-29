@@ -543,9 +543,9 @@ const rawPages: RawPage[] = [
       ] },
       H('Committee'),
       { t: 'table', head: ['Name', 'Position', 'Contact'], rows: [
-        ['Dr. Rameshwar Vhandkar, Assistant Professor (M.S.W., SET, NET, M.Phil., Ph.D.)', 'Co-ordinator', '9021204340, ram.hondkar@gmail.com'],
-        ['Dr. Satish Dhawad, Associate Professor (M.S.W., NET, M.Phil., Ph.D.)', 'Member', '9850295004, satish_dhawad@rediffmail.com'],
-        ['Prof. Rajesh Tandekar, Assistant Professor (M.A. English, NET, Ph.D.)', 'Member', '9545333942, rajesh.tandekar@rediffmail.com'],
+        ['Dr. Rameshwar Vhandkar, Associate Professor (M.S.W., M.Phil., NET, SET, Ph.D.)', 'Co-ordinator', '9021204340, ram.hondkar@gmail.com'],
+        ['Dr. Satish Dhawad, Professor (M.S.W., M.Phil., NET, Ph.D.)', 'Member', '9850295004, satish_dhawad@rediffmail.com'],
+        ['Prof. Rajesh Tandekar, Assistant Professor (M.A. English, NET)', 'Member', '9545333942, rajesh.tandekar@rediffmail.com'],
       ] },
     ],
   },
