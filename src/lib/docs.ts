@@ -17,7 +17,7 @@ export const docs = {
   phdSchedule: { label: 'Provisional admission schedule for Ph.D., 2025-26', href: dl('phdnotice.pdf') },
   phdSchedule2324: { label: 'Provisional admission schedule for Ph.D., 2023-24', href: dl('phd.pdf') },
   phdNotification: { label: 'Notification for Ph.D.', href: dl('NOTIFICATION_FOR_Phd.pdf') },
-  academicCalendar: { label: 'Academic calendar', href: dl('academic.pdf') },
+  academicCalendar: { label: 'Academic calendar 2023-24 (older edition)', href: dl('academic.pdf') },
   magazine: { label: 'College magazine', href: dl('magzine.pdf') },
   elibrary: { label: 'E-library', href: dl('elibrary.pdf') },
   library: { label: 'Library department', href: dl('library.pdf') },

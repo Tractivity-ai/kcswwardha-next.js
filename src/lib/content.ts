@@ -87,8 +87,8 @@ export const downloads = [
 ] as const;
 
 export const notices = [
-  { date: '[DATE]', title: docs.phdSeats.label, href: docs.phdSeats.href },
-  { date: '[DATE]', title: docs.phdSchedule.label, href: docs.phdSchedule.href },
+  { date: '1 July 2026', title: docs.phdSeats.label, href: docs.phdSeats.href },
+  { date: 'December 2025', title: docs.phdSchedule.label, href: docs.phdSchedule.href },
   { date: '[DATE]', title: '[Latest circular to be added]', href: '/information/notices' },
 ] as const;
 
@@ -109,7 +109,7 @@ export const facts = [
   { n: '15', label: 'Teaching staff', text: 'Led by the Principal, with Ph.D., M.Phil. and NET qualified faculty.', href: '/academics/faculty-staff' },
   { n: '100', label: 'NSS volunteers', text: 'One active unit since 1993, with seven-day camps in adopted villages.', href: '/student-life/nss-sports' },
   { n: '22', label: 'Research scholars', text: 'Enrolled through the Dr. Kailash Satyarthi Research Center.', href: '/research/research-centre' },
-  { n: '85%+', label: 'Women students', text: 'A woman medical officer for student health examinations.', href: '/student-life/support-cells#health-facilities' },
+  { n: '67%', label: 'Women students', text: 'A woman medical officer for student health examinations.', href: '/student-life/support-cells#health-facilities' },
 ] as const;
 
 export const quality = [
