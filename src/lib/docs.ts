@@ -11,7 +11,7 @@ export const dl = (path: string) => DOC_BASE + enc(path);
 export type Doc = { label: string; href: string; note?: string };
 
 export const docs = {
-  prospectus: { label: 'Prospectus 2024-25', href: dl('KCSW_Prospectus.pdf'), note: '[Update to the 2026-27 edition]' },
+  prospectus: { label: 'Prospectus 2024-25', href: dl('KCSW_Prospectus.pdf'), note: '[Update to the 2027-28 edition]' },
   fees: { label: 'Fee structure', href: dl('KCSWFeeStructure.pdf') },
   admissionProcedure: { label: 'Admission procedure', href: dl('admission_procdure.pdf') },
   phdSeats: { label: 'Ph.D. vacant seat status', href: dl('KCSWPh.DVaccantSeatStatus.pdf') },

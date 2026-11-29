@@ -25,7 +25,7 @@ type Slide = {
 const SLIDES: Slide[] = [
   {
     img: stage, imgM: stageM, alt: 'Faculty and students of the college together on stage at a programme', pos: '50% 50%', href: '#admission',
-    en: { eyebrow: 'BSW, MSW and Ph.D. in Wardha', h: 'Education that serves.', sub: 'Social work education in Sevagram, Wardha, since 1993.', btn: 'Apply for 2026-27' },
+    en: { eyebrow: 'BSW, MSW and Ph.D. in Wardha', h: 'Education that serves.', sub: 'Social work education in Sevagram, Wardha, since 1993.', btn: 'Apply for 2027-28' },
   },
   {
     img: hero, imgM: heroM, alt: 'Students and faculty of the college standing together in front of a study tour bus', pos: '50% 50%', href: '/student-life',

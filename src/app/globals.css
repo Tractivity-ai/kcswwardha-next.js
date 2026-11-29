@@ -81,21 +81,21 @@ button{cursor:pointer}
 
 /* ---------- Header ---------- */
 .hdr{position:sticky;top:0;z-index:30;background:var(--cream);border-bottom:1px solid var(--gold)}
-.hdr__in{height:64px;display:flex;align-items:center;gap:10px;padding-inline:16px 12px}
+.hdr__in{height:68px;display:flex;align-items:center;gap:10px;padding-inline:16px 12px}
 .brand{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:var(--maroon);min-width:0;flex:1}
-.brand img{width:48px;height:48px;object-fit:contain;flex:none}
+.brand img{width:54px;height:54px;object-fit:contain;flex:none}
 .hdr__naac{display:none;width:auto;height:44px;flex:none}
 .brand__t{line-height:1.15;min-width:0}
 .brand__a{display:block;font:600 19px/1.15 var(--serif);letter-spacing:-.005em}
 .brand__b{display:block;font-size:12px;color:var(--mute);white-space:nowrap}
 .menu-btn{flex:none;width:44px;height:44px;border:1px solid var(--maroon);background:transparent;color:var(--maroon);border-radius:3px;display:flex;align-items:center;justify-content:center;padding:0}
 .nav,.hdr__apply{display:none}
-@media (min-width:640px){.hdr__naac{display:block;height:46px}.hdr__in{padding-inline:var(--gutter);height:72px}.brand img{width:56px;height:56px}.brand__a{font-size:22px}.brand__b{font-size:13px}}
+@media (min-width:640px){.hdr__naac{display:block;height:46px}.hdr__in{padding-inline:var(--gutter);height:78px}.brand img{width:66px;height:66px}.brand__a{font-size:22px}.brand__b{font-size:13px}}
 @media (min-width:1280px){
   .hdr__naac{height:60px}
-  .hdr__in{height:92px;gap:20px;max-width:1440px;margin:0 auto}
+  .hdr__in{height:98px;gap:20px;max-width:1440px;margin:0 auto}
   .brand{flex:none}
-  .brand img{width:64px;height:64px}.brand__a{font-size:25px}
+  .brand img{width:78px;height:78px}.brand__a{font-size:25px}
   .nav{display:flex;justify-content:center;gap:2px;flex:1}
   .hdr__apply{display:flex;min-height:48px;padding:0 22px}
   .menu-btn{display:none}
@@ -633,7 +633,7 @@ body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
 
 /* Banner buttons keep their natural width. */
 .hero__txt .btn{display:inline-flex;width:auto;min-height:48px;padding:0 22px}
-@media (max-width:389px){.brand img{width:40px;height:40px}.brand__a{font-size:17px}.hdr__in{gap:6px;padding-inline:12px 8px}}
+@media (max-width:389px){.brand img{width:46px;height:46px}.brand__a{font-size:17px}.hdr__in{gap:6px;padding-inline:12px 8px}}
 
 /* Scroll-linked fade of the floating actions is not motion that moves, so reduced-motion visitors keep it.
    Without it the phone action bar would cover the call-back form on the first screen. */

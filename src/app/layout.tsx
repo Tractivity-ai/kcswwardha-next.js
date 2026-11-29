@@ -7,7 +7,7 @@ import './globals.css';
 
 const title = 'Kumbhalkar College of Social Work, Wardha | BSW, MSW, Ph.D.';
 const description =
-  'Social work education in Sevagram, Wardha since 1993. NAAC A+ accredited. Affiliated to Rashtrasant Tukadoji Maharaj Nagpur University. Apply for BSW, MSW and Ph.D. 2026-27.';
+  'Social work education in Sevagram, Wardha since 1993. NAAC A+ accredited. Affiliated to Rashtrasant Tukadoji Maharaj Nagpur University. Apply for BSW, MSW and Ph.D. 2027-28.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

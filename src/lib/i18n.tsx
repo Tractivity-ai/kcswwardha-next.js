@@ -3,7 +3,7 @@ export const dict = {
   en: {
     h1a: 'Education that', h1b: 'serves.',
     sub: 'Social work education in Sevagram, Wardha, since 1993.',
-    apply: 'Apply for 2026-27', applyShort: 'Apply', view: 'View programs',
+    apply: 'Apply for 2027-28', applyShort: 'Apply', view: 'View programs',
     programs: 'Social work programs', story: 'Social work college in Sevagram', admission: 'BSW and MSW admissions',
     notices: 'Notices', life: 'Life and field work', principal: "Principal's message",
     allNotices: 'All notices', readStory: 'Read our story',

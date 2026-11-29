@@ -104,22 +104,22 @@ export const lifeTiles = [
 export const facts = [
   { n: '15', label: 'Teaching staff', text: 'Led by the Principal, with Ph.D., M.Phil. and NET qualified faculty.', href: '/academics/faculty-staff' },
   { n: '100', label: 'NSS volunteers', text: 'One active unit since 1993, with seven-day camps in adopted villages.', href: '/student-life/nss-sports' },
-  { n: '16', label: 'Research scholars', text: 'Enrolled through the Dr. Kailash Satyarthi Research Center. [Update figure]', href: '/research/research-centre' },
+  { n: '22', label: 'Research scholars', text: 'Enrolled through the Dr. Kailash Satyarthi Research Center.', href: '/research/research-centre' },
   { n: '85%+', label: 'Women students', text: 'A woman medical officer for student health examinations.', href: '/student-life/support-cells#health-facilities' },
 ] as const;
 
 export const quality = [
   { title: 'NAAC', text: 'Accredited with grade A+. Self Study Report, Peer Team Report 2022 and certificate.', href: '/quality/naac-nirf-aqar' },
-  { title: 'NIRF', text: 'Submissions for 2026 and 2023.', href: '/quality/naac-nirf-aqar#nirf' },
+  { title: 'NIRF', text: 'NIRF 2025, college category: rank band 201-300. Submissions for 2026 and 2023.', href: '/quality/naac-nirf-aqar#nirf' },
   { title: 'IQAC and AQAR', text: 'Members, minutes, MOUs and annual reports.', href: '/quality/iqac' },
   { title: 'Committees', text: 'Grievance, ombudsperson, internal complaints, anti-ragging, counselling and more.', href: '/committees' },
 ] as const;
 
 export const faqs = [
   { tag: 'BSW', q: 'Who can apply for the BSW, and how long is it?', a: 'The BSW is a three-year, six-semester programme. Students who have passed Class 12 from a recognised board can apply. The university sets the minimum marks and the rules for each admission year, and the admission procedure PDF lists them.' },
-  { tag: 'MSW', q: 'Who can apply for the MSW, and how long is it?', a: 'The MSW is a two-year, four-semester programme. Graduates of a recognised university can apply, as set out in the university rules and the admission procedure PDF. The course covers case work, group work and community work, with a practicum in every semester. [College to confirm the specialisation papers offered]' },
-  { tag: 'Admission', q: 'How does admission work?', a: 'Admission follows the rules of Rashtrasant Tukadoji Maharaj Nagpur University. Choose a programme, fill in the online admission form and submit the documents listed in the admission procedure. [College to confirm: selection method, last date to apply and merit list dates]' },
-  { tag: 'Fees', q: 'What are the fees, and are scholarships available?', a: 'The fee for each programme is listed in the fee structure PDF on the admissions page. [College to confirm: scholarships and fee concessions available to students]' },
+  { tag: 'MSW', q: 'Who can apply for the MSW, and how long is it?', a: 'The MSW is a two-year, four-semester programme. Graduates of a recognised university can apply, as set out in the university rules and the admission procedure PDF. The course covers case work, group work and community work, with a practicum in every semester. Specialisation papers are chosen from six groups, including women and family, health, community governance, criminal justice, labour and youth.' },
+  { tag: 'Admission', q: 'How does admission work?', a: 'Admission follows the rules of Rashtrasant Tukadoji Maharaj Nagpur University. Choose a programme, fill in the online admission form and submit the documents listed in the admission procedure. Selection is based on academic performance and an interview, and MSW admission may include an entrance exam. The last date to apply and the merit list dates follow the university notification each year.' },
+  { tag: 'Fees', q: 'What are the fees, and are scholarships available?', a: 'The fee for each programme is listed in the fee structure PDF on the admissions page. Scholarships include the Government of Maharashtra scholarship and the Dr. Yogesh Kumbhalkar Educational Scholarship of the college, which waives the full tuition fee for undergraduate students from disadvantaged backgrounds. The college also gives merit, sports, cultural and best student awards.' },
   { tag: 'Documents', q: 'Which documents do I need for admission?', a: 'The admission procedure PDF lists the documents, which usually include mark sheets, the last college or school leaving certificate, a category certificate where it applies, an identity proof and photographs. Every student also needs a medical examination at admission.' },
   { tag: 'Field work', q: 'What is field work in social work education?', a: 'Field work is supervised practice in the community and in social agencies, alongside classroom study. It includes concurrent fieldwork during the semester, block placement, rural camps and study tours, and each student works under the guidance of faculty supervisors.' },
   { tag: 'Campus', q: 'Is hostel accommodation available?', a: '[College to confirm: hostel availability, seats, fees and rules, and the distance from the campus on Sevagram Road]' },

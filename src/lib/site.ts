@@ -12,14 +12,14 @@ export const site = {
   phone: clean(process.env.NEXT_PUBLIC_PHONE),
   email: clean(process.env.NEXT_PUBLIC_EMAIL),
   /** Contact details as printed on the old site. The college confirms which are primary. */
-  phones: ['+91 715-224-1848', '9403339741', '9637755310'],
+  phones: ['+91 715-224-1848', '9403339741', '8605879792', '9637755310'],
   emails: ['info@kcswwardha.in', 'kcswwardha@rediffmail.com'],
   address: ['Sevagram Road, Opp. Mahila Ashram,', 'Wardha 442001, Maharashtra'],
   mapsUrl: 'https://maps.google.com/?q=Kumbhalkar+College+of+Social+Work+Wardha',
 } as const;
 
 const WA_TEXT = {
-  admissions: 'Hello, I would like to know about admissions for 2026-27',
+  admissions: 'Hello, I would like to know about admissions for 2027-28',
   faq: 'Hello, I have a question about admissions',
 } as const;
 

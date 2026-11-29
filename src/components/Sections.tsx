@@ -76,7 +76,7 @@ export function Admission() {
       <div className="wrap">
         <div className="adm__g">
           <div className="adm__a">
-            <h2 className="h2 rv" id="adm-h">Admissions 2026-27: BSW, MSW and Ph.D.</h2>
+            <h2 className="h2 rv" id="adm-h">Admissions 2027-28: BSW, MSW and Ph.D.</h2>
             <ol className="steps">
               {steps.map((s) => (
                 <li className="step rv" key={s.n}>
@@ -92,7 +92,7 @@ export function Admission() {
           </div>
           <div className="dl rv">
             <p className="eyebrow">Downloads</p>
-            <p className="dl__note">[Prospectus is the 2024-25 edition. Update for 2026-27]</p>
+            <p className="dl__note">[Prospectus is the 2024-25 edition. Update for 2027-28]</p>
             <div className="dl__list">
               {downloads.map((d) => (
                 <SmartLink className="row rowd" href={d.href} key={d.label}>
