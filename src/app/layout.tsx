@@ -51,7 +51,7 @@ const jsonLd = {
     addressCountry: 'IN',
   },
   parentOrganization: { '@type': 'CollegeOrUniversity', name: 'Rashtrasant Tukadoji Maharaj Nagpur University' },
-  telephone: site.phones.map((x) => '+91' + x.replace(/\D/g, '').replace(/^91/, '')),
+  telephone: site.allPhones.map((x) => '+91' + x.replace(/\D/g, '').replace(/^91/, '')),
   email: [...site.emails],
   hasMap: site.mapsUrl,
   award: 'NAAC accreditation, grade A+ (CGPA 3.35), valid up to 25 October 2027',

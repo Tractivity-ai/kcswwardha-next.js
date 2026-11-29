@@ -5,6 +5,7 @@ import { Icon, Wheel } from './Icon';
 import { SmartLink } from './SmartLink';
 import crest from '@/assets/img/crest.png';
 import naac from '@/assets/img/naac-a-plus.png';
+import { HIDE_DRAFT, isPh, ph } from '@/lib/draft';
 
 export function Footer() {
   const tel = (p: string) => { const d = p.replace(/[^\d+]/g, ''); return `tel:${d.startsWith('+') ? d : '+91' + d}`; };
@@ -38,7 +39,7 @@ export function Footer() {
             <div className="soc">
               {social.map((s) => <a href={s.href} key={s.label} target="_blank" rel="noopener noreferrer">{s.label}</a>)}
             </div>
-            <p className="ftr__note">[Instagram and other links to be confirmed]</p>
+            {!HIDE_DRAFT && <p className="ftr__note">[Instagram and other links to be confirmed]</p>}
           </div>
           <div>
             <p className="eyebrow">Quick links</p>

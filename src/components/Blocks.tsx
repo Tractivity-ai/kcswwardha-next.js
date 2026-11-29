@@ -29,6 +29,7 @@ import { social } from '@/lib/content';
 import { Icon } from './Icon';
 import { LeadForm } from './LeadForm';
 import { SmartLink } from './SmartLink';
+import { HIDE_DRAFT, isPh, ph } from '@/lib/draft';
 
 const tel = (p: string) => { const d = p.replace(/[^\d+]/g, ''); return `tel:${d.startsWith('+') ? d : '+91' + d}`; };
 
@@ -83,7 +84,7 @@ function Contact() {
         </div>
         <div className="cbox">
           <p className="eyebrow">Phone</p>
-          {site.phones.map((p) => <a key={p} className="cl" href={tel(p)}><Icon name="phone" />{p}</a>)}
+          {site.allPhones.map((p) => <a key={p} className="cl" href={tel(p)}><Icon name="phone" />{p}</a>)}
         </div>
         <div className="cbox">
           <p className="eyebrow">Email</p>
@@ -94,7 +95,7 @@ function Contact() {
           {social.map((s) => <a key={s.label} className="cl" href={s.href} target="_blank" rel="noopener noreferrer">{s.label}</a>)}
         </div>
       </div>
-      <p className="todo"><b>To confirm</b>Office hours, WhatsApp number and a map embed.</p>
+      {!HIDE_DRAFT && <p className="todo"><b>To confirm</b>Office hours, WhatsApp number and a map embed.</p>}
       <div className="contact__form"><LeadForm /></div>
     </div>
   );
@@ -130,7 +131,7 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
             );
           }
           case 'table':
-            return <Table key={i} head={b.head} rows={b.rows} caption={b.caption} />;
+            return <Table key={i} head={b.head} rows={HIDE_DRAFT ? b.rows.filter((r) => !(r.length > 1 && r.slice(1).every(isPh))).map((r) => r.map((c) => (isPh(c) ? '-' : c))) : b.rows} caption={b.caption} />;
           case 'docs':
             return (
               <div className="pg__docs" key={i}>
@@ -166,7 +167,7 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
               </div>
             );
           case 'todo':
-            return <p className="todo" key={i}><b>To confirm</b>{b.text}</p>;
+            return HIDE_DRAFT ? null : <p className="todo" key={i}><b>To confirm</b>{b.text}</p>;
           case 'embed':
             return (
               <div className="embed" key={i}>

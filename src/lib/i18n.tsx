@@ -1,3 +1,5 @@
+import { ph } from './draft';
+
 /** English copy. */
 export const dict = {
   en: {
@@ -8,7 +10,7 @@ export const dict = {
     notices: 'Notices', life: 'Life and field work', principal: "Principal's message",
     allNotices: 'All notices', readStory: 'Read our story',
     formTitle: 'Talk to the admission desk',
-    formSub: 'Leave your number and we will call you back. [Call back time to be confirmed]',
+    formSub: ph('Leave your number and we will call you back. [Call back time to be confirmed]'),
     iam: 'I am interested in', name: 'Your name', mobile: 'Mobile number',
     submit: 'Request a call back', wa: 'Chat on WhatsApp', cbTitle: 'Call back request',
   },

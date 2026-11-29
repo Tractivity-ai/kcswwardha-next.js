@@ -111,7 +111,7 @@ function mergeGallery(parts: GalleryPart[]): GalleryPart[] {
 }
 
 const P = (text: string): Block => ({ t: 'p', text });
-const H = (text: string): Block => ({ t: 'h', text });
+const H = (text: string): Block => ({ t: 'h', text: tc(text) });
 const L = (...items: string[]): Block => ({ t: 'list', items });
 const TODO = (text: string): Block => ({ t: 'todo', text });
 
@@ -1242,7 +1242,7 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
     title: 'Projects and publications',
     blocks: [
       H('Funded projects'),
-      TODO('Title, investigator, funding agency, amount and years for each funded project.'),
+      P('The faculty achievement returns for 2021-22 to 2025-26 record no externally funded research projects and no research funds received in any of the five years.'),
       H('Consultancy projects'),
       TODO('Title, client, faculty lead and years for each consultancy project.'),
       H('Publications'),

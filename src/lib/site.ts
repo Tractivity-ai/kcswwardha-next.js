@@ -11,8 +11,10 @@ export const site = {
   whatsapp: clean(process.env.NEXT_PUBLIC_WHATSAPP).replace(/\D/g, ''),
   phone: clean(process.env.NEXT_PUBLIC_PHONE),
   email: clean(process.env.NEXT_PUBLIC_EMAIL),
-  /** Contact details as printed on the old site. The college confirms which are primary. */
-  phones: ['+91 715-224-1848', '9403339741', '8605879792', '9637755310'],
+  /** Admission numbers, as printed on the back cover of the 2026-27 prospectus. Shown in the header, footer and sticky bar. */
+  phones: ['94033 39741', '86058 79792'],
+  /** Every number on the old site, for the contact page and search data. */
+  allPhones: ['94033 39741', '86058 79792', '96377 55310', '+91 715-224-1848'],
   emails: ['info@kcswwardha.in', 'kcswwardha@rediffmail.com'],
   address: ['Sevagram Road, Opp. Mahila Ashram,', 'Wardha 442001, Maharashtra'],
   mapsUrl: 'https://maps.google.com/?q=Kumbhalkar+College+of+Social+Work+Wardha',

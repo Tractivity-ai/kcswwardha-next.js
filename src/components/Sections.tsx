@@ -14,6 +14,7 @@ import lifeNss from '@/assets/img/life-nss.jpg';
 import lifeVillage from '@/assets/img/life-rally.jpg';
 import lifeTeam from '@/assets/img/life-nss-team.jpg';
 import principalPhoto from '@/assets/img/principal.jpg';
+import { HIDE_DRAFT, isPh, ph } from '@/lib/draft';
 
 const lifeImages = { nss: lifeNss, village: lifeVillage, team: lifeTeam } as const;
 
@@ -87,7 +88,7 @@ export function Admission() {
             </ol>
             <div className="adm__cta rv">
               <a className="btn btn--gold btn--lg" href={APPLY_FORM} target="_blank" rel="noopener noreferrer"><span><T k="apply" /></span><Arrow /></a>
-              <p className="adm__last">Last date to apply: [to be confirmed]</p>
+              {!HIDE_DRAFT && <p className="adm__last">Last date to apply: [to be confirmed]</p>}
             </div>
           </div>
           <div className="dl rv">
@@ -121,9 +122,9 @@ export function Notices() {
           <h2 className="h2 rv" id="notices-h">Latest notices and circulars</h2>
         </div>
         <div className="notices__list rv">
-          {notices.map((n) => (
+          {notices.filter((n) => !HIDE_DRAFT || !isPh(n.title)).map((n) => (
             <SmartLink className="notice row" href={n.href} key={n.title}>
-              <div className="notice__b"><time>{n.date}</time><h3 className="rt">{n.title}</h3></div>
+              <div className="notice__b">{!(HIDE_DRAFT && isPh(n.date)) && <time>{n.date}</time>}<h3 className="rt">{n.title}</h3></div>
               <span className="tag">{n.href.endsWith('.pdf') ? 'PDF' : 'View'}</span>
             </SmartLink>
           ))}

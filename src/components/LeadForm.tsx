@@ -4,6 +4,7 @@ import { useId, useState, type FormEvent } from 'react';
 import { useLang } from '@/lib/i18n';
 import { hasWhatsapp, waLink } from '@/lib/site';
 import { Icon } from './Icon';
+import { HIDE_DRAFT, isPh, ph } from '@/lib/draft';
 
 type Program = 'BSW' | 'MSW' | 'Ph.D.';
 const PROGRAMS: Program[] = ['BSW', 'MSW', 'Ph.D.'];
@@ -65,7 +66,7 @@ export function LeadForm() {
         <div className="lead__done" tabIndex={-1} ref={(el) => el?.focus({ preventScroll: true })}>
           <Icon name="check" />
           <p>
-            Thank you, {done.name}. Our admission desk will call you on +91 {done.phone} about {done.program.endsWith('.') ? done.program : `${done.program}.`} [Call back time to be confirmed]{' '}
+            Thank you, {done.name}. Our admission desk will call you on +91 {done.phone} about {done.program.endsWith('.') ? done.program : `${done.program}.`}{ph(' [Call back time to be confirmed]')}{' '}
             <a href={waLink('admissions')} target="_blank" rel="noopener noreferrer">Chat on WhatsApp while you wait</a>
           </p>
         </div>
@@ -123,7 +124,7 @@ export function LeadForm() {
         <p className="lead__fine">
           By submitting, you agree to be contacted by KCSW about admissions. Read our <a href="/privacy-policy">privacy policy</a>.{' '}
           Prefer chat? <a href={waLink('admissions')} target="_blank" rel="noopener noreferrer">WhatsApp us</a>
-          {!hasWhatsapp && ' [WhatsApp number to be confirmed]'}
+          {!hasWhatsapp && ph(' [WhatsApp number to be confirmed]')}
         </p>
       </form>
     </div>
