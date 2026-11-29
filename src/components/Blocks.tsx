@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import Gallery from '@/components/Gallery';
 import photoTour from '@/assets/img/hero-study-tour.jpg';
 import photoGathering from '@/assets/img/hero-gathering.jpg';
 import photoCounselling from '@/assets/img/photo-counselling.jpg';
@@ -196,24 +197,7 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
               </figure>
             );
           case 'gallery':
-            return (
-              <div className="gal" key={i}>
-                {b.groups.map((g) => (
-                  <section key={g.title}>
-                    <h3 className="pg__h pg__h--sub">{g.title}</h3>
-                    <p>{g.text}</p>
-                    <ul>
-                      {g.images.map((m) => (
-                        <li key={m.src} className={m.w / m.h >= 1.7 ? 'gal__wide' : undefined}>
-                          {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img src={m.src} width={m.w} height={m.h} alt={g.alt} loading="lazy" decoding="async" style={m.w / m.h >= 1.7 ? { aspectRatio: `${m.w} / ${m.h}` } : undefined} />
-                        </li>
-                      ))}
-                    </ul>
-                  </section>
-                ))}
-              </div>
-            );
+            return <Gallery key={i} groups={b.groups} />;
           case 'people':
             return (
               <ul className="people" key={i}>
