@@ -92,7 +92,6 @@ export function Admission() {
           </div>
           <div className="dl rv">
             <p className="eyebrow">Downloads</p>
-            <p className="dl__note">[Prospectus is the 2024-25 edition. Update for 2027-28]</p>
             <div className="dl__list">
               {downloads.map((d) => (
                 <SmartLink className="row rowd" href={d.href} key={d.label}>
