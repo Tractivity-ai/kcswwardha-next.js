@@ -1275,7 +1275,7 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
     title: 'Projects and publications',
     blocks: [
       H('Funded projects'),
-      P('The college reports sponsored research projects to NIRF. The faculty achievement returns for 2021-22 to 2025-26 record no externally funded projects for individual faculty members. The two records differ, and the college will confirm the details.'),
+      P('The faculty achievement returns for 2021-22 to 2025-26 record no externally funded research projects by individual faculty members. At college level, the NIRF 2026 submission reports sponsored projects as follows.'),
       { t: 'table', head: ['Year', 'Sponsored projects', 'Funding agencies', 'Amount received'], rows: [
         ['2024-25', '1', '1', 'Rs. 2,00,000'],
         ['2023-24', '3', '1', 'Rs. 4,75,000'],
