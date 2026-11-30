@@ -1058,6 +1058,8 @@ const rawPages: RawPage[] = [
         'Assistant Public Information Officer (APIO): helps the PIO.',
         'Appellate Authority: decides appeals when the applicant is not satisfied with the PIO\'s reply.',
       ),
+      H('RTI officer'),
+      P('The college\'s RTI officer is Dr. Satish G. Dhawad, Professor, Department of Social Work.'),
       H('How to apply'),
       L('Send a written request to the PIO of Kumbhalkar College of Social Work.', 'Include your name, contact details and the information you want.'),
       H('What happens next'),
@@ -1075,7 +1077,7 @@ const rawPages: RawPage[] = [
       ),
       H('Records'),
       P('All requests, replies and related letters are kept by the PIO for at least five years. The college trains staff and runs awareness programmes, and reviews this procedure every year.'),
-      TODO('Names and contact details of the PIO, APIO and Appellate Authority, and the date this procedure was approved. The old page leaves them blank.'),
+      TODO('Whether Dr. Dhawad is the PIO, and the names of the APIO and Appellate Authority, and the date this procedure was approved. The old page leaves them blank.'),
     ],
   },
   {

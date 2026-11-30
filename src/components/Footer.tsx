@@ -39,7 +39,6 @@ export function Footer() {
             <div className="soc">
               {social.map((s) => <a href={s.href} key={s.label} target="_blank" rel="noopener noreferrer">{s.label}</a>)}
             </div>
-            {!HIDE_DRAFT && <p className="ftr__note">[Instagram and other links to be confirmed]</p>}
           </div>
           <div>
             <p className="eyebrow">Quick links</p>

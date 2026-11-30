@@ -95,7 +95,7 @@ function Contact() {
           {social.map((s) => <a key={s.label} className="cl" href={s.href} target="_blank" rel="noopener noreferrer">{s.label}</a>)}
         </div>
       </div>
-      {!HIDE_DRAFT && <p className="todo"><b>To confirm</b>Office hours, WhatsApp number and a map embed.</p>}
+      {!HIDE_DRAFT && <p className="todo"><b>To confirm</b>Office hours and a map embed.</p>}
       <div className="contact__form"><LeadForm /></div>
     </div>
   );

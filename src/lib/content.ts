@@ -142,6 +142,7 @@ export const principal = {
 
 export const social = [
   { label: 'Facebook', href: 'https://www.facebook.com/kscwwardha/' },
+  { label: 'Instagram', href: 'https://www.instagram.com/sevarth.csr' },
   { label: 'YouTube', href: 'https://www.youtube.com/channel/UCPSsCtDb-Q9LClMiSvLMWWw' },
 ] as const;
 

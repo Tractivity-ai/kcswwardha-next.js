@@ -8,7 +8,7 @@ const clean = (v: string | undefined) => (v ?? '').trim();
 export const site = {
   name: 'Kumbhalkar College of Social Work',
   url: (clean(process.env.NEXT_PUBLIC_SITE_URL) || 'https://kumbhalkar-college.vercel.app').replace(/\/$/, ''),
-  whatsapp: clean(process.env.NEXT_PUBLIC_WHATSAPP).replace(/\D/g, ''),
+  whatsapp: (clean(process.env.NEXT_PUBLIC_WHATSAPP) || '919890323523').replace(/\D/g, ''),
   phone: clean(process.env.NEXT_PUBLIC_PHONE),
   email: clean(process.env.NEXT_PUBLIC_EMAIL),
   /** Admission numbers, as printed on the back cover of the 2026-27 prospectus. Shown in the header, footer and sticky bar. */
