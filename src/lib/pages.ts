@@ -1146,7 +1146,7 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
       P('Privacy requests and complaints are handled by the Principal, Dr. Chandu K. Popatkar, Kumbhalkar College of Social Work, Sevagram Road, Opp. Mahila Ashram, Wardha 442001, Maharashtra. Email: kcswwardha@rediffmail.com. Phone: 94033 39741 or 86058 79792.'),
       H('Changes to this policy'),
       P('If we change how we handle your details, we will update this page and its date.'),
-      TODO('The retention periods and the Principal as the privacy officer are proposed wording. The college should approve them and its legal adviser should read this policy before launch.'),
+      TODO('The college\'s legal adviser should read this policy before launch.'),
     ],
   },
   '+results': {
