@@ -277,6 +277,14 @@ const rawPages: RawPage[] = [
     ],
   },
   {
+    path: '/about/secretary', title: "Secretary's message", group: 'about',
+    desc: 'Message from Mr. Yugant Y. Kumbhalkar, Secretary of Rashtrasant Tukadoji Maharaj Technical and Educational Society.',
+    blocks: [
+      { t: 'people', items: [{ photo: 'yugant', name: 'Mr. Yugant Y. Kumbhalkar', role: 'Secretary' }] },
+      TODO("The Secretary's message, in his own words. A message from the Secretary is printed in Sankalp 2025-26; the college can confirm whether to use it."),
+    ],
+  },
+  {
     path: '/about/governing-body', title: 'Governing body', group: 'about',
     desc: 'Members of the governing body of Kumbhalkar College of Social Work, Wardha.',
     blocks: [

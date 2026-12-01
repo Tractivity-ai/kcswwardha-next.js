@@ -13,6 +13,7 @@ const navRaw: readonly { label: string; href: string; items: readonly Item[] }[]
   { label: 'About', href: '/about', items: [
     ['About KCSW', '/about'], ['Vision and mission', '/about#vision-mission'], ['Recognition and approvals', '/about#recognition-approvals'],
     ['About the society (RTMTES)', '/about/society'], ['Leadership and governance', '/about/leadership'],
+    ["Principal's message", '/about/principal-message'], ["Secretary's message", '/about/secretary-message'],
     ['Plans, reports and accounts', '/about/plans-reports-accounts'],
   ] },
   { label: 'Academics', href: '/academics', items: [

@@ -6,7 +6,9 @@
 export const seo: Record<string, { title: string; desc: string; h1?: string }> = {
   '/about': { title: 'About Kumbhalkar College of Social Work', desc: 'Social work education in Sevagram, Wardha since 1993. Kumbhalkar College of Social Work is NAAC A+ accredited and affiliated to RTM Nagpur University.', h1: 'About Kumbhalkar College of Social Work' },
   '/about/society': { title: 'About the Society (RTMTES)', desc: 'The Rashtrasant Tukadoji Maharaj Technical and Educational Society, which runs Kumbhalkar College of Social Work in Wardha.' },
-  '/about/leadership': { title: 'Principal, Governing Body and Leadership', desc: 'Meet the Principal and the governing body of Kumbhalkar College of Social Work, Wardha, and find the controller of examinations.' },
+  '/about/leadership': { title: 'Governing Body and Leadership', desc: 'Meet the governing body of Kumbhalkar College of Social Work, Wardha, and find the controller of examinations.' },
+  '/about/principal-message': { title: "Principal's Message", desc: 'A message from Dr. Chandu K. Popatkar, Principal of Kumbhalkar College of Social Work, Wardha.' },
+  '/about/secretary-message': { title: "Secretary's Message", desc: 'A message from Mr. Yugant Y. Kumbhalkar, Secretary of the society that runs Kumbhalkar College of Social Work, Wardha.' },
   '/about/plans-reports-accounts': { title: 'Annual Reports, Plans and Accounts', desc: 'Institutional plans, annual reports and audited accounts of Kumbhalkar College of Social Work, Wardha, available year by year.' },
   '/academics': { title: 'BSW, MSW and Ph.D. Programmes in Wardha', desc: 'Social work programmes at Kumbhalkar College of Social Work, Wardha: BSW (three years), MSW (two years) and Ph.D., with supervised field work.', h1: 'BSW, MSW and Ph.D. programmes' },
   '/academics/bsw': { title: 'BSW (Bachelor of Social Work) Course, Wardha', desc: 'Three-year, six-semester BSW at Kumbhalkar College of Social Work, Wardha, affiliated to RTM Nagpur University, with practicum and field work.' },
