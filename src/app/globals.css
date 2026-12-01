@@ -390,7 +390,7 @@ dialog.sheet::backdrop{background:var(--maroon-d)}
 .pr__fig{grid-area:fig}
 .pr__txt{grid-area:txt}
 .pr__fig .ph{position:relative}
-.pr__fig img{width:100%;aspect-ratio:37/25;object-fit:cover}
+.pr__fig img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%}
 .pr__name{margin-top:30px}
 .pr__name h3{font:500 27px/1.15 var(--serif)}
 .pr__name .role{font-size:15px;font-weight:600;color:var(--maroon);margin-top:6px}
