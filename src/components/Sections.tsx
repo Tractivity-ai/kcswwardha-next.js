@@ -88,7 +88,7 @@ export function Admission() {
             </ol>
             <div className="adm__cta rv">
               <a className="btn btn--gold btn--lg" href={APPLY_FORM} target="_blank" rel="noopener noreferrer"><span><T k="apply" /></span><Arrow /></a>
-              {!HIDE_DRAFT && <p className="adm__last">Last date to apply: [to be confirmed]</p>}
+              <p className="adm__last">Last date to apply: as per University circular</p>
             </div>
           </div>
           <div className="dl rv">

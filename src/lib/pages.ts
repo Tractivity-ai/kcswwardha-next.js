@@ -1287,7 +1287,7 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
       { t: 'docs', items: [docs.admissionProcedure, docs.fees, docs.prospectus], title: 'Before you apply' },
       P('If you would like a call before you apply, leave your number in the call back form on the home page or on the contact page.'),
       TODO('The old form is a Google Form. The plan asks for a college-branded form with document upload, application tracking and a separate Ph.D. application. This needs a decision on where applications are stored and who handles them.'),
-      TODO('Last date to apply and the list of documents for each programme.'),
+      TODO('The list of documents for each programme.'),
     ],
   },
   '+projects': {

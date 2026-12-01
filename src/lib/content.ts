@@ -90,7 +90,6 @@ export const downloads = [
 export const notices = [
   { date: '1 July 2026', title: docs.phdSeats.label, href: docs.phdSeats.href },
   { date: 'December 2025', title: docs.phdSchedule.label, href: docs.phdSchedule.href },
-  { date: '[DATE]', title: '[Latest circular to be added]', href: '/information/notices' },
 ] as const;
 
 export const lifePhotos = [
