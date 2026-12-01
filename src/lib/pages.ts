@@ -252,6 +252,7 @@ const rawPages: RawPage[] = [
     desc: 'Message from Dr. Chandu K. Popatkar, Principal of Kumbhalkar College of Social Work, Wardha.',
     lead: 'A message to students, staff and parents.',
     blocks: [
+      { t: 'people', items: [{ photo: 'principal', name: 'Dr. Chandu K. Popatkar', role: 'Principal (B.Sc., M.S.W., NET, B.J., Ph.D.)' }] },
       P('Dear Students, Staff and Parents,'),
       P('Welcome to the new session of our college. Our commitment at Kumbhalkar College of Social Work, Wardha, is to provide a safe and intellectually challenging environment. We want students to become innovative thinkers, creative problem solvers and inspired learners, ready to thrive in the twenty-first century.'),
       P('High standards for every student are the foundation of our college. We expect strong academic performance, active co-curricular participation and responsible citizenship. We are proud to ask each student to keep up the record of achievement and contribution that has been the legacy of Kumbhalkar College students. It is our students\' contribution that makes this an exceptional learning community. Full participation in academic and co-curricular programmes, and a willingness to act responsibly, are what make the year successful and enjoyable for everyone.'),
@@ -273,7 +274,6 @@ const rawPages: RawPage[] = [
         'Contribute to the local and global community in a respectful and collaborative way',
       ),
       P('I wish you all a wonderful college year. If I can help in any way, please do not hesitate to contact me. My door is always open. I am honoured to serve as your Principal.'),
-      { t: 'people', items: [{ photo: 'principal', name: 'Dr. Chandu K. Popatkar', role: 'Principal (B.Sc., M.S.W., NET, B.J., Ph.D.)' }] },
     ],
   },
   {
