@@ -484,6 +484,7 @@ const rawPages: RawPage[] = [
       { t: 'cta', label: 'Open the admission form', href: 'https://forms.gle/hwxwjpRg2chMeUoF9', external: true },
       P('The last date to apply and the merit list dates follow the university notification each year. The details on this page are from the 2026-27 prospectus and may change for 2027-28.'),
       { t: 'docs', items: [docs.prospectus, docs.admissionProcedure, docs.fees], title: 'Download' },
+      TODO('Prospectuses of 2022-23 to 2025-26, so that the last three to five years are available as PDFs.'),
       H('Medical examination'),
       P('Under the guidelines of Rashtrasant Tukadoji Maharaj Nagpur University, every student must have a medical examination by a qualified medical officer at admission. The college has separate forms for male and female students. See the Health facilities page.'),
       H('Programmes, seats and eligibility'),
@@ -732,8 +733,8 @@ const rawPages: RawPage[] = [
     desc: 'The college magazine of Kumbhalkar College of Social Work, Wardha.',
     blocks: [
       P('Sankalp is the annual magazine of the college. It carries messages from the President, Secretary and Principal, articles by students and faculty, reports of the college committees and photographs of the year\'s programmes.'),
-      { t: 'docs', items: [{ label: 'Sankalp 2025-26 (annual magazine)', href: '/documents/sankalp-2026.pdf', note: 'Large file, about 53 MB' }, { label: 'Sankalp 2025 (annual magazine)', href: '/documents/sankalp-2025.pdf', note: 'Large file, about 41 MB' }], title: 'Annual magazine' },
-      { t: 'embed', href: docs.magazine.href, title: 'College magazine (earlier edition, PDF)' },
+      { t: 'docs', items: [{ label: 'Sankalp 2025-26 (annual magazine)', href: '/documents/sankalp-2026.pdf', note: 'Large file, about 53 MB' }, { label: 'Sankalp 2024-25 (annual magazine)', href: '/documents/sankalp-2025.pdf', note: 'Large file, about 41 MB' }, { label: 'Sankalp 2022-23 (annual magazine)', href: docs.magazine.href, note: 'About 14 MB' }], title: 'Annual magazine, latest first' },
+      TODO('The Sankalp 2023-24 issue, to complete the last five years.'),
 
     ],
   },
