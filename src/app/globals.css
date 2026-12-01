@@ -406,6 +406,7 @@ dialog.sheet::backdrop{background:var(--maroon-d)}
   .pr__txt{align-self:start}
   .pr__fig{align-self:center}
   .pr__txt blockquote{font-size:clamp(24px,2.4vw,32px);line-height:1.35;margin-top:0}
+  .pr__fig img{aspect-ratio:1/1;object-position:50% 12%}
   .pr__name{margin-top:36px}.pr__name h3{font-size:28px}.pr__name .role{font-size:15.5px}.pr__name .cred{font-size:14px}
   .pr__draft{font-size:13px;margin-top:14px}
   .pr__txt .lnk{margin-top:18px}
