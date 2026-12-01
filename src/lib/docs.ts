@@ -25,7 +25,7 @@ export const docs = {
   iqacMou: { label: 'IQAC MOUs', href: dl('mou.pdf') },
   ssr: { label: 'Self Study Report (SSR)', href: dl('KCSW SSR.pdf') },
   peerTeam: { label: 'NAAC Peer Team Report, 2022', href: dl('NAAC_PEER_TEAM_REPORT_2022.pdf') },
-  naacCertificate: { label: 'NAAC certificate', href: 'https://kcswwardha.in/pdf/NAAC_CERTIficate_FINAL.pdf' },
+  naacCertificate: { label: 'NAAC certificate', href: '/documents/naac-certificate.pdf' },
   nirf2026Overall: { label: 'NIRF 2026, overall', href: dl('NIRF_2026_OVERALL.pdf') },
   nirf2026College: { label: 'NIRF 2026, college category', href: dl('NIRF2026_COLLEGE.pdf') },
   nirf2023Overall: { label: 'NIRF 2023, overall', href: dl('NIRF_2023_OVERALL.pdf') },
