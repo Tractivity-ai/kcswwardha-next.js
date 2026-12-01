@@ -281,7 +281,15 @@ const rawPages: RawPage[] = [
     desc: 'Message from Mr. Yugant Y. Kumbhalkar, Secretary of Rashtrasant Tukadoji Maharaj Technical and Educational Society.',
     blocks: [
       { t: 'people', items: [{ photo: 'yugant', name: 'Mr. Yugant Y. Kumbhalkar', role: 'Secretary' }] },
-      TODO("The Secretary's message, in his own words. A message from the Secretary is printed in Sankalp 2025-26; the college can confirm whether to use it."),
+      P('Dear students, parents and well-wishers,'),
+      P('I am delighted to welcome you to the Kumbhalkar College of Social Work, Wardha family. Since 1993, the Rashtrasant Tukdoji Maharaj Technical and Education Society, Nagpur, has worked steadily for the all-round development of students through socially engaged, quality and value-based education. Aware of the educational, social and technological needs of changing times, the society has always aimed to shape capable, sensitive and responsible citizens.'),
+      P('Kumbhalkar College of Social Work is not only a college that awards degrees. It is a capable centre of learning that builds awareness of social change, professional skills, a research outlook and service-minded leadership. With a capable Principal, experienced faculty, up-to-date academic facilities, field training and hands-on social work experience, we are committed to the all-round development of every student.'),
+      P('In today\'s world, technology, innovation and sustainable development must go together with education. With this in mind, the college has deepened its commitment to society through Corporate Social Responsibility (CSR) initiatives. This year, modern robotics labs were set up in five Zilla Parishad schools, giving rural students an introduction to current technology and a chance to build skills. The college also carried out a borewell recharge project for 50 farmers in Wardha district, an important step for water conservation, environmental protection and sustainable agriculture.'),
+      P('The college has adopted the Sustainable Development Goals declared by the United Nations, and has run continuing activities in education, health, environmental protection, gender equality, social justice, water conservation and community development. Our main aim is to build a wider outlook, social responsibility and an awareness of sustainable development among students.'),
+      P('I believe that social work is not only a professional discipline. It is a movement based on life values, in service of humanity. Real progress is in creating leaders who bring positive change to society through knowledge, skill, ethics and sensitivity. I hope you will all join this journey of learning, develop your abilities, contribute to the good of society and become effective carriers of social change at national and global levels.'),
+      P('My heartfelt wishes for your bright, successful and socially engaged future.'),
+      P('Mr. Yugant Yogesh Kumbhalkar, Secretary, Rashtrasant Tukdoji Maharaj Technical and Education Society, Nagpur.'),
+      P('Translated from the Marathi message in Sankalp 2025-26, the annual magazine of the college.'),
     ],
   },
   {

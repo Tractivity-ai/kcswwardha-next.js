@@ -19,7 +19,7 @@ export const layout = [
     lead: 'A message to students, staff and parents.', sources: ['/about/principal'] },
   { path: '/about/secretary-message', group: 'about', owner: 'Management', title: "Secretary's message",
     desc: 'Message from Mr. Yugant Y. Kumbhalkar, Secretary of Rashtrasant Tukadoji Maharaj Technical and Educational Society.',
-    sources: ['/about/secretary'] },
+    lead: 'A message to students, parents and well-wishers.', sources: ['/about/secretary'] },
   { path: '/about/plans-reports-accounts', group: 'about', owner: 'Accounts office and IQAC', title: 'Plans, reports and accounts',
     desc: 'Institutional development plan, annual reports and audited annual accounts of Kumbhalkar College of Social Work, Wardha.',
     lead: 'Planning documents, annual reports and audited accounts, year by year.', sources: ['+plans', '/notices/accounts'] },
