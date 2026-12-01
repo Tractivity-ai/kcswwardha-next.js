@@ -1020,7 +1020,7 @@ const rawPages: RawPage[] = [
         ['2', 'Dr. Varsha B. Patil', 'Member'],
         ['3', 'Mr. Rajesh K. Kumbhalkar', 'Member'],
       ] },
-      { t: 'docs', items: [disclosure.sgrc] },
+      { t: 'docs', items: [{ label: 'College notice of the Students Grievances Redressal Committee, 2026', href: '/documents/sgrc-notice-2026.pdf' }, disclosure.sgrc] },
       H('Examination related grievances'),
       P('Questions about internal assessment marks go to the concerned teacher, who replies within 3 days. If the student is still not satisfied, they may represent the matter to the Principal.'),
       P('For university examinations, the college submits requests to the university. Errors in exam forms must reach the university within 3 days of the notice, and errors in a hall ticket (name or subject) within 7 days. A student who wants recounting of marks applies through the college office within a week of the result.'),
