@@ -1434,7 +1434,6 @@ const TOP_PHOTO: Record<string, Extract<Block, { t: 'photo' }>> = {
   '/committees': { t: 'photo', key: 'counselling', alt: 'Faculty and guests on the dais at a college programme', caption: 'A programme at the college' },
   '/student-life/alumni': { t: 'photo', key: 'convocation', alt: 'Graduates holding their degree certificates at the convocation ceremony', caption: 'Graduates at the convocation ceremony, 1 August 2026' },
   '/academics/faculty-staff': { t: 'photo', key: 'faculty', alt: 'Faculty and staff holding copies of a newly released book', caption: 'Faculty and staff with a newly released book' },
-  '/research/collaborations-consultancy': { t: 'photo', key: 'mou', alt: 'Two representatives exchanging a memorandum of understanding document', caption: 'Exchange of a memorandum of understanding' },
   '/information/news-events': { t: 'photo', key: 'gathering', alt: 'Students, faculty and guests at the annual gathering', caption: 'The annual gathering' },
 };
 
@@ -1449,7 +1448,7 @@ const RELATED: Record<string, { label: string; href: string }[]> = {
   '/admissions': [RL('BSW programme details', '/academics/bsw'), RL('MSW programme details', '/academics/msw'), RL('Ph.D. admission', '/research/phd'), RL('Apply online', '/admissions/apply'), RL('Notices and circulars', '/information/notices')],
   '/admissions/apply': [RL('BSW programme details', '/academics/bsw'), RL('MSW programme details', '/academics/msw'), RL('Ph.D. in Social Work', '/research/phd'), RL('Admission questions and answers', '/#faq'), RL('Contact the admission office', '/contact')],
   '/research/phd': [RL('Dr. Kailash Satyarthi Research Center', '/research/research-centre'), RL('Research projects and publications', '/research/projects-publications'), RL('Apply for admission', '/admissions'), RL('Notices and circulars', '/information/notices')],
-  '/research/research-centre': [RL('Ph.D. in Social Work', '/research/phd'), RL('Research projects and publications', '/research/projects-publications'), RL('Collaborations and consultancy', '/research/collaborations-consultancy')],
+  '/research/research-centre': [RL('Ph.D. in Social Work', '/research/phd'), RL('Research projects and publications', '/research/projects-publications')],
   '/student-life/placement': [RL('Bachelor of Social Work (BSW)', '/academics/bsw'), RL('Master of Social Work (MSW)', '/academics/msw'), RL('Alumni association', '/student-life/alumni'), RL('Fieldwork and practicum', '/academics/fieldwork')],
   '/student-life/nss-sports': [RL('Fieldwork and practicum', '/academics/fieldwork'), RL('Committees', '/committees'), RL('Photo gallery', '/information/gallery'), RL('Training and placement', '/student-life/placement')],
   '/quality/naac-nirf-aqar': [RL('Internal Quality Assurance Cell (IQAC)', '/quality/iqac'), RL('About the college', '/about'), RL('Admissions 2027-28', '/admissions'), RL('Annual reports and accounts', '/about/plans-reports-accounts')],

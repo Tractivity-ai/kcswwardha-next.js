@@ -27,7 +27,6 @@ const navRaw: readonly { label: string; href: string; items: readonly Item[] }[]
   ] },
   { label: 'Research', href: '/research/research-centre', items: [
     ['Dr. Kailash Satyarthi Research Center', '/research/research-centre'], ['Ph.D. in Social Work', '/research/phd'], ['Projects and publications', '/research/projects-publications'],
-    ['Collaborations, consultancy and incubation', '/research/collaborations-consultancy'],
   ] },
   { label: 'Quality', href: '/quality/iqac', items: [
     ['IQAC and feedback', '/quality/iqac'], ['NAAC, NIRF and AQAR', '/quality/naac-nirf-aqar'],

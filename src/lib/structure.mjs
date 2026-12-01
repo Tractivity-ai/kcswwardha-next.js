@@ -50,9 +50,6 @@ export const layout = [
   { path: '/research/projects-publications', group: 'research', owner: 'Research cell and library', title: 'Projects and publications',
     desc: 'Funded and consultancy projects, publications, conferences and seminars at Kumbhalkar College of Social Work, Wardha.',
     lead: 'Research projects, publications and academic events.', sources: ['+projects'] },
-  { path: '/research/collaborations-consultancy', group: 'research', owner: 'Research cell and CSR cell', title: 'Collaborations, consultancy and incubation',
-    desc: 'Academic and industry collaborations, the CSR, project and NGO consultancy cell, and the incubation centre of Kumbhalkar College of Social Work, Wardha.',
-    sources: ['/quality/csr-cell', '/campus/incubation-centre'] },
   // Quality
   { path: '/quality/iqac', group: 'quality', owner: 'IQAC', sources: ['/quality/iqac', '/notices/feedback'] },
   { path: '/quality/naac-nirf-aqar', group: 'quality', owner: 'IQAC', title: 'NAAC, NIRF and AQAR',

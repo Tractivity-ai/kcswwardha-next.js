@@ -1,9 +1,9 @@
 /**
  * Launch switch for the visible placeholders ("To confirm" boxes and [bracketed] text).
- * Set NEXT_PUBLIC_HIDE_PLACEHOLDERS=1 in Vercel and redeploy to hide them all.
- * Leave it unset while the college is still supplying the missing facts.
+ * Hidden by default, so the live site never shows them.
+ * Set NEXT_PUBLIC_HIDE_PLACEHOLDERS=0 to show them again while reviewing what is still missing.
  */
-export const HIDE_DRAFT = process.env.NEXT_PUBLIC_HIDE_PLACEHOLDERS === '1';
+export const HIDE_DRAFT = process.env.NEXT_PUBLIC_HIDE_PLACEHOLDERS !== '0';
 
 /** True for a cell that holds only a bracketed placeholder, e.g. "[to confirm]". */
 export const isPh = (s: string) => /^\s*\[[^\]]*\]\s*$/.test(s);
