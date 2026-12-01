@@ -1210,7 +1210,8 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
       H('Institutional development plan'),
       TODO('The institutional development plan (the IQAC perspective plan can be adapted). Upload as a PDF.'),
       H('Annual reports'),
-      TODO('Annual reports, year by year, as PDFs.'),
+      { t: 'docs', items: aqar, title: 'Annual Quality Assurance Reports (AQAR)' },
+      TODO('Annual reports, year by year, as PDFs, and the AQAR reports after 2019-20.'),
     ],
   },
   '+aqar': {

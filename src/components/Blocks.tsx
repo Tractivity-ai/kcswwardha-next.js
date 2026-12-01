@@ -103,7 +103,19 @@ function Contact() {
 
 const PHOTOS = { tour: photoTour, gathering: photoGathering, counselling: photoCounselling, bus1: photoBus1, bus2: photoBus2, toilet: photoToilet, cricket: photoCricket, nssTeam: photoNssTeam, convocation: photoConvocation, faculty: photoFaculty, mou: photoMou } as const;
 
-export function Blocks({ blocks }: { blocks: Block[] }) {
+/** At launch, a heading whose content is only a hidden "To confirm" box would be left empty, so it is dropped too. */
+function dropEmptyHeadings(blocks: Block[]): Block[] {
+  if (!HIDE_DRAFT) return blocks;
+  return blocks.filter((b, i) => {
+    if (b.t !== 'h') return true;
+    const next = blocks.slice(i + 1).find((n) => n.t !== 'todo');
+    const nextIsTodo = blocks[i + 1]?.t === 'todo';
+    return !(nextIsTodo && (!next || next.t === 'h')) && !(blocks[i + 1] === undefined);
+  });
+}
+
+export function Blocks({ blocks: all }: { blocks: Block[] }) {
+  const blocks = dropEmptyHeadings(all);
   return (
     <>
       {blocks.map((b, i) => {
