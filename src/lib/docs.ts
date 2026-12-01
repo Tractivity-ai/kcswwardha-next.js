@@ -74,7 +74,7 @@ const dd = (file: string, label: string): Doc => ({ label, href: `/docs/disclosu
 export const disclosure = {
   sgrc: dd('students-grievance-redressal-committee', 'Students Grievance Redressal Committee'),
   iqac: dd('iqac-committee', 'IQAC members'),
-  icc: dd('internal-complaints-committee', 'Internal Complaints Committee'),
+  icc: dd('internal-complaints-committee', 'College notice of the Internal Complaints Committee, 2026'),
   library: dd('library-information-2025-26', 'Library information sheet, 2025-26'),
   fieldwork: dd('fieldwork-agencies-2025-26', 'Fieldwork agencies, 2025-26'),
   lab: dd('social-work-practical-laboratory-equipment', 'Social work practical laboratory equipment'),
