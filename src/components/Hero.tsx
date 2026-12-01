@@ -53,6 +53,13 @@ const FACTS = [
 
 export function Hero() {
   const [i, setI] = useState(0);
+  const [late, setLate] = useState(false); // later slides load their pictures only after the first one is on screen
+  useEffect(() => {
+    const go = () => setLate(true);
+    if (document.readyState === 'complete') { const t = setTimeout(go, 800); return () => clearTimeout(t); }
+    window.addEventListener('load', go, { once: true });
+    return () => window.removeEventListener('load', go);
+  }, []);
     const [hold, setHold] = useState(false); // keyboard focus is inside the banner
     const touch = useRef<number | null>(null);
   const n = SLIDES.length;
@@ -83,8 +90,8 @@ export function Hero() {
         <div className="hero__media" aria-hidden="true">
           {SLIDES.map((s, k) => (
             <div key={k} className={`hero__slide${k === i ? ' on' : ''}`} style={{ ['--pos' as string]: s.pos }}>
-              <Image className={s.imgM ? 'hd' : undefined} src={s.img} alt="" fill priority={k === 0} sizes="100vw" quality={80} />
-              {s.imgM && <Image className="hm" src={s.imgM} alt="" fill sizes="100vw" quality={80} />}
+              {(k === 0 || late) && <Image className={s.imgM ? 'hd' : undefined} src={s.img} alt="" fill priority={k === 0} sizes="100vw" quality={80} />}
+              {s.imgM && (k === 0 || late) && <Image className="hm" src={s.imgM} alt="" fill priority={k === 0} sizes="100vw" quality={80} />}
             </div>
           ))}
           <div className="hero__tint" />

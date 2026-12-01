@@ -230,7 +230,7 @@ export function Principal() {
           </div>
           <div className="pr__txt rv">
             <blockquote className="serif it">{pr.excerpt}</blockquote>
-            <Link className="lnk lnk--u" href="/about/leadership">Read the full message<Arrow /></Link>
+            <Link className="lnk lnk--u" href="/about/principal-message">Read the full message<Arrow /></Link>
           </div>
         </div>
       </div>
