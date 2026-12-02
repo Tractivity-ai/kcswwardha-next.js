@@ -811,7 +811,6 @@ const rawPages: RawPage[] = [
     desc: 'Internal Quality Assurance Cell (IQAC) of Kumbhalkar College of Social Work, Wardha: members, minutes and MOUs.',
     lead: 'The Internal Quality Assurance Cell.',
     blocks: [
-      P('For 2025-26 the IQAC is coordinated by Dr. Rameshwar Vhandkar. This year the cell compiled and updated NAAC documents, encouraged modern teaching methods, ran a Faculty Development Programme, and began skill and career activities for students.'),
       H('Members'),
       { t: 'table', head: ['No.', 'Name', 'Role in the IQAC'], rows: [
         ['1', 'Dr. Chandu K. Popatkar', 'Chairman, Principal'],

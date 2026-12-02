@@ -22,7 +22,7 @@ export const docs = {
   elibrary: { label: 'E-library', href: dl('elibrary.pdf') },
   library: { label: 'Library department', href: dl('library.pdf') },
   iqacMinutes: { label: 'IQAC minutes of meeting', href: dl('minutesofmeeting.pdf') },
-  iqacMou: { label: 'IQAC MOUs', href: dl('mou.pdf') },
+  iqacMou: { label: 'MoUs', href: dl('mou.pdf') },
   ssr: { label: 'Self Study Report (SSR)', href: dl('KCSW SSR.pdf') },
   peerTeam: { label: 'NAAC Peer Team Report, 2022', href: dl('NAAC_PEER_TEAM_REPORT_2022.pdf') },
   naacCertificate: { label: 'NAAC certificate', href: '/documents/naac-certificate.pdf' },
