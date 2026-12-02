@@ -11,7 +11,7 @@ import { APPLY_FORM } from './content';
 import { tc } from './tc';
 
 export type Block =
-  | { t: 'p'; text: string }
+  | { t: 'p'; text: string; strong?: boolean }
   | { t: 'h'; text: string; id?: string; sub?: boolean }
   | { t: 'toc' }
   | { t: 'list'; items: string[]; ordered?: boolean }
@@ -84,8 +84,8 @@ const GALLERY_TABS: { title: string; text: string; parts: string[] }[] = [
     parts: ['Educational visits', 'Institutional visits and study tours', 'Study tours', 'New: fieldwork'] },
   { title: 'Awareness campaigns', text: 'Rallies, street campaigns and sessions with communities, including World Toilet Day and the Sustainable Development Goals programmes.',
     parts: ['Awareness campaigns', 'World Toilet Day, 19 November', 'Programmes for the Sustainable Development Goals', 'New: awareness'] },
-  { title: 'Adopted schools', text: 'The college adopted five schools in Wardha district to raise the quality of education. These photographs are from visits to them.',
-    parts: ['Schools adopted in Wardha district', 'New: schools'] },
+  { title: 'CSR activities', text: 'The college adopted five schools in Wardha district to raise the quality of education. These photographs are from visits to them.',
+    parts: ['CSR activities', 'New: schools'] },
   { title: 'NSS, sports and competitions', text: 'NSS rallies, cricket and other sports, a street play competition and skills training.',
     parts: ['NSS, sports and student events', 'Sports', 'Competitions and skills training'] },
   { title: 'Classroom and campus', text: 'Faculty, classroom sessions, orientation and career talks on the campus.',
@@ -287,14 +287,14 @@ const rawPages: RawPage[] = [
       P('We invite young change-makers like you to be a part of our vibrant community, where you will have the opportunity to explore your passions, hone your skills, and make a meaningful impact in society. Whether your interests lie in working with children, empowering communities, advocating for social justice, or addressing mental health challenges, our college provides the platform and support to turn your aspirations into reality.'),
       P('Our emphasis on holistic development extends beyond academics, with a range of extracurricular activities, community service initiatives, and leadership programs designed to nurture well-rounded individuals. We believe in equipping our students with not only professional skills but also a sense of social responsibility and global citizenship.'),
       P('As we strive towards excellence, we invite you to join us on this transformative journey of learning, growth, and impact. Together, let us shape the future of social work and create a brighter, more inclusive world for generations to come.'),
-      P('Yugant Yogesh Kumbhalkar, Secretary, Rashtrasant Tukdoji Maharaj Technical & Education Society, Nagpur.'),
+      { t: 'p', strong: true, text: 'Yugant Yogesh Kumbhalkar, Secretary, Rashtrasant Tukdoji Maharaj Technical & Education Society, Nagpur.' },
     ],
   },
   {
     path: '/about/governing-body', title: 'Governing body', group: 'about',
     desc: 'Members of the governing body of Kumbhalkar College of Social Work, Wardha.',
     blocks: [
-      P('The governing body of Rashtrasant Tukadoji Maharaj Technical and Educational Society, Ganeshpeth, Nagpur, which runs the college. Names and designations are as printed in the prospectus 2026-27 and in Sankalp 2025-26.'),
+      P('The governing body of Rashtrasant Tukadoji Maharaj Technical and Educational Society, Ganeshpeth, Nagpur, which runs the college.'),
       { t: 'people', items: [
         { photo: 'prakash', name: 'Mr. Prakash K. Kumbhalkar', role: 'President' },
         { photo: 'vanita', name: 'Ms. Vanita D. Rewatkar', role: 'Vice-President' },
@@ -750,7 +750,7 @@ const rawPages: RawPage[] = [
         { title: 'World Toilet Day, 19 November', text: 'Students of the college marked World Toilet Day with Sustainable Development Goal posters on sanitation, water and equality.', alt: 'Students holding Sustainable Development Goal posters on World Toilet Day', images: [{ src: '/gallery/toilet-day-1.jpg', w: 1400, h: 788 }, { src: '/gallery/toilet-day-station.jpg', w: 1280, h: 720 }, { src: '/gallery/toilet-day-2.jpg', w: 900, h: 1600 }] },
         { title: 'Sports', text: 'The college cricket team with faculty, the pitch puja before a cricket tournament, medal winners at an inter-collegiate sports meet, and a karate championship win.', alt: 'College sportspersons with faculty', images: [{ src: '/gallery/cricket.jpg', w: 1400, h: 784 }, { src: '/gallery/medalists.jpg', w: 1280, h: 720 }, { src: '/gallery/cricket-puja.jpg', w: 1400, h: 1050 }, { src: '/gallery/karate.jpg', w: 750, h: 562 }] },
         { title: 'Study tours', text: 'BSW and MSW students and faculty setting out on educational study tours.', alt: 'Students and faculty in front of a study tour bus', images: [{ src: '/gallery/study-tour-1.jpg', w: 1400, h: 1050 }, { src: '/gallery/study-tour-2.jpg', w: 1400, h: 788 }] },
-        { title: 'Schools adopted in Wardha district', text: 'The college adopted five schools in Wardha district to raise the quality of education. These photographs are from the opening of a robotics and STEM lab at a municipal primary school.', alt: 'Opening of a robotics and STEM lab at a municipal primary school in Wardha', images: [{ src: '/gallery/school-1.jpg', w: 720, h: 439 }, { src: '/gallery/school-2.jpg', w: 720, h: 439 }, { src: '/gallery/school-3.jpg', w: 720, h: 438 }, { src: '/gallery/stem-lab-1.jpg', w: 1500, h: 1000 }, { src: '/gallery/stem-lab-2.jpg', w: 1500, h: 1000 }, { src: '/gallery/stem-lab-3.jpg', w: 1500, h: 1000 }] },
+        { title: 'CSR activities', text: 'The college adopted five schools in Wardha district to raise the quality of education. These photographs are from the opening of a robotics and STEM lab at a municipal primary school.', alt: 'Opening of a robotics and STEM lab at a municipal primary school in Wardha', images: [{ src: '/gallery/school-1.jpg', w: 720, h: 439 }, { src: '/gallery/school-2.jpg', w: 720, h: 439 }, { src: '/gallery/school-3.jpg', w: 720, h: 438 }, { src: '/gallery/stem-lab-1.jpg', w: 1500, h: 1000 }, { src: '/gallery/stem-lab-2.jpg', w: 1500, h: 1000 }, { src: '/gallery/stem-lab-3.jpg', w: 1500, h: 1000 }] },
         { title: 'Programmes for the Sustainable Development Goals', text: 'International Day of Education at a Zilla Parishad school, and a World AIDS Day rally with posters made by social work students.', alt: 'Students and staff at a Sustainable Development Goals programme', images: [{ src: '/gallery/sdg-2.jpg', w: 720, h: 441 }, { src: '/gallery/sdg-3.jpg', w: 720, h: 440 }] },
         { title: 'Orientation and awareness sessions', text: 'Sessions for students on research guidance and SWAYAM online courses, and the Career Cell series where professionals speak with students.', alt: 'Students at an orientation and awareness session in the college', images: [{ src: '/gallery/talks-2.jpg', w: 720, h: 379 }, { src: '/gallery/talks-3.jpg', w: 720, h: 441 }] },
         { title: 'Institutional visits and study tours', text: 'MSW and BSW students visit hospitals, schools, government offices and voluntary organisations in Wardha, Sawangi (Meghe), Mozari and Amravati district, as part of fieldwork learning.', alt: 'Students on an institutional visit or study tour', images: [{ src: '/gallery/visits-1.jpg', w: 720, h: 379 }, { src: '/gallery/visits-2.jpg', w: 720, h: 368 }, { src: '/gallery/visits-3.jpg', w: 720, h: 378 }, { src: '/gallery/visits-4.jpg', w: 720, h: 441 }, { src: '/gallery/visits-5.jpg', w: 720, h: 440 }, { src: '/gallery/visits-6.jpg', w: 720, h: 440 }] },
@@ -789,7 +789,6 @@ const rawPages: RawPage[] = [
   { title: 'New: year', text: '', alt: 'Staff and students at the college', images: [{ src: '/gallery/building-group.jpg', w: 1600, h: 1008, alt: 'Staff and students in front of the college building decorated with tricolour bunting' }] },
 ]) },
       TODO('Photographs from earlier years and from the programmes after the magazine went to print, with the event name and date for each.'),
-      { t: 'docs', items: [docs.naacCertificate] },
     ],
   },
   {
@@ -1429,7 +1428,6 @@ const TOP_PHOTO: Record<string, Extract<Block, { t: 'photo' }>> = {
   '/student-life/nss-sports': { t: 'photo', key: 'cricket', alt: 'The college cricket team with faculty', caption: 'The college cricket team with faculty' },
   '/committees': { t: 'photo', key: 'counselling', alt: 'Faculty and guests on the dais at a college programme', caption: 'A programme at the college' },
   '/student-life/alumni': { t: 'photo', key: 'convocation', alt: 'Graduates holding their degree certificates at the convocation ceremony', caption: 'Graduates at the convocation ceremony, 1 August 2026' },
-  '/academics/faculty-staff': { t: 'photo', key: 'faculty', alt: 'Faculty and staff holding copies of a newly released book', caption: 'Faculty and staff with a newly released book' },
   '/information/news-events': { t: 'photo', key: 'gathering', alt: 'Students, faculty and guests at the annual gathering', caption: 'The annual gathering' },
 };
 

@@ -121,7 +121,7 @@ export function Blocks({ blocks: all }: { blocks: Block[] }) {
       {blocks.map((b, i) => {
         switch (b.t) {
           case 'p':
-            return <p className="pg__p" key={i}>{b.text}</p>;
+            return <p className="pg__p" key={i}>{b.strong ? <strong>{b.text}</strong> : b.text}</p>;
           case 'h':
             return b.sub
               ? <h3 className="pg__h pg__h--sub" key={i}>{b.text}</h3>

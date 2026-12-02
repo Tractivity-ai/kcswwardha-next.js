@@ -144,7 +144,7 @@ export const social = [
   { label: 'YouTube', href: 'https://www.youtube.com/channel/UCPSsCtDb-Q9LClMiSvLMWWw' },
 ] as const;
 
-/** Eight key links in the footer, as in the website plan. */
+/** Key links in the footer. */
 const quickLinksRaw = [
   { label: 'NAAC and NIRF', href: '/quality/naac' },
   { label: 'AQAR', href: '/quality/aqar' },
@@ -154,5 +154,15 @@ const quickLinksRaw = [
   { label: 'Annual reports and accounts', href: '/about/plans-reports-accounts' },
   { label: 'Notices', href: '/information/notices' },
   { label: 'Contact', href: '/contact' },
+  { label: 'Admissions 2027-28', href: '/admissions' },
+  { label: 'Apply online', href: '/admissions/apply' },
+  { label: 'Prospectus 2026-27', href: '/documents/prospectus-2026-27.pdf' },
+  { label: 'IQAC', href: '/quality/iqac' },
+  { label: 'Feedback', href: '/quality/feedback' },
+  { label: 'Faculty and staff', href: '/academics/faculty-staff' },
+  { label: 'Student life', href: '/student-life' },
+  { label: 'Alumni', href: '/student-life/alumni' },
+  { label: 'Gallery', href: '/information/gallery' },
+  { label: 'News and events', href: '/information/news-events' },
 ] as const;
 export const quickLinks = quickLinksRaw.map((q) => ({ ...q, label: tc(q.label) }));
