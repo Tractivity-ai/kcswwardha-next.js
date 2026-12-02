@@ -6,6 +6,7 @@ import photoTour from '@/assets/img/hero-study-tour.jpg';
 import photoGathering from '@/assets/img/hero-gathering.jpg';
 import photoCounselling from '@/assets/img/photo-counselling.jpg';
 import photoBus1 from '@/assets/img/photo-bus1.jpg';
+import photoBsw from '@/assets/img/photo-bsw.jpg';
 import photoBus2 from '@/assets/img/photo-bus2.jpg';
 import photoToilet from '@/assets/img/photo-toilet.jpg';
 import photoCricket from '@/assets/img/photo-cricket.jpg';
@@ -101,7 +102,7 @@ function Contact() {
   );
 }
 
-const PHOTOS = { tour: photoTour, gathering: photoGathering, counselling: photoCounselling, bus1: photoBus1, bus2: photoBus2, toilet: photoToilet, cricket: photoCricket, nssTeam: photoNssTeam, convocation: photoConvocation, faculty: photoFaculty, mou: photoMou } as const;
+const PHOTOS = { bsw: photoBsw, tour: photoTour, gathering: photoGathering, counselling: photoCounselling, bus1: photoBus1, bus2: photoBus2, toilet: photoToilet, cricket: photoCricket, nssTeam: photoNssTeam, convocation: photoConvocation, faculty: photoFaculty, mou: photoMou } as const;
 
 /** At launch, a heading whose content is only a hidden "To confirm" box would be left empty, so it is dropped too. */
 function dropEmptyHeadings(blocks: Block[]): Block[] {
