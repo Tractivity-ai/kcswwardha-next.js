@@ -192,7 +192,7 @@ const rawPages: RawPage[] = [
       P('The college is committed to developing civic consciousness, ethical values, leadership qualities and a strong sense of social responsibility among its students. Its comprehensive curriculum encourages learners to develop a holistic, humanistic and ecological understanding of society. Classroom teaching is effectively integrated with practical fieldwork, community engagement, research activities and extension programmes, enabling students to connect theoretical knowledge with real-life social situations. Through experiential learning and direct interaction with individuals, families, groups and communities, students develop professional competencies in social casework, social group work, community organization, social welfare administration, social action and social research. The institution strives to nurture sensitive, ethical and competent professionals who can respond effectively to emerging social issues and contribute to inclusive and sustainable development.'),
       P('Kumbhalkar College of Social Work, Wardha, takes pride in its academic achievements and institutional recognition. The college is accredited with an A+ Grade by the National Assessment and Accreditation Council (NAAC), secured a position in the 201–300 Rank Band in the NIRF 2025 College Category, and is ISO 9001:2015 certified, reflecting its commitment to quality education and continuous institutional improvement. Guided by the ideals of Mahatma Gandhi and the core values of professional social work, the college remains committed to academic excellence, social justice, human dignity, community empowerment and nation-building. Its vision is to nurture socially responsible leaders and competent social work professionals who can initiate positive social change and contribute towards building an equitable, inclusive and sustainable society.'),
       H('Programmes offered'),
-      L('Bachelor of Social Work (BSW)', 'Master of Social Work (MSW)', 'Doctor of Philosophy in Social Work (Ph.D.)'),
+      L('Bachelor of Social Work (BSW)', 'Master of Social Work (MSW)', 'Doctor of Philosophy in Social Work (Ph.D.)', 'Certificate course in counselling'),
       { t: 'cta', label: 'Read about the society that runs the college', href: '/about/society' },
     ],
   },
@@ -327,7 +327,7 @@ const rawPages: RawPage[] = [
     blocks: [
       { t: 'facts', items: [
         ['Run by', 'Rashtrasant Tukadoji Maharaj Technical and Education Society, Nagpur'],
-        ['Affiliated to', 'Rashtrasant Tukadoji Maharaj Nagpur University'],
+        ['Affiliated to', 'Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur'],
         ['Programmes affiliated for 2025-26', 'BSW (years 1 to 3) and MSW (years 1 and 2), Marathi medium, intake of 60 in each year, as per the university letter of 15 May 2025'],
         ['UGC', 'Listed under Section 2(f) of the UGC Act, 1956 (letter of June 2008)'],
         ['NAAC', 'A+ grade, CGPA 3.35, valid up to 25 October 2027'],
