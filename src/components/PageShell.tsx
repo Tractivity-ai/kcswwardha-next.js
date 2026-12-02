@@ -73,7 +73,9 @@ export function PageShell({ page }: { page: Page }) {
           </div>
         </section>
         <div className="wrap pg">
-          {siblings.length > 1 && <SideNav label={g.label} items={siblings.map((p) => ({ path: p.path, title: p.title }))} current={page.path} />}
+          {page.path === '/committees'
+            ? <SideNav label={g.label} items={page.blocks.filter((b): b is Extract<typeof b, { t: 'h' }> => b.t === 'h' && !b.sub && !!b.id).map((b) => ({ path: `${page.path}#${b.id}`, title: b.text }))} current="" />
+            : siblings.length > 1 && <SideNav label={g.label} items={siblings.map((p) => ({ path: p.path, title: p.title }))} current={page.path} />}
           <article className="pg__body">
             <Blocks blocks={page.blocks} />
             <p className="pg__meta">
