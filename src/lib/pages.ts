@@ -1182,7 +1182,6 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
   '+results': {
     title: 'Programme data and student results',
     blocks: [
-      P('Sanctioned intake, enrolment, students who passed out and students placed, for the final year of each programme.'),
       { t: 'table', head: ['Class', 'Intake and enrolment', 'Passed out and placed'], rows: [
         ['2025-26, BSW III', '60 seats, 39 enrolled', '36 passed out, 4 placed'], ['2025-26, MSW II', '72 seats, 63 enrolled', '60 passed out, 44 placed'], ['2025-26, total', '132 seats, 102 enrolled', '96 passed out, 48 placed'],
         ['2024-25, BSW III', '60 seats, 28 enrolled', '26 passed out, 8 placed'], ['2024-25, MSW II', '60 seats, 58 enrolled', '56 passed out, 55 placed'], ['2024-25, total', '120 seats, 86 enrolled', '82 passed out, 63 placed'],
@@ -1190,8 +1189,6 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
         ['2020-21, BSW III', '60 seats, 45 enrolled', '44 passed out, 1 placed'], ['2020-21, MSW II', '60 seats, 53 enrolled', '52 passed out, 18 placed'], ['2020-21, total', '120 seats, 98 enrolled', '96 passed out, 19 placed'],
       ] },
       { t: 'docs', items: disclosure.programme },
-      H('Results'),
-      P('Students who passed with distinction, first division and second division, and the overall passing percentage.'),
       { t: 'table', head: ['Class', 'Distinction, first and second division', 'Passing %', 'Co-curricular achievements'], rows: [
         ['2025-26, BSW III', '1, 21, 14', '92.30', '1'],
         ['2025-26, MSW II', '0, 38, 2', '90.32', '1'],
@@ -1622,7 +1619,7 @@ function build(e: (typeof layout)[number]): Page {
   parts.forEach((p, i) => {
     const own = p.blocks.filter((b) => b.t !== 'hub').map(fixBlock);
     if (e.toc || i > 0) {
-      blocks.push({ t: 'h', text: tc(p.title), id: p.key });
+      if (p.key !== 'results') blocks.push({ t: 'h', text: tc(p.title), id: p.key });
       blocks.push(...own.map((b): Block => (b.t === 'h' ? { ...b, sub: true } : b)));
     } else {
       blocks.push(...own);
