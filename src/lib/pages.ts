@@ -31,7 +31,7 @@ export type Block =
   | { t: 'photo'; key: PhotoKey; alt: string; caption: string }
   | { t: 'related'; links: { label: string; href: string }[] };
 
-export type PhotoKey = 'bsw' | 'msw' | 'tour' | 'gathering' | 'counselling' | 'bus1' | 'bus2' | 'toilet' | 'cricket' | 'nssTeam' | 'convocation' | 'faculty' | 'mou';
+export type PhotoKey = 'bsw' | 'msw' | 'tour' | 'gathering' | 'counselling' | 'admissions' | 'bus1' | 'bus2' | 'toilet' | 'cricket' | 'nssTeam' | 'convocation' | 'faculty' | 'mou';
 
 export type GroupId = 'about' | 'academics' | 'admissions' | 'research' | 'quality' | 'committees' | 'student' | 'info' | 'contact';
 /** Groups of the first build. Pages are still written under these and regrouped by structure.mjs. */
@@ -1642,7 +1642,7 @@ const TOP_PHOTO: Record<string, Extract<Block, { t: 'photo' }>> = {
   '/academics/bsw': { t: 'photo', key: 'bsw', alt: 'BSW students seated in a classroom during a session', caption: '' },
   '/academics/msw': { t: 'photo', key: 'msw', alt: 'MSW students with a guide during a hospital visit', caption: '' },
   '/academics/fieldwork': { t: 'photo', key: 'toilet', alt: 'Students holding Sustainable Development Goal posters on World Toilet Day', caption: 'Students at a community awareness programme on World Toilet Day' },
-  '/admissions': { t: 'photo', key: 'counselling', alt: 'Faculty and guests on the dais at a college programme', caption: 'A programme at the college' },
+  '/admissions': { t: 'photo', key: 'admissions', alt: 'Students and faculty in a meeting room during a college session', caption: '' },
   '/student-life': { t: 'photo', key: 'nssTeam', alt: 'NSS volunteers and faculty at a roadside awareness stall', caption: 'NSS volunteers at an awareness stall' },
   '/student-life/nss-sports': { t: 'photo', key: 'cricket', alt: 'The college cricket team with faculty', caption: 'The college cricket team with faculty' },
   '/committees': { t: 'photo', key: 'counselling', alt: 'Faculty and guests on the dais at a college programme', caption: 'A programme at the college' },
