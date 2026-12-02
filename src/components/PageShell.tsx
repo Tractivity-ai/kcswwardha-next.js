@@ -70,7 +70,6 @@ export function PageShell({ page }: { page: Page }) {
               </ol>
             </nav>
             <h1 className="band__h">{seo[page.path]?.h1 ?? page.title}</h1>
-            {page.lead && <p className="band__lead">{page.lead}</p>}
           </div>
         </section>
         <div className="wrap pg">
