@@ -66,7 +66,7 @@ const groupsRaw: Record<GroupId, { label: string; sub: string; href: string }> =
   academics: { label: 'Academics', sub: 'Programmes, calendar, faculty, library', href: '/academics' },
   admissions: { label: 'Admissions', sub: 'How to apply, fees, prospectus', href: '/admissions' },
   research: { label: 'Research', sub: 'Research Center, Ph.D., projects', href: '/research/research-centre' },
-  quality: { label: 'Quality', sub: 'IQAC, NAAC, NIRF, AQAR', href: '/quality/iqac' },
+  quality: { label: 'Quality', sub: 'IQAC, feedback, NAAC, NIRF, AQAR', href: '/quality/iqac' },
   committees: { label: 'Committees', sub: 'Grievance, anti-ragging, internal complaints and more', href: '/committees' },
   student: { label: 'Student life', sub: 'Support cells, NSS, placement, alumni', href: '/student-life' },
   info: { label: 'Information corner', sub: 'Notices, news, gallery, RTI', href: '/information/notices' },
@@ -809,7 +809,7 @@ const rawPages: RawPage[] = [
   },
   {
     path: '/quality/iqac', title: 'IQAC', group: 'quality',
-    desc: 'Internal Quality Assurance Cell (IQAC) of Kumbhalkar College of Social Work, Wardha: members, minutes, MOUs and feedback forms.',
+    desc: 'Internal Quality Assurance Cell (IQAC) of Kumbhalkar College of Social Work, Wardha: members, minutes and MOUs.',
     lead: 'The Internal Quality Assurance Cell.',
     blocks: [
       P('For 2025-26 the IQAC is coordinated by Dr. Rameshwar Vhandkar. This year the cell compiled and updated NAAC documents, encouraged modern teaching methods, ran a Faculty Development Programme, and began skill and career activities for students.'),
@@ -1436,7 +1436,7 @@ const TOP_PHOTO: Record<string, Extract<Block, { t: 'photo' }>> = {
 /** Links to related pages at the foot of key pages. The link text names the destination. */
 const RL = (label: string, href: string) => ({ label: tc(label), href });
 const RELATED: Record<string, { label: string; href: string }[]> = {
-  '/about': [RL('BSW, MSW and Ph.D. programmes', '/academics'), RL('Admissions 2027-28', '/admissions'), RL('NAAC A+ accreditation', '/quality/naac-nirf-aqar'), RL('Principal and governing body', '/about/leadership'), RL('Contact the college', '/contact')],
+  '/about': [RL('BSW, MSW and Ph.D. programmes', '/academics'), RL('Admissions 2027-28', '/admissions'), RL('NAAC A+ accreditation', '/quality/naac'), RL('Principal and governing body', '/about/leadership'), RL('Contact the college', '/contact')],
   '/academics': [RL('Bachelor of Social Work (BSW)', '/academics/bsw'), RL('Master of Social Work (MSW)', '/academics/msw'), RL('Ph.D. in Social Work', '/research/phd'), RL('Fieldwork and practicum', '/academics/fieldwork'), RL('Apply for admission', '/admissions')],
   '/academics/bsw': [RL('Apply for the BSW', '/admissions/apply'), RL('Fee structure', '/admissions#fee-structure'), RL('Fieldwork and practicum', '/academics/fieldwork'), RL('Master of Social Work (MSW)', '/academics/msw'), RL('Training and placement', '/student-life/placement')],
   '/academics/msw': [RL('Apply for the MSW', '/admissions/apply'), RL('Fee structure', '/admissions#fee-structure'), RL('Fieldwork and practicum', '/academics/fieldwork'), RL('Ph.D. in Social Work', '/research/phd'), RL('Training and placement', '/student-life/placement')],
@@ -1447,8 +1447,11 @@ const RELATED: Record<string, { label: string; href: string }[]> = {
   '/research/research-centre': [RL('Ph.D. in Social Work', '/research/phd'), RL('Research projects and publications', '/research/projects-publications')],
   '/student-life/placement': [RL('Bachelor of Social Work (BSW)', '/academics/bsw'), RL('Master of Social Work (MSW)', '/academics/msw'), RL('Alumni association', '/student-life/alumni'), RL('Fieldwork and practicum', '/academics/fieldwork')],
   '/student-life/nss-sports': [RL('Fieldwork and practicum', '/academics/fieldwork'), RL('Committees', '/committees'), RL('Photo gallery', '/information/gallery'), RL('Training and placement', '/student-life/placement')],
-  '/quality/naac-nirf-aqar': [RL('Internal Quality Assurance Cell (IQAC)', '/quality/iqac'), RL('About the college', '/about'), RL('Admissions 2027-28', '/admissions'), RL('Annual reports and accounts', '/about/plans-reports-accounts')],
-  '/quality/iqac': [RL('NAAC accreditation, NIRF and AQAR', '/quality/naac-nirf-aqar'), RL('Faculty and staff', '/academics/faculty-staff'), RL('About the college', '/about')],
+  '/quality/naac': [RL('NIRF', '/quality/nirf'), RL('AQAR', '/quality/aqar'), RL('Internal Quality Assurance Cell (IQAC)', '/quality/iqac'), RL('About the college', '/about'), RL('Admissions 2027-28', '/admissions'), RL('Annual reports and accounts', '/about/plans-reports-accounts')],
+  '/quality/nirf': [RL('NAAC accreditation', '/quality/naac'), RL('AQAR', '/quality/aqar'), RL('About the college', '/about')],
+  '/quality/aqar': [RL('NAAC accreditation', '/quality/naac'), RL('Internal Quality Assurance Cell (IQAC)', '/quality/iqac'), RL('Annual reports and accounts', '/about/plans-reports-accounts')],
+  '/quality/feedback': [RL('Internal Quality Assurance Cell (IQAC)', '/quality/iqac'), RL('NAAC accreditation', '/quality/naac'), RL('Contact the college', '/contact')],
+  '/quality/iqac': [RL('NAAC accreditation', '/quality/naac'), RL('Feedback forms', '/quality/feedback'), RL('Faculty and staff', '/academics/faculty-staff'), RL('About the college', '/about')],
   '/contact': [RL('Admissions 2027-28', '/admissions'), RL('Apply online', '/admissions/apply'), RL('BSW, MSW and Ph.D. programmes', '/academics')],
 };
 

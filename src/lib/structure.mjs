@@ -51,10 +51,15 @@ export const layout = [
     desc: 'Funded and consultancy projects, publications, conferences and seminars at Kumbhalkar College of Social Work, Wardha.',
     lead: 'Research projects, publications and academic events.', sources: ['+projects'] },
   // Quality
-  { path: '/quality/iqac', group: 'quality', owner: 'IQAC', sources: ['/quality/iqac', '/notices/feedback'] },
-  { path: '/quality/naac-nirf-aqar', group: 'quality', owner: 'IQAC', title: 'NAAC, NIRF and AQAR',
-    desc: 'NAAC accreditation, NIRF submissions and AQAR reports of Kumbhalkar College of Social Work, Wardha.',
-    sources: ['/quality/naac', '/quality/nirf', '+aqar'] },
+  { path: '/quality/iqac', group: 'quality', owner: 'IQAC', sources: ['/quality/iqac'] },
+  { path: '/quality/feedback', group: 'quality', owner: 'IQAC', title: 'Feedback',
+    desc: 'Feedback forms for students, parents, faculty, alumni and employers of Kumbhalkar College of Social Work, Wardha.',
+    sources: ['/notices/feedback'] },
+  { path: '/quality/naac', group: 'quality', owner: 'IQAC', sources: ['/quality/naac'] },
+  { path: '/quality/nirf', group: 'quality', owner: 'IQAC', sources: ['/quality/nirf'] },
+  { path: '/quality/aqar', group: 'quality', owner: 'IQAC', title: 'AQAR',
+    desc: 'Annual Quality Assurance Reports (AQAR) of Kumbhalkar College of Social Work, Wardha.',
+    sources: ['+aqar'] },
   // Committees
   { path: '/committees', group: 'committees', owner: 'IQAC and the respective committees', title: 'Committees',
     desc: 'Committees of Kumbhalkar College of Social Work, Wardha: grievance redressal, ombudsperson, internal complaints, anti-ragging, equal opportunity, SEDG, counselling, with members and contacts.',
@@ -86,7 +91,7 @@ export const layout = [
 
 /** Old addresses from the first build and the original kcswwardha.in. */
 export const legacy = {
-  '/campus': '/student-life', '/quality': '/quality/iqac', '/programmes': '/academics', '/notices': '/information/notices',
+  '/campus': '/student-life', '/quality': '/quality/iqac', '/quality/naac-nirf-aqar': '/quality/naac', '/programmes': '/academics', '/notices': '/information/notices',
   'index.php': '/', 'index.html': '/', 'about-us.php': '/about', 'about-us.html': '/about', 'rtmtes.php': '/about/society', 'aim.php': '/about/vision-mission',
   'principal.php': '/about/principal', 'gbody.php': '/about/governing-body', 'staff.php': '/about/teaching-staff',
   'astaff.php': '/about/administrative-staff', 'bsw.php': '/programmes/bsw', 'msw.php': '/programmes/msw',
@@ -98,7 +103,7 @@ export const legacy = {
   'iqac.php': '/quality/iqac', 'ebody.php': '/about/governing-body', 'counselling.php': '/quality/counselling-committee',
   'exam.php': '/quality/exam-cell', 'anti_ragging.php': '/quality/anti-ragging',
   'harassment.php': '/quality/sexual-harassment-committee', 'internal_complaint.php': '/quality/internal-complaints-committee',
-  'rti.php': '/notices/rti', 'feedback.php': '/notices/feedback', 'contact.php': '/contact',
+  'rti.php': '/notices/rti', 'feedback.php': '/quality/feedback', 'contact.php': '/contact',
 };
 
 const last = (p) => p.split('/').pop();

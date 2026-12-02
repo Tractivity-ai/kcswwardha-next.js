@@ -111,7 +111,7 @@ export function Admission() {
 
 const noticeLinks = [
   ['News and events', '/information/news-events'], ['Job openings', '/information/notices#job-openings'], ['RTI', '/information/rti'],
-  ['Accounts', '/about/plans-reports-accounts#accounts'], ['Feedback', '/quality/iqac#feedback'], ['All notices', '/information/notices'],
+  ['Accounts', '/about/plans-reports-accounts#accounts'], ['Feedback', '/quality/feedback'], ['All notices', '/information/notices'],
 ] as const;
 
 export function Notices() {

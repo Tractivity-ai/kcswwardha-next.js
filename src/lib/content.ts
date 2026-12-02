@@ -29,7 +29,7 @@ const navRaw: readonly { label: string; href: string; items: readonly Item[] }[]
     ['Dr. Kailash Satyarthi Research Center', '/research/research-centre'], ['Ph.D. in Social Work', '/research/phd'], ['Projects and publications', '/research/projects-publications'],
   ] },
   { label: 'Quality', href: '/quality/iqac', items: [
-    ['IQAC and feedback', '/quality/iqac'], ['NAAC, NIRF and AQAR', '/quality/naac-nirf-aqar'],
+    ['IQAC', '/quality/iqac'], ['Feedback', '/quality/feedback'], ['NAAC', '/quality/naac'], ['NIRF', '/quality/nirf'], ['AQAR', '/quality/aqar'],
   ] },
   { label: 'Committees', href: '/committees', items: [
     ['All committees', '/committees'], ['Grievance redressal', '/committees#grievance-redressal'], ['Anti-ragging', '/committees#anti-ragging'],
@@ -52,7 +52,7 @@ const menuGroupsRaw = [
   { title: 'Academics', sub: 'Programmes, calendar, faculty, library', href: '/academics' },
   { title: 'Admissions', sub: 'How to apply, fees, prospectus', href: '/admissions' },
   { title: 'Research', sub: 'Research Center, Ph.D., projects', href: '/research/research-centre' },
-  { title: 'Quality', sub: 'IQAC, NAAC, NIRF, AQAR', href: '/quality/iqac' },
+  { title: 'Quality', sub: 'IQAC, feedback, NAAC, NIRF, AQAR', href: '/quality/iqac' },
   { title: 'Committees', sub: 'Grievance, anti-ragging, internal complaints', href: '/committees' },
   { title: 'Student life', sub: 'Health, NSS, placement, alumni', href: '/student-life' },
   { title: 'Information corner', sub: 'Notices, news, gallery, RTI', href: '/information/notices' },
@@ -111,9 +111,9 @@ export const facts = [
 ] as const;
 
 export const quality = [
-  { title: 'NAAC', text: 'Accredited with grade A+. Self Study Report, Peer Team Report 2022 and certificate.', href: '/quality/naac-nirf-aqar' },
-  { title: 'NIRF', text: 'NIRF 2025, college category: rank band 201-300. Submissions for 2026 and 2023.', href: '/quality/naac-nirf-aqar#nirf' },
-  { title: 'IQAC and AQAR', text: 'Members, minutes, MOUs and annual reports.', href: '/quality/iqac' },
+  { title: 'NAAC', text: 'Accredited with grade A+. Self Study Report, Peer Team Report 2022 and certificate.', href: '/quality/naac' },
+  { title: 'NIRF', text: 'NIRF 2025, college category: rank band 201-300. Submissions for 2026 and 2023.', href: '/quality/nirf' },
+  { title: 'IQAC and AQAR', text: 'IQAC members, minutes and MOUs, and the annual quality assurance reports.', href: '/quality/iqac' },
   { title: 'Committees', text: 'Grievance, ombudsperson, internal complaints, anti-ragging, counselling and more.', href: '/committees' },
 ] as const;
 
@@ -146,8 +146,8 @@ export const social = [
 
 /** Eight key links in the footer, as in the website plan. */
 const quickLinksRaw = [
-  { label: 'NAAC and NIRF', href: '/quality/naac-nirf-aqar' },
-  { label: 'AQAR', href: '/quality/naac-nirf-aqar#aqar' },
+  { label: 'NAAC and NIRF', href: '/quality/naac' },
+  { label: 'AQAR', href: '/quality/aqar' },
   { label: 'RTI', href: '/information/rti' },
   { label: 'Fee structure', href: '/admissions#fee-structure' },
   { label: 'Committees', href: '/committees' },
