@@ -11,12 +11,12 @@ export type Doc = { label: string; href: string; note?: string };
 
 export const docs = {
   prospectus: { label: 'Prospectus 2026-27', href: '/documents/prospectus-2026-27.pdf' },
-  fees: { label: 'Fee structure', href: dl('KCSWFeeStructure.pdf') },
+  fees: { label: 'Fee structure, 2023-24 (older edition)', href: dl('KCSWFeeStructure.pdf') },
   admissionProcedure: { label: 'Admission procedure', href: dl('admission_procdure.pdf') },
   phdSeats: { label: 'Ph.D. vacant seat status', href: dl('KCSWPh.DVaccantSeatStatus.pdf') },
-  phdSchedule: { label: 'Provisional admission schedule for Ph.D., 2025-26', href: dl('phdnotice.pdf') },
-  phdSchedule2324: { label: 'Provisional admission schedule for Ph.D., 2023-24', href: dl('phd.pdf') },
-  phdNotification: { label: 'Notification for Ph.D.', href: dl('NOTIFICATION_FOR_Phd.pdf') },
+  phdSchedule: { label: 'College notice on Ph.D. admission, 2025-26', href: dl('phdnotice.pdf') },
+  phdSchedule2324: { label: 'Ph.D. vacant seat status, 26 May 2023', href: dl('phd.pdf') },
+  phdNotification: { label: 'University notification: Ph.D. provisional admission schedule, 2023-24', href: dl('NOTIFICATION_FOR_Phd.pdf') },
   academicCalendar: { label: 'Academic calendar 2023-24 (older edition)', href: dl('academic.pdf') },
   magazine: { label: 'College magazine', href: dl('magzine.pdf') },
   elibrary: { label: 'E-library', href: dl('elibrary.pdf') },

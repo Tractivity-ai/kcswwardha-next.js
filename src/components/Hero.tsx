@@ -37,7 +37,7 @@ const SLIDES: Slide[] = [
   },
   {
     img: e1, alt: 'Students, faculty and guests at the annual gathering', pos: '50% 50%', href: '/information/notices',
-    en: { eyebrow: 'Ph.D. admissions 2025-26', h: 'Ph.D. admission notices are out.', sub: 'Read the provisional admission schedule and the vacant seat status.', btn: 'See notices' },
+    en: { eyebrow: 'Ph.D. admissions 2025-26', h: 'Ph.D. admission notices are out.', sub: 'Read the admission notice and the vacant seat status.', btn: 'See notices' },
   },
 ];
 

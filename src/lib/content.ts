@@ -82,7 +82,6 @@ export const steps = [
 
 export const downloads = [
   { label: docs.prospectus.label, href: docs.prospectus.href },
-  { label: docs.fees.label, href: docs.fees.href },
   { label: docs.admissionProcedure.label, href: docs.admissionProcedure.href },
 ] as const;
 

@@ -530,8 +530,6 @@ const rawPages: RawPage[] = [
     path: '/admissions/fee-structure', title: 'Fee structure', group: 'admissions',
     desc: 'Fee structure of Kumbhalkar College of Social Work, Wardha.',
     blocks: [
-      { t: 'embed', href: docs.fees.href, title: 'Fee structure (PDF)' },
-      { t: 'docs', items: [docs.fees] },
       H('Fees for session 2026-27'),
       { t: 'table', head: ['Class', 'Tuition', 'College fees, including tuition', 'University and activity fees', 'Total, full fees', 'Total, scholarship holders'], rows: [
         ['BSW I', '800', '2,063', '1,792', '3,855', '1,323'],
