@@ -70,7 +70,7 @@ const groupsRaw: Record<GroupId, { label: string; sub: string; href: string }> =
   quality: { label: 'IQAC', sub: 'IQAC, feedback, NAAC, NIRF, AQAR', href: '/quality/iqac' },
   committees: { label: 'Committees', sub: 'Grievance, anti-ragging, internal complaints and more', href: '/committees' },
   student: { label: 'Student Welfare', sub: 'Support cells, NSS, placement, alumni', href: '/student-life' },
-  info: { label: 'Information corner', sub: 'Notices, news, gallery, RTI', href: '/information/notices' },
+  info: { label: 'RTI and Other', sub: 'Notices, news, gallery, RTI', href: '/information/notices' },
   contact: { label: 'Contact', sub: 'Address, phone, map', href: '/contact' },
 };
 export const groups = Object.fromEntries(Object.entries(groupsRaw).map(([k, g]) => [k, { ...g, label: tc(g.label) }])) as typeof groupsRaw;

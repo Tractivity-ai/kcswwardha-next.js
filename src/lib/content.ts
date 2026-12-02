@@ -39,7 +39,7 @@ const navRaw: readonly { label: string; href: string; items: readonly Item[] }[]
     ['Student Welfare', '/student-life'], ['Health, accessibility and support', '/student-life/support-cells'],
     ['NSS, sports and activities', '/student-life/nss-sports'], ['Training and placement', '/student-life/placement'], ['Alumni', '/student-life/alumni'],
   ] },
-  { label: 'Information corner', href: '/information/notices', items: [
+  { label: 'RTI and Other', href: '/information/notices', items: [
     ['Notices and circulars', '/information/notices'], ['News, events and magazine', '/information/news-events'],
     ['Gallery', '/information/gallery'], ['RTI', '/information/rti'],
   ] },
@@ -55,7 +55,7 @@ const menuGroupsRaw = [
   { title: 'Quality', sub: 'IQAC, feedback, NAAC, NIRF, AQAR', href: '/quality/iqac' },
   { title: 'Committees', sub: 'Grievance, anti-ragging, internal complaints', href: '/committees' },
   { title: 'Student Welfare', sub: 'Health, NSS, placement, alumni', href: '/student-life' },
-  { title: 'Information corner', sub: 'Notices, news, gallery, RTI', href: '/information/notices' },
+  { title: 'RTI and Other', sub: 'Notices, news, gallery, RTI', href: '/information/notices' },
   { title: 'Contact', sub: 'Address, phone, map', href: '/contact' },
 ] as const;
 export const menuGroups = menuGroupsRaw.map((g) => ({ ...g, title: tc(g.title) }));
