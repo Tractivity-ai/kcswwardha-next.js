@@ -192,7 +192,7 @@ export function Blocks({ blocks: all }: { blocks: Block[] }) {
             return (
               <figure className="pfig" key={i}>
                 <Image src={PHOTOS[b.key]} alt={b.alt} sizes="(min-width: 900px) 820px, 100vw" />
-                <figcaption>{b.caption}</figcaption>
+                {b.caption && <figcaption>{b.caption}</figcaption>}
               </figure>
             );
           case 'related':
