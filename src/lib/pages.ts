@@ -402,7 +402,7 @@ const rawPages: RawPage[] = [
         ['Credits', '3'],
         ['Fee', 'Rs. 5,000'],
       ] },
-      { t: 'docs', items: [{ ...docs.fees, label: 'Fee structure, 2023-24' }, docs.admissionProcedure, docs.prospectus], title: 'Related documents' },
+      { t: 'docs', items: [docs.fees, docs.admissionProcedure, docs.prospectus], title: 'Related documents' },
       { t: 'cta', label: 'Apply for admission', href: '/admissions' },
     ],
   },
