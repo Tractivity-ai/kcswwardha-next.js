@@ -29,7 +29,7 @@ const SLIDES: Slide[] = [
   },
   {
     img: hero, imgM: heroM, alt: 'Students and faculty of the college standing together in front of a study tour bus', pos: '50% 50%', href: '/student-life',
-    en: { eyebrow: 'Field learning', h: 'Learning beyond the classroom.', sub: 'Study tours and field visits are part of student life at the college.', btn: 'Student life' },
+    en: { eyebrow: 'Field learning', h: 'Learning beyond the classroom.', sub: 'Study tours and field visits are part of student life at the college.', btn: 'Student Welfare' },
   },
   {
     img: e2, imgM: e2m, alt: 'Students holding Sustainable Development Goal posters on World Toilet Day', pos: '50% 40%', href: '/student-life/nss-sports',

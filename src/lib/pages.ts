@@ -69,7 +69,7 @@ const groupsRaw: Record<GroupId, { label: string; sub: string; href: string }> =
   research: { label: 'Research', sub: 'Research Center, Ph.D., projects', href: '/research/research-centre' },
   quality: { label: 'IQAC', sub: 'IQAC, feedback, NAAC, NIRF, AQAR', href: '/quality/iqac' },
   committees: { label: 'Committees', sub: 'Grievance, anti-ragging, internal complaints and more', href: '/committees' },
-  student: { label: 'Student life', sub: 'Support cells, NSS, placement, alumni', href: '/student-life' },
+  student: { label: 'Student Welfare', sub: 'Support cells, NSS, placement, alumni', href: '/student-life' },
   info: { label: 'Information corner', sub: 'Notices, news, gallery, RTI', href: '/information/notices' },
   contact: { label: 'Contact', sub: 'Address, phone, map', href: '/contact' },
 };

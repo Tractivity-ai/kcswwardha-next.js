@@ -35,8 +35,8 @@ const navRaw: readonly { label: string; href: string; items: readonly Item[] }[]
     ['All committees', '/committees'], ['Grievance redressal', '/committees#grievance-redressal'], ['Anti-ragging', '/committees#anti-ragging'],
     ['Internal complaints', '/committees#internal-complaints-committee'], ['Counselling', '/committees#counselling-committee'],
   ] },
-  { label: 'Student life', href: '/student-life', items: [
-    ['Student zone', '/student-life'], ['Health, accessibility and support', '/student-life/support-cells'],
+  { label: 'Student Welfare', href: '/student-life', items: [
+    ['Student Welfare', '/student-life'], ['Health, accessibility and support', '/student-life/support-cells'],
     ['NSS, sports and activities', '/student-life/nss-sports'], ['Training and placement', '/student-life/placement'], ['Alumni', '/student-life/alumni'],
   ] },
   { label: 'Information corner', href: '/information/notices', items: [
@@ -54,7 +54,7 @@ const menuGroupsRaw = [
   { title: 'Research', sub: 'Research Center, Ph.D., projects', href: '/research/research-centre' },
   { title: 'Quality', sub: 'IQAC, feedback, NAAC, NIRF, AQAR', href: '/quality/iqac' },
   { title: 'Committees', sub: 'Grievance, anti-ragging, internal complaints', href: '/committees' },
-  { title: 'Student life', sub: 'Health, NSS, placement, alumni', href: '/student-life' },
+  { title: 'Student Welfare', sub: 'Health, NSS, placement, alumni', href: '/student-life' },
   { title: 'Information corner', sub: 'Notices, news, gallery, RTI', href: '/information/notices' },
   { title: 'Contact', sub: 'Address, phone, map', href: '/contact' },
 ] as const;
@@ -160,7 +160,7 @@ const quickLinksRaw = [
   { label: 'IQAC', href: '/quality/iqac' },
   { label: 'Feedback', href: '/quality/feedback' },
   { label: 'Faculty and staff', href: '/academics/faculty-staff' },
-  { label: 'Student life', href: '/student-life' },
+  { label: 'Student Welfare', href: '/student-life' },
   { label: 'Alumni', href: '/student-life/alumni' },
   { label: 'Gallery', href: '/information/gallery' },
   { label: 'News and events', href: '/information/news-events' },

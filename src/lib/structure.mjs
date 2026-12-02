@@ -69,7 +69,7 @@ export const layout = [
     sources: ['+bodies', '+allcommittees', '/quality/grievance-redressal', '/quality/ombudsperson', '/quality/internal-complaints-committee', '/quality/sexual-harassment-committee',
       '/quality/anti-ragging', '/quality/equal-opportunity-cell', '/quality/sedg-cell', '/quality/counselling-committee'] },
   // Student life
-  { path: '/student-life', group: 'student', owner: 'Student section', title: 'Student zone', sources: ['/campus/students-zone'] },
+  { path: '/student-life', group: 'student', owner: 'Student section', title: 'Student Welfare', sources: ['/campus/students-zone'] },
   { path: '/student-life/support-cells', group: 'student', owner: 'Respective cells', title: 'Health, accessibility and support',
     desc: 'Health facilities and accessibility support for students at Kumbhalkar College of Social Work, Wardha. Grievance, anti-ragging and other committees are on the Committees page.',
     lead: 'Health care and support for students. The committees are listed on their own page.', toc: true,
