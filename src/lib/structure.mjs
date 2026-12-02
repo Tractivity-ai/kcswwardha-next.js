@@ -25,10 +25,10 @@ export const layout = [
     lead: 'Planning documents, annual reports and audited accounts, year by year.', sources: ['+plans', '/notices/accounts'] },
   // Academics
   { path: '/academics', group: 'academics', owner: 'Academic cell', sources: ['/programmes'] },
-  { path: '/academics/phd', group: 'academics', owner: 'Research cell', sources: ['/programmes/phd'] },
-  { path: '/academics/certificate-course', group: 'academics', owner: 'Academic cell', sources: ['/programmes/certificate-course'] },
   { path: '/academics/bsw', group: 'academics', owner: 'Academic cell', sources: ['/programmes/bsw'] },
   { path: '/academics/msw', group: 'academics', owner: 'Academic cell', sources: ['/programmes/msw'] },
+  { path: '/academics/phd', group: 'academics', owner: 'Research cell', sources: ['/programmes/phd'] },
+  { path: '/academics/certificate-course', group: 'academics', owner: 'Academic cell', sources: ['/programmes/certificate-course'] },
   { path: '/academics/calendar-examinations', group: 'academics', owner: 'Exam cell', title: 'Teaching, learning and evaluation',
     desc: 'Academic calendar, exam cell, programme data and results of Kumbhalkar College of Social Work, Wardha.',
     sources: ['/programmes/academic-calendar', '/quality/exam-cell', '+results'] },
