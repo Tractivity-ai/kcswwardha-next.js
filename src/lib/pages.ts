@@ -294,7 +294,6 @@ const rawPages: RawPage[] = [
     path: '/about/governing-body', title: 'Governing body', group: 'about',
     desc: 'Members of the governing body of Kumbhalkar College of Social Work, Wardha.',
     blocks: [
-      P('The governing body of Rashtrasant Tukadoji Maharaj Technical and Educational Society, Ganeshpeth, Nagpur, which runs the college.'),
       { t: 'people', items: [
         { photo: 'prakash', name: 'Mr. Prakash K. Kumbhalkar', role: 'President' },
         { photo: 'vanita', name: 'Ms. Vanita D. Rewatkar', role: 'Vice-President' },
