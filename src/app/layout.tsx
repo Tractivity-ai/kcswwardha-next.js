@@ -58,7 +58,7 @@ const jsonLd = {
   employee: { '@type': 'Person', name: 'Dr. Chandu K. Popatkar', jobTitle: 'Principal' },
   contactPoint: [
     { '@type': 'ContactPoint', contactType: 'admissions', telephone: '+919403339741', email: 'info@kcswwardha.in', areaServed: 'IN' },
-    { '@type': 'ContactPoint', contactType: 'customer service', telephone: '+917152241848', email: 'kcswwardha@rediffmail.com', areaServed: 'IN' },
+    { '@type': 'ContactPoint', contactType: 'customer service', telephone: '+919403339741', email: 'kcswwardha@rediffmail.com', areaServed: 'IN' },
     { '@type': 'ContactPoint', contactType: 'customer service', telephone: '+919637755310', areaServed: 'IN' },
   ],
   sameAs: ['https://www.facebook.com/kscwwardha/', 'https://www.youtube.com/channel/UCPSsCtDb-Q9LClMiSvLMWWw'],

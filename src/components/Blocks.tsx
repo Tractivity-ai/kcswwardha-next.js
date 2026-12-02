@@ -90,7 +90,7 @@ function Contact() {
         </div>
         <div className="cbox">
           <p className="eyebrow">Email</p>
-          {site.emails.map((m) => <a key={m} className="cl" href={`mailto:${m}`}><Icon name="mail" />{m}</a>)}
+          {site.emails.map((m, k) => <span key={m}><small className="cl__l">{k === 0 ? 'For information' : 'For official'}</small><a className="cl" href={`mailto:${m}`}><Icon name="mail" />{m}</a></span>)}
         </div>
         <div className="cbox">
           <p className="eyebrow">Follow</p>
