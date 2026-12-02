@@ -18,8 +18,6 @@ const navRaw: readonly { label: string; href: string; items: readonly Item[] }[]
   ] },
   { label: 'Academics', href: '/academics', items: [
     ['Programme', '/academics'],
-    ['BSW', '/academics/bsw', true], ['MSW', '/academics/msw', true], ['Ph.D.', '/research/phd', true],
-    ['Certificate course in counselling', '/academics/msw#certificate-course-in-counselling', true],
     ['Teaching, learning and evaluation', '/academics/calendar-examinations'],
     ['Faculty and staff', '/academics/faculty-staff'], ['Social work practicum', '/academics/fieldwork'], ['Library and e-library', '/academics/library'],
   ] },
