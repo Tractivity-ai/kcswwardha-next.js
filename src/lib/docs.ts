@@ -12,7 +12,7 @@ export type Doc = { label: string; href: string; note?: string };
 export const docs = {
   prospectus: { label: 'Prospectus 2026-27', href: '/documents/prospectus-2026-27.pdf' },
   fees: { label: 'Fee structure, 2023-24 (older edition)', href: dl('KCSWFeeStructure.pdf') },
-  admissionProcedure: { label: 'Admission procedure', href: dl('admission_procdure.pdf') },
+  admissionProcedure: { label: 'Admission procedure (older edition)', href: dl('admission_procdure.pdf') },
   phdSeats: { label: 'Ph.D. vacant seat status', href: dl('KCSWPh.DVaccantSeatStatus.pdf') },
   phdSchedule: { label: 'College notice on Ph.D. admission, 2025-26', href: dl('phdnotice.pdf') },
   phdSchedule2324: { label: 'Ph.D. vacant seat status, 26 May 2023', href: dl('phd.pdf') },
