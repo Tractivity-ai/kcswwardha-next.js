@@ -65,7 +65,7 @@ const groupsRaw: Record<GroupId, { label: string; sub: string; href: string }> =
   about: { label: 'About', sub: 'College, leadership, governance', href: '/about' },
   academics: { label: 'Academics', sub: 'Programmes, calendar, faculty, library', href: '/academics' },
   admissions: { label: 'Admissions', sub: 'How to apply, fees, prospectus', href: '/admissions' },
-  research: { label: 'Research', sub: 'Research Center, Ph.D., collaborations', href: '/research/research-centre' },
+  research: { label: 'Research', sub: 'Research Center, Ph.D., projects', href: '/research/research-centre' },
   quality: { label: 'Quality', sub: 'IQAC, NAAC, NIRF, AQAR', href: '/quality/iqac' },
   committees: { label: 'Committees', sub: 'Grievance, anti-ragging, internal complaints and more', href: '/committees' },
   student: { label: 'Student life', sub: 'Support cells, NSS, placement, alumni', href: '/student-life' },

@@ -51,7 +51,7 @@ const menuGroupsRaw = [
   { title: 'About', sub: 'College, leadership, governance', href: '/about' },
   { title: 'Academics', sub: 'Programmes, calendar, faculty, library', href: '/academics' },
   { title: 'Admissions', sub: 'How to apply, fees, prospectus', href: '/admissions' },
-  { title: 'Research', sub: 'Research Center, Ph.D., collaborations', href: '/research/research-centre' },
+  { title: 'Research', sub: 'Research Center, Ph.D., projects', href: '/research/research-centre' },
   { title: 'Quality', sub: 'IQAC, NAAC, NIRF, AQAR', href: '/quality/iqac' },
   { title: 'Committees', sub: 'Grievance, anti-ragging, internal complaints', href: '/committees' },
   { title: 'Student life', sub: 'Health, NSS, placement, alumni', href: '/student-life' },
