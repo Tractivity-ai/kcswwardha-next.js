@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { T } from '@/lib/i18n';
 import {
-  APPLY_FORM, downloads, facts, faqs, lifePhotos, lifeTiles, notices, principal as pr, programs, quality, steps, trust,
+  downloads, facts, faqs, lifePhotos, lifeTiles, notices, principal as pr, programs, quality, steps, trust,
 } from '@/lib/content';
 import { SmartLink } from './SmartLink';
 import { docs } from '@/lib/docs';
@@ -87,7 +87,7 @@ export function Admission() {
               ))}
             </ol>
             <div className="adm__cta rv">
-              <a className="btn btn--gold btn--lg" href={APPLY_FORM} target="_blank" rel="noopener noreferrer"><span><T k="apply" /></span><Arrow /></a>
+              <a className="btn btn--gold btn--lg" href="/admissions/apply#admission-form"><span><T k="apply" /></span><Arrow /></a>
               <p className="adm__last">Last date to apply: as announced in the University circular</p>
             </div>
           </div>

@@ -815,3 +815,20 @@ body{background:#fff}
 .bars__v{text-align:right;font-variant-numeric:tabular-nums}
 
 .ddm a.ddm__sub{padding-left:30px;min-height:38px;font-size:14px}
+
+/* site forms */
+.sf{margin:20px 0 8px;padding:18px var(--gutter-in,16px);border:1px solid var(--line);background:#fff;border-radius:4px}
+.sf .pg__h{margin-top:0}
+.sf__g{display:grid;grid-template-columns:1fr;gap:14px}
+.sf__f{display:flex;flex-direction:column;gap:5px;min-width:0}
+.sf__f label{font:500 14px var(--sans);color:var(--ink2)}
+.sf input,.sf select,.sf textarea{width:100%;min-width:0;border:1px solid rgba(31,26,23,.4);background:#fff;border-radius:0;padding:10px 12px;font:500 15px var(--sans);color:var(--ink);min-height:44px}
+.sf textarea{resize:vertical}
+.sf input:focus-visible,.sf select:focus-visible,.sf textarea:focus-visible{outline:2px solid var(--gold-l);outline-offset:1px;border-color:var(--maroon)}
+.sf .bad{border-color:var(--err)}
+.sf__hint{font:400 12.5px var(--sans);color:var(--mute)}
+.sf__btn{margin-top:16px;height:46px;padding:0 28px;background:var(--maroon);color:#fff;border:0;font:500 15px var(--sans);cursor:pointer;width:100%}
+.sf__btn:disabled{opacity:.7}
+.sf__fine{margin:10px 0 0;font:400 12.5px var(--sans);color:var(--mute)}
+.sf--done{border-color:var(--maroon);font:500 16px var(--sans)}
+@media (min-width:640px){.sf{padding:24px}.sf__g{grid-template-columns:1fr 1fr}.sf__f{grid-column:1/-1}.sf__f--h{grid-column:auto}.sf__btn{width:auto}}

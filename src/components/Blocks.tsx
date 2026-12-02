@@ -5,6 +5,7 @@ import Gallery from '@/components/Gallery';
 import photoTour from '@/assets/img/hero-study-tour.jpg';
 import photoGathering from '@/assets/img/hero-gathering.jpg';
 import photoCounselling from '@/assets/img/photo-counselling.jpg';
+import { SiteForm } from './SiteForm';
 import photoAdmissions from '@/assets/img/photo-admissions.jpg';
 import photoBus1 from '@/assets/img/photo-bus1.jpg';
 import photoBsw from '@/assets/img/photo-bsw.jpg';
@@ -212,6 +213,8 @@ export function Blocks({ blocks: all }: { blocks: Block[] }) {
                 {b.caption && <figcaption>{b.caption}</figcaption>}
               </figure>
             );
+          case 'form':
+            return <SiteForm kind={b.kind} key={i} />;
           case 'related':
             return (
               <nav className="rel" aria-label="Related pages" key={i}>

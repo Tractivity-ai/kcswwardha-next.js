@@ -7,7 +7,6 @@ import {
   alumniDocs, aqar, disclosure, docs, feedbackDocs, studentDocs, type Doc,
 } from './docs';
 import { layout, oldToNew } from './structure.mjs';
-import { APPLY_FORM } from './content';
 import { tc } from './tc';
 
 export type Block =
@@ -26,6 +25,7 @@ export type Block =
   | { t: 'gallery'; groups: { title: string; text: string; alt: string; images: { src: string; w: number; h: number; alt?: string }[] }[] }
   | { t: 'people'; items: { photo: 'principal' | 'prakash' | 'vanita' | 'yugant' | 'rani' | 'sonali' | 'rajesh' | 'ravikant'; name: string; role: string }[] }
   | { t: 'cta'; label: string; href: string; external?: boolean }
+  | { t: 'form'; kind: 'admission' | 'alumni' }
   | { t: 'hub'; group: string }
   | { t: 'contact' }
   | { t: 'photo'; key: PhotoKey; alt: string; caption: string }
@@ -504,7 +504,7 @@ const rawPages: RawPage[] = [
         'Fill in the online admission form.',
         'Submit your documents as listed in the admission procedure.',
       ] },
-      { t: 'cta', label: 'Open the admission form', href: 'https://forms.gle/hwxwjpRg2chMeUoF9', external: true },
+      { t: 'cta', label: 'Open the admission form', href: '/admissions/apply#admission-form' },
       P('The last date to apply and the merit list dates follow the university notification each year. The details on this page are from the 2026-27 prospectus and may change for 2027-28.'),
       { t: 'docs', items: [docs.prospectus, docs.admissionProcedure, docs.fees], title: 'Download' },
       TODO('Prospectuses of 2022-23 to 2025-26, so that the last three to five years are available as PDFs.'),
@@ -714,7 +714,7 @@ const rawPages: RawPage[] = [
   {
     path: '/campus/alumni', title: 'Alumni', group: 'campus',
     desc: 'Alumni of Kumbhalkar College of Social Work, Wardha: alumni list, registration form and governing body.',
-    blocks: [{ t: 'docs', items: alumniDocs }, TODO('An online alumni registration form and alumni stories.')],
+    blocks: [{ t: 'form', kind: 'alumni' }, { t: 'docs', items: alumniDocs }, TODO('Alumni stories.')],
   },
   {
     path: '/campus/students-zone', title: "Students' zone", group: 'campus',
@@ -1296,10 +1296,9 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
         'Fill in the online admission form. It takes a few minutes.',
         'Submit your documents. The list is in the admission procedure.',
       ] },
-      { t: 'cta', label: 'Open the admission form', href: APPLY_FORM, external: true },
+      { t: 'form', kind: 'admission' },
       { t: 'docs', items: [docs.admissionProcedure, docs.fees, docs.prospectus], title: 'Before you apply' },
       P('If you would like a call before you apply, leave your number in the call back form on the home page or on the contact page.'),
-      TODO('The old form is a Google Form. The plan asks for a college-branded form with document upload, application tracking and a separate Ph.D. application. This needs a decision on where applications are stored and who handles them.'),
       TODO('The list of documents for each programme.'),
     ],
   },
