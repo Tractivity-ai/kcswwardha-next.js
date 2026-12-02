@@ -397,7 +397,12 @@ const rawPages: RawPage[] = [
         ['E', 'Labour Policy and Labour Legislation', 'Industrial Relations and Trade Unionism'],
         ['F', 'Girl Youth in India', 'Student Youth: Policies, Training and Development'],
       ] },
-      { t: 'docs', items: [docs.fees, docs.admissionProcedure, docs.prospectus], title: 'Related documents' },
+      H('Certificate course in counselling (3 credits)'),
+      { t: 'facts', items: [
+        ['Credits', '3'],
+        ['Fee', 'Rs. 5,000'],
+      ] },
+      { t: 'docs', items: [{ ...docs.fees, label: 'Fee structure, 2023-24' }, docs.admissionProcedure, docs.prospectus], title: 'Related documents' },
       { t: 'cta', label: 'Apply for admission', href: '/admissions' },
     ],
   },
