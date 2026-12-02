@@ -169,6 +169,21 @@ export function Blocks({ blocks: all }: { blocks: Block[] }) {
                 ))}
               </dl>
             );
+          case 'bars': {
+            const max = Math.max(...b.items.map(([, v]) => v));
+            return (
+              <figure className="bars" key={i}>
+                <figcaption>{b.title}</figcaption>
+                {b.items.map(([k, v]) => (
+                  <div className="bars__r" key={k}>
+                    <span className="bars__k">{k}</span>
+                    <span className="bars__t"><span className="bars__f" style={{ width: `${(v / max) * 100}%` }} /></span>
+                    <span className="bars__v">{v}</span>
+                  </div>
+                ))}
+              </figure>
+            );
+          }
           case 'sems':
             return (
               <div className="sems" key={i}>

@@ -806,3 +806,10 @@ body{background:#fff}
 .ftr__legal a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 
 .cl__l{display:block;margin-top:6px;font-size:13px;color:var(--ink-3,#5b5048)}
+
+.bars{margin:24px 0;padding:0}
+.bars figcaption{font:600 15px/1.3 var(--sans);color:var(--maroon);margin-bottom:12px}
+.bars__r{display:grid;grid-template-columns:62px 1fr 28px;align-items:center;gap:10px;margin:8px 0;font:500 14px/1 var(--sans)}
+.bars__t{height:16px;background:rgba(110,20,35,.08);border-radius:2px;overflow:hidden}
+.bars__f{display:block;height:100%;background:var(--maroon)}
+.bars__v{text-align:right;font-variant-numeric:tabular-nums}
