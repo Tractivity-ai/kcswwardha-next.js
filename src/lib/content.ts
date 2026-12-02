@@ -26,7 +26,7 @@ const navRaw: readonly { label: string; href: string; items: readonly Item[] }[]
     ['Prospectus (PDF)', docs.prospectus.href], ['Admission procedure (PDF)', docs.admissionProcedure.href],
   ] },
   { label: 'Research', href: '/research/research-centre', items: [
-    ['Dr. Kailash Satyarthi Research Center', '/research/research-centre'], ['Ph.D. in Social Work', '/research/phd'], ['Projects and publications', '/research/projects-publications'],
+    ['Dr. Kailash Satyarthi Higher Learning and Research Center', '/research/research-centre'], ['Ph.D. in Social Work', '/research/phd'], ['Projects and publications', '/research/projects-publications'],
   ] },
   { label: 'Quality', href: '/quality/iqac', items: [
     ['IQAC', '/quality/iqac'], ['Feedback', '/quality/feedback'], ['NAAC', '/quality/naac'], ['NIRF', '/quality/nirf'], ['AQAR', '/quality/aqar'],

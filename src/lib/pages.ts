@@ -430,7 +430,7 @@ const rawPages: RawPage[] = [
     ],
   },
   {
-    path: '/programmes/research-centre', title: 'Dr. Kailash Satyarthi Research Center', group: 'programmes',
+    path: '/programmes/research-centre', title: 'Dr. Kailash Satyarthi Higher Learning and Research Center', group: 'programmes',
     desc: 'Dr. Kailash Satyarthi Higher Education and Research Center at Kumbhalkar College of Social Work, Wardha. Recognised by Nagpur University from 2023-24.',
     lead: 'Recognised by Nagpur University from the 2023-24 session.',
     blocks: [
@@ -1666,7 +1666,7 @@ const RELATED: Record<string, { label: string; href: string }[]> = {
   '/academics/fieldwork': [RL('Bachelor of Social Work (BSW)', '/academics/bsw'), RL('Master of Social Work (MSW)', '/academics/msw'), RL('NSS, sports and activities', '/student-life/nss-sports'), RL('Training and placement', '/student-life/placement')],
   '/admissions': [RL('BSW programme details', '/academics/bsw'), RL('MSW programme details', '/academics/msw'), RL('Ph.D. admission', '/research/phd'), RL('Apply online', '/admissions/apply'), RL('Notices and circulars', '/information/notices')],
   '/admissions/apply': [RL('BSW programme details', '/academics/bsw'), RL('MSW programme details', '/academics/msw'), RL('Ph.D. in Social Work', '/research/phd'), RL('Admission questions and answers', '/#faq'), RL('Contact the admission office', '/contact')],
-  '/research/phd': [RL('Dr. Kailash Satyarthi Research Center', '/research/research-centre'), RL('Research projects and publications', '/research/projects-publications'), RL('Apply for admission', '/admissions'), RL('Notices and circulars', '/information/notices')],
+  '/research/phd': [RL('Dr. Kailash Satyarthi Higher Learning and Research Center', '/research/research-centre'), RL('Research projects and publications', '/research/projects-publications'), RL('Apply for admission', '/admissions'), RL('Notices and circulars', '/information/notices')],
   '/research/research-centre': [RL('Ph.D. in Social Work', '/research/phd'), RL('Research projects and publications', '/research/projects-publications')],
   '/student-life/placement': [RL('Bachelor of Social Work (BSW)', '/academics/bsw'), RL('Master of Social Work (MSW)', '/academics/msw'), RL('Alumni association', '/student-life/alumni'), RL('Fieldwork and practicum', '/academics/fieldwork')],
   '/student-life/nss-sports': [RL('Fieldwork and practicum', '/academics/fieldwork'), RL('Committees', '/committees'), RL('Photo gallery', '/information/gallery'), RL('Training and placement', '/student-life/placement')],
