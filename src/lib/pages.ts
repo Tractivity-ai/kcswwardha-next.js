@@ -30,7 +30,7 @@ export type Block =
   | { t: 'photo'; key: PhotoKey; alt: string; caption: string }
   | { t: 'related'; links: { label: string; href: string }[] };
 
-export type PhotoKey = 'bsw' | 'tour' | 'gathering' | 'counselling' | 'bus1' | 'bus2' | 'toilet' | 'cricket' | 'nssTeam' | 'convocation' | 'faculty' | 'mou';
+export type PhotoKey = 'bsw' | 'msw' | 'tour' | 'gathering' | 'counselling' | 'bus1' | 'bus2' | 'toilet' | 'cricket' | 'nssTeam' | 'convocation' | 'faculty' | 'mou';
 
 export type GroupId = 'about' | 'academics' | 'admissions' | 'research' | 'quality' | 'committees' | 'student' | 'info' | 'contact';
 /** Groups of the first build. Pages are still written under these and regrouped by structure.mjs. */
@@ -1421,7 +1421,7 @@ const TOP_PHOTO: Record<string, Extract<Block, { t: 'photo' }>> = {
   '/about': { t: 'photo', key: 'gathering', alt: 'Students, faculty and guests at the annual gathering', caption: 'The annual gathering of students, faculty and guests' },
   '/academics': { t: 'photo', key: 'bus1', alt: 'Students and faculty in front of a study tour bus', caption: 'Students and faculty setting out on a study tour' },
   '/academics/bsw': { t: 'photo', key: 'bsw', alt: 'BSW students seated in a classroom during a session', caption: '' },
-  '/academics/msw': { t: 'photo', key: 'bus2', alt: 'Students and faculty in front of a study tour bus', caption: 'MSW students and faculty on a study tour' },
+  '/academics/msw': { t: 'photo', key: 'msw', alt: 'MSW students with a guide during a hospital visit', caption: '' },
   '/academics/fieldwork': { t: 'photo', key: 'toilet', alt: 'Students holding Sustainable Development Goal posters on World Toilet Day', caption: 'Students at a community awareness programme on World Toilet Day' },
   '/admissions': { t: 'photo', key: 'counselling', alt: 'Faculty and guests on the dais at a college programme', caption: 'A programme at the college' },
   '/student-life': { t: 'photo', key: 'nssTeam', alt: 'NSS volunteers and faculty at a roadside awareness stall', caption: 'NSS volunteers at an awareness stall' },
