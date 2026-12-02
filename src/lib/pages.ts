@@ -350,6 +350,7 @@ const rawPages: RawPage[] = [
         ['Bachelor of Social Work (BSW)', 'Three years, six semesters', '/programmes/bsw'],
         ['Master of Social Work (MSW)', 'Two years, four semesters', '/programmes/msw'],
         ['Doctor of Philosophy in Social Work (Ph.D.)', 'Usually three years, full time', '/programmes/phd'],
+        ['Certificate course in counselling (3 credits)', 'Six months', '/admissions'],
       ] },
       { t: 'cta', label: 'Academic calendar', href: '/programmes/academic-calendar' },
     ],
