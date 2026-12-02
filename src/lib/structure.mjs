@@ -25,6 +25,8 @@ export const layout = [
     lead: 'Planning documents, annual reports and audited accounts, year by year.', sources: ['+plans', '/notices/accounts'] },
   // Academics
   { path: '/academics', group: 'academics', owner: 'Academic cell', sources: ['/programmes'] },
+  { path: '/academics/phd', group: 'academics', owner: 'Research cell', sources: ['/programmes/phd'] },
+  { path: '/academics/certificate-course', group: 'academics', owner: 'Academic cell', sources: ['/programmes/certificate-course'] },
   { path: '/academics/bsw', group: 'academics', owner: 'Academic cell', sources: ['/programmes/bsw'] },
   { path: '/academics/msw', group: 'academics', owner: 'Academic cell', sources: ['/programmes/msw'] },
   { path: '/academics/calendar-examinations', group: 'academics', owner: 'Exam cell', title: 'Teaching, learning and evaluation',
@@ -46,7 +48,7 @@ export const layout = [
     lead: 'Apply in three steps.', sources: ['+apply'] },
   // Research
   { path: '/research/research-centre', group: 'research', owner: 'Research cell', sources: ['/programmes/research-centre'] },
-  { path: '/research/phd', group: 'research', owner: 'Research cell', sources: ['/programmes/phd'] },
+  
   { path: '/research/projects-publications', group: 'research', owner: 'Research cell and library', title: 'Projects and publications',
     desc: 'Funded and consultancy projects, publications, conferences and seminars at Kumbhalkar College of Social Work, Wardha.',
     lead: 'Research projects, publications and academic events.', sources: ['+projects'] },
@@ -95,7 +97,7 @@ export const legacy = {
   'index.php': '/', 'index.html': '/', 'about-us.php': '/about', 'about-us.html': '/about', 'rtmtes.php': '/about/society', 'aim.php': '/about/vision-mission',
   'principal.php': '/about/principal', 'gbody.php': '/about/governing-body', 'staff.php': '/about/teaching-staff',
   'astaff.php': '/about/administrative-staff', 'bsw.php': '/programmes/bsw', 'msw.php': '/programmes/msw',
-  'ma.php': '/academics', '/programmes/ma-travel-tourism': '/academics', '/academics/ma-travel-tourism': '/academics', 'phd.php': '/programmes/phd', 'research.php': '/programmes/research-centre',
+  'ma.php': '/academics', '/programmes/ma-travel-tourism': '/academics', '/academics/ma-travel-tourism': '/academics', 'phd.php': '/programmes/phd', '/research/phd': '/academics/phd', 'research.php': '/programmes/research-centre',
   'academic.php': '/programmes/academic-calendar', 'placement.php': '/campus/placement', 'nss.php': '/campus/nss',
   'aboutnss.php': '/campus/nss', 'sports.php': '/campus/sports', 'medical.php': '/campus/health-facilities',
   'Alumni.php': '/campus/alumni', 'Studentcorn.php': '/campus/students-zone', 'lstaff.php': '/campus/library',

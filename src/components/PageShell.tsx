@@ -12,7 +12,7 @@ import { Header } from './Header';
 const COURSES: Record<string, { name: string; desc: string; time: string }> = {
   '/academics/bsw': { name: 'Bachelor of Social Work (BSW)', desc: 'Three-year, six-semester BSW with theory papers, practicum and field work, affiliated to Rashtrasant Tukadoji Maharaj Nagpur University.', time: 'P3Y' },
   '/academics/msw': { name: 'Master of Social Work (MSW)', desc: 'Two-year, four-semester MSW with method courses, practicum and field work, affiliated to Rashtrasant Tukadoji Maharaj Nagpur University.', time: 'P2Y' },
-  '/research/phd': { name: 'Ph.D. in Social Work', desc: 'Ph.D. in Social Work at the Dr. Kailash Satyarthi Higher Education and Research Center, usually three years full time.', time: 'P3Y' },
+  '/academics/phd': { name: 'Ph.D. in Social Work', desc: 'Ph.D. in Social Work at the Dr. Kailash Satyarthi Higher Education and Research Center, usually three years full time.', time: 'P3Y' },
 };
 
 /** Template for every inner page: header, title band, section menu, content, footer. */
