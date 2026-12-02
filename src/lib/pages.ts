@@ -401,7 +401,7 @@ const rawPages: RawPage[] = [
         ['E', 'Labour Policy and Labour Legislation', 'Industrial Relations and Trade Unionism'],
         ['F', 'Girl Youth in India', 'Student Youth: Policies, Training and Development'],
       ] },
-      H('Certificate course in counselling (3 credits)'),
+      { t: 'h', text: 'Certificate course in counselling (3 credits)', id: 'certificate-course-in-counselling' },
       { t: 'facts', items: [
         ['Credits', '3'],
         ['Fee', 'Rs. 5,000'],
@@ -1234,7 +1234,7 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
     ],
   },
   '+fieldwork': {
-    title: 'Fieldwork and practicum',
+    title: 'Social work practicum',
     blocks: [
       P('Fieldwork is part of every social work programme. Students work with communities and agencies under the guidance of faculty supervisors.'),
       H('Concurrent fieldwork'),
@@ -1660,16 +1660,16 @@ const TOP_PHOTO: Record<string, Extract<Block, { t: 'photo' }>> = {
 const RL = (label: string, href: string) => ({ label: tc(label), href });
 const RELATED: Record<string, { label: string; href: string }[]> = {
   '/about': [RL('BSW, MSW and Ph.D. programmes', '/academics'), RL('Admissions 2027-28', '/admissions'), RL('NAAC A+ accreditation', '/quality/naac'), RL('Principal and governing body', '/about/leadership'), RL('Contact the college', '/contact')],
-  '/academics': [RL('Bachelor of Social Work (BSW)', '/academics/bsw'), RL('Master of Social Work (MSW)', '/academics/msw'), RL('Ph.D. in Social Work', '/research/phd'), RL('Fieldwork and practicum', '/academics/fieldwork'), RL('Apply for admission', '/admissions')],
-  '/academics/bsw': [RL('Apply for the BSW', '/admissions/apply'), RL('Fee structure', '/admissions#fee-structure'), RL('Fieldwork and practicum', '/academics/fieldwork'), RL('Master of Social Work (MSW)', '/academics/msw'), RL('Training and placement', '/student-life/placement')],
-  '/academics/msw': [RL('Apply for the MSW', '/admissions/apply'), RL('Fee structure', '/admissions#fee-structure'), RL('Fieldwork and practicum', '/academics/fieldwork'), RL('Ph.D. in Social Work', '/research/phd'), RL('Training and placement', '/student-life/placement')],
+  '/academics': [RL('Bachelor of Social Work (BSW)', '/academics/bsw'), RL('Master of Social Work (MSW)', '/academics/msw'), RL('Ph.D. in Social Work', '/research/phd'), RL('Social work practicum', '/academics/fieldwork'), RL('Apply for admission', '/admissions')],
+  '/academics/bsw': [RL('Apply for the BSW', '/admissions/apply'), RL('Fee structure', '/admissions#fee-structure'), RL('Social work practicum', '/academics/fieldwork'), RL('Master of Social Work (MSW)', '/academics/msw'), RL('Training and placement', '/student-life/placement')],
+  '/academics/msw': [RL('Apply for the MSW', '/admissions/apply'), RL('Fee structure', '/admissions#fee-structure'), RL('Social work practicum', '/academics/fieldwork'), RL('Ph.D. in Social Work', '/research/phd'), RL('Training and placement', '/student-life/placement')],
   '/academics/fieldwork': [RL('Bachelor of Social Work (BSW)', '/academics/bsw'), RL('Master of Social Work (MSW)', '/academics/msw'), RL('NSS, sports and activities', '/student-life/nss-sports'), RL('Training and placement', '/student-life/placement')],
   '/admissions': [RL('BSW programme details', '/academics/bsw'), RL('MSW programme details', '/academics/msw'), RL('Ph.D. admission', '/research/phd'), RL('Apply online', '/admissions/apply'), RL('Notices and circulars', '/information/notices')],
   '/admissions/apply': [RL('BSW programme details', '/academics/bsw'), RL('MSW programme details', '/academics/msw'), RL('Ph.D. in Social Work', '/research/phd'), RL('Admission questions and answers', '/#faq'), RL('Contact the admission office', '/contact')],
   '/research/phd': [RL('Dr. Kailash Satyarthi Higher Learning and Research Center', '/research/research-centre'), RL('Research projects and publications', '/research/projects-publications'), RL('Apply for admission', '/admissions'), RL('Notices and circulars', '/information/notices')],
   '/research/research-centre': [RL('Ph.D. in Social Work', '/research/phd'), RL('Research projects and publications', '/research/projects-publications')],
-  '/student-life/placement': [RL('Bachelor of Social Work (BSW)', '/academics/bsw'), RL('Master of Social Work (MSW)', '/academics/msw'), RL('Alumni association', '/student-life/alumni'), RL('Fieldwork and practicum', '/academics/fieldwork')],
-  '/student-life/nss-sports': [RL('Fieldwork and practicum', '/academics/fieldwork'), RL('Committees', '/committees'), RL('Photo gallery', '/information/gallery'), RL('Training and placement', '/student-life/placement')],
+  '/student-life/placement': [RL('Bachelor of Social Work (BSW)', '/academics/bsw'), RL('Master of Social Work (MSW)', '/academics/msw'), RL('Alumni association', '/student-life/alumni'), RL('Social work practicum', '/academics/fieldwork')],
+  '/student-life/nss-sports': [RL('Social work practicum', '/academics/fieldwork'), RL('Committees', '/committees'), RL('Photo gallery', '/information/gallery'), RL('Training and placement', '/student-life/placement')],
   '/quality/naac': [RL('NIRF', '/quality/nirf'), RL('AQAR', '/quality/aqar'), RL('Internal Quality Assurance Cell (IQAC)', '/quality/iqac'), RL('About the college', '/about'), RL('Admissions 2027-28', '/admissions'), RL('Annual reports and accounts', '/about/plans-reports-accounts')],
   '/quality/nirf': [RL('NAAC accreditation', '/quality/naac'), RL('AQAR', '/quality/aqar'), RL('About the college', '/about')],
   '/quality/aqar': [RL('NAAC accreditation', '/quality/naac'), RL('Internal Quality Assurance Cell (IQAC)', '/quality/iqac'), RL('Annual reports and accounts', '/about/plans-reports-accounts')],

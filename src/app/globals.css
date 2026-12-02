@@ -813,3 +813,5 @@ body{background:#fff}
 .bars__t{height:16px;background:rgba(110,20,35,.08);border-radius:2px;overflow:hidden}
 .bars__f{display:block;height:100%;background:var(--maroon)}
 .bars__v{text-align:right;font-variant-numeric:tabular-nums}
+
+.ddm a.ddm__sub{padding-left:30px;min-height:38px;font-size:14px}

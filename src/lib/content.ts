@@ -7,7 +7,7 @@ import { tc } from './tc';
 
 export const APPLY_FORM = 'https://forms.gle/hwxwjpRg2chMeUoF9';
 
-type Item = readonly [label: string, href: string];
+type Item = readonly [label: string, href: string, sub?: boolean];
 
 const navRaw: readonly { label: string; href: string; items: readonly Item[] }[] = [
   { label: 'About', href: '/about', items: [
@@ -17,9 +17,11 @@ const navRaw: readonly { label: string; href: string; items: readonly Item[] }[]
     ['Plans, reports and accounts', '/about/plans-reports-accounts'],
   ] },
   { label: 'Academics', href: '/academics', items: [
-    ['Bachelor of Social Work (BSW)', '/academics/bsw'], ['Master of Social Work (MSW)', '/academics/msw'],
-    ['Calendar, examinations and results', '/academics/calendar-examinations'],
-    ['Faculty and staff', '/academics/faculty-staff'], ['Fieldwork and practicum', '/academics/fieldwork'], ['Library and e-library', '/academics/library'],
+    ['Programme', '/academics'],
+    ['BSW', '/academics/bsw', true], ['MSW', '/academics/msw', true], ['Ph.D.', '/research/phd', true],
+    ['Certificate course in counselling', '/academics/msw#certificate-course-in-counselling', true],
+    ['Teaching, learning and evaluation', '/academics/calendar-examinations'],
+    ['Faculty and staff', '/academics/faculty-staff'], ['Social work practicum', '/academics/fieldwork'], ['Library and e-library', '/academics/library'],
   ] },
   { label: 'Admissions', href: '/admissions', items: [
     ['How to apply', '/admissions'], ['Apply online', '/admissions/apply'], ['Fee structure', '/admissions#fee-structure'],
@@ -45,7 +47,7 @@ const navRaw: readonly { label: string; href: string; items: readonly Item[] }[]
   ] },
 ];
 
-export const nav = navRaw.map((n) => ({ ...n, label: tc(n.label), items: n.items.map(([l, h]): Item => [tc(l), h]) }));
+export const nav = navRaw.map((n) => ({ ...n, label: tc(n.label), items: n.items.map(([l, h, s]): Item => (s ? [tc(l), h, true] : [tc(l), h])) }));
 
 const menuGroupsRaw = [
   { title: 'About', sub: 'College, leadership, governance', href: '/about' },

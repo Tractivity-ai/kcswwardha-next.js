@@ -27,7 +27,7 @@ export const layout = [
   { path: '/academics', group: 'academics', owner: 'Academic cell', sources: ['/programmes'] },
   { path: '/academics/bsw', group: 'academics', owner: 'Academic cell', sources: ['/programmes/bsw'] },
   { path: '/academics/msw', group: 'academics', owner: 'Academic cell', sources: ['/programmes/msw'] },
-  { path: '/academics/calendar-examinations', group: 'academics', owner: 'Exam cell', title: 'Calendar, examinations and results',
+  { path: '/academics/calendar-examinations', group: 'academics', owner: 'Exam cell', title: 'Teaching, learning and evaluation',
     desc: 'Academic calendar, exam cell, programme data and results of Kumbhalkar College of Social Work, Wardha.',
     sources: ['/programmes/academic-calendar', '/quality/exam-cell', '+results'] },
   { path: '/academics/faculty-staff', group: 'academics', owner: 'Administration', title: 'Faculty and staff',
@@ -36,7 +36,7 @@ export const layout = [
   { path: '/academics/library', group: 'academics', owner: 'Librarian', title: 'Library and e-library',
     desc: 'Library department and e-library of Kumbhalkar College of Social Work, Wardha.',
     sources: ['/campus/library', '/campus/e-library'] },
-  { path: '/academics/fieldwork', group: 'academics', owner: 'Fieldwork coordinator', title: 'Fieldwork and practicum',
+  { path: '/academics/fieldwork', group: 'academics', owner: 'Fieldwork coordinator', title: 'Social work practicum',
     desc: 'Concurrent fieldwork, block placement, rural camps and study tours at Kumbhalkar College of Social Work, Wardha.',
     lead: 'The practical part of the social work programmes.', sources: ['+fieldwork'] },
   // Admissions

@@ -47,8 +47,8 @@ export function Header() {
                 <Icon name="down" />
               </Link>
               <div className="ddm">
-                {n.items.map(([label, href]) => (
-                  <SmartLink key={label} href={href}>{label}</SmartLink>
+                {n.items.map(([label, href, sub]) => (
+                  <SmartLink key={label} href={href} className={sub ? 'ddm__sub' : undefined}>{label}</SmartLink>
                 ))}
               </div>
             </div>
