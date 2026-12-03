@@ -37,6 +37,8 @@ export const aqar: Doc[] = [
   { label: 'AQAR 2017-18', href: dl('iqac/AQAR2017_18.pdf') },
   { label: 'AQAR 2018-19', href: dl('iqac/AQAR2018_19.pdf') },
   { label: 'AQAR 2019-20', href: dl('iqac/AQAR2019_20.pdf') },
+  { label: 'AQAR 2020-21', href: '/documents/aqar/AQAR2020_21.pdf' },
+  { label: 'AQAR 2021-22', href: '/documents/aqar/AQAR2021_22.pdf' },
 ];
 
 export const alumniDocs: Doc[] = [
