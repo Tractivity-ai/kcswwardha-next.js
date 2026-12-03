@@ -520,6 +520,11 @@ const rawPages: RawPage[] = [
       L('Dr. Chandu K. Popatkar', 'Dr. Sunil M. Totade', 'Dr. Nalini M. Bhagat', 'Dr. Mahadeo C. Chunche', 'Dr. Ashok D. Satpute', 'Dr. Rameshwar Vhandkar'),
       P('The research cell has a committee of the Director, Principal, Vice-Principal, the coordinator of the cell, the head of every department and interested faculty members. Supervisors and numbers are from the 2026-27 prospectus.'),
       TODO('The research area of each supervisor.'),
+      H('Survey reports'),
+      { t: 'docs', items: [
+        { label: 'Baseline survey report, Zadshi (Takli) village, Seloo taluka', href: '/documents/research/Baseline-Survey-Report-Zadshi-Takli.pdf' },
+        { label: 'Ground survey report of Wardha city, 2026', href: 'https://drive.google.com/file/d/1UXwZYbntzA67wcRsQ7uj0SooXqhGs0Sr/view' },
+      ] },
     ],
   },
   {
