@@ -39,7 +39,7 @@ const tel = (p: string) => { const d = p.replace(/[^\d+]/g, ''); return `tel:${d
 
 function Table({ head, rows, caption }: { head: string[]; rows: string[][]; caption?: string }) {
   return (
-    <div className="tbl">
+    <div className={`tbl${head.filter((h) => h !== 'No.').length >= 4 ? ' tbl--w' : ''}`}>
       <table>
         {caption && <caption>{caption}</caption>}
         <thead>
@@ -49,7 +49,7 @@ function Table({ head, rows, caption }: { head: string[]; rows: string[][]; capt
           {rows.map((r, i) => (
             <tr key={i}>
               {r.map((c, j) => (
-                <td key={j} data-label={head[j]}>
+                <td key={j} data-label={head[j]} className={j === (head[0] === 'No.' ? 1 : 0) ? 'tc-first' : undefined}>
                   {c.startsWith('/') ? <Link className="lnk lnk--u" href={c}>Open page</Link> : c}
                 </td>
               ))}
