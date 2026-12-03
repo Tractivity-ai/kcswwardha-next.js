@@ -31,7 +31,7 @@ export const layout = [
   { path: '/academics/certificate-course', group: 'academics', owner: 'Academic cell', sources: ['/programmes/certificate-course'] },
   { path: '/academics/calendar-examinations', group: 'academics', owner: 'Exam cell', title: 'Teaching, learning and evaluation',
     desc: 'Academic calendar, exam cell, programme data and results of Kumbhalkar College of Social Work, Wardha.',
-    sources: ['/programmes/academic-calendar', '/quality/exam-cell', '+results'] },
+    sources: ['/programmes/academic-calendar', '/quality/exam-cell', '+results', '+aishe'] },
   { path: '/academics/faculty-staff', group: 'academics', owner: 'Administration', title: 'Faculty and staff',
     desc: 'Teaching and administrative staff of Kumbhalkar College of Social Work, Wardha.',
     sources: ['/about/teaching-staff', '/about/administrative-staff'] },

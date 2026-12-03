@@ -1272,6 +1272,16 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
       { t: 'docs', items: disclosure.programme },
     ],
   },
+  '+aishe': {
+    title: 'AISHE data',
+    blocks: [
+      P('Data submitted by the college to the All India Survey on Higher Education (AISHE), Ministry of Education, with the upload certificate for each year. AISHE code: C-18726.'),
+      { t: 'docs', items: ['2024-25', '2023-24', '2022-23', '2021-22', '2020-21'].flatMap((y) => [
+        { label: `AISHE data capture format, ${y}`, href: `/documents/aishe/aishe-data-${y}.pdf` },
+        { label: `AISHE upload certificate, ${y}`, href: `/documents/aishe/aishe-certificate-${y}.pdf` },
+      ]) },
+    ],
+  },
   '+plans': {
     title: 'Plans and reports',
     blocks: [
