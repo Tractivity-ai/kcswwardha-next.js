@@ -332,9 +332,6 @@ const rawPages: RawPage[] = [
     blocks: [
       { t: 'table', head: ['No.', 'Name', 'Designation and department', 'Qualification', 'Experience'], rows: teaching, caption: 'Experience is total teaching and professional experience. Publications are research publications to date.' },
       { t: 'docs', items: disclosure.facultyAch, title: 'Achievements of faculty members, year by year' },
-      H('Publication growth'),
-      { t: 'bars', title: 'Research papers published in journals, by year', items: [['2021-22', 27], ['2022-23', 26], ['2023-24', 25], ['2024-25', 34], ['2025-26', 28]] },
-      P('Papers published by the faculty in each year, as in the Achievements of Faculty Members statements above. No papers in national or international conferences were reported in any of these five years.'),
       TODO('Photographs, areas of specialisation and contact email for each faculty member.'),
     ],
   },
