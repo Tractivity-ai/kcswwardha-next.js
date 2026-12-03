@@ -912,6 +912,10 @@ const rawPages: RawPage[] = [
       ] },
       { t: 'docs', items: [disclosure.iqac], title: 'Constitution of the cell' },
       { t: 'docs', items: [docs.iqacMinutes, docs.iqacMou], title: 'Minutes and MOUs' },
+      { t: 'docs', items: [
+        { label: 'IQAC SoP', href: '/documents/iqac/IQAC-SoP.pdf' },
+        { label: 'IQAC yearly action plan, 2026-27', href: '/documents/iqac/IQAC-Yearly-Action-Plan-2026-27.pdf' },
+      ], title: 'SoP and action plan' },
     ],
   },
   {
@@ -919,7 +923,7 @@ const rawPages: RawPage[] = [
     desc: 'NAAC A+ accredited. NAAC records of Kumbhalkar College of Social Work, Wardha: Self Study Report, Peer Team Report 2022 and certificate.',
     blocks: [
       P('Kumbhalkar College of Social Work is accredited by the National Assessment and Accreditation Council (NAAC) with grade A+.'),
-      { t: 'docs', items: [docs.ssr, docs.peerTeam, docs.naacCertificate] },
+      { t: 'docs', items: [{ label: 'IIQA, 2021', href: '/documents/iqac/IIQA-KCSW-2021.pdf' }, docs.ssr, docs.peerTeam, docs.naacCertificate] },
       { t: 'facts', items: [
         ['Grade', 'A+'],
         ['CGPA', '3.35 on a four-point scale'],
