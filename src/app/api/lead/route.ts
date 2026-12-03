@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { sendForm } from '@/lib/mail';
 
 export const runtime = 'nodejs';
 
@@ -43,9 +44,11 @@ export async function POST(req: Request) {
         body: JSON.stringify(lead),
       });
       if (!r.ok) throw new Error(`webhook ${r.status}`);
-    } else {
-      console.log('LEAD', JSON.stringify(lead));
     }
+    const mailed = await sendForm('enquiry', `Call back request: ${lead.name}`, [
+      ['Name', lead.name], ['Mobile', lead.phone], ['Programme', lead.program], ['Sent from', lead.page], ['Sent at', lead.at],
+    ]);
+    if (!url && !mailed) console.log('LEAD', JSON.stringify(lead));
     return NextResponse.json({ ok: true });
   } catch (e) {
     console.error('LEAD_FAILED', JSON.stringify(lead), e instanceof Error ? e.message : e);
