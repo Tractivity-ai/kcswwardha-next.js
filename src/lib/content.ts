@@ -26,7 +26,7 @@ const navRaw: readonly { label: string; href: string; items: readonly Item[] }[]
     ['Prospectus (PDF)', docs.prospectus.href], ['Admission procedure (PDF)', docs.admissionProcedure.href],
   ] },
   { label: 'Research', href: '/research/research-centre', items: [
-    ['Dr. Kailash Satyarthi Higher Learning and Research Center', '/research/research-centre'], ['Ph.D. in Social Work', '/academics/phd'], ['Projects and publications', '/research/projects-publications'],
+    ['Dr. Kailash Satyarthi Higher Learning and Research Center', '/research/research-centre'], ['SEVARTH CSR and Social Impact Cell', '/research/sevarth-csr'], ['Publications and projects', '/research/projects-publications'],
   ] },
   { label: 'IQAC', href: '/quality/iqac', items: [
     ['IQAC', '/quality/iqac'], ['Feedback', '/quality/feedback'], ['NAAC', '/quality/naac'], ['NIRF', '/quality/nirf'], ['AQAR', '/quality/aqar'],
@@ -70,7 +70,7 @@ export const trust = [
 export const programs = [
   { code: 'BSW', tone: 'm', duration: '3 years', sub: '6 semesters', segments: 6, title: 'Bachelor of Social Work', text: 'Your first degree in social work, with classroom study and supervised field practice.', href: '/academics/bsw' },
   { code: 'MSW', tone: 's', duration: '2 years', sub: '4 semesters', segments: 4, title: 'Master of Social Work', text: 'For graduates who want to practise, lead or teach. Specialisation papers and a dissertation.', href: '/academics/msw' },
-  { code: 'Ph.D.', tone: 'm', duration: 'Research', sub: 'Usually 3 years, full time', segments: 0, title: 'Doctor of Philosophy in Social Work', text: 'Guided research through the Dr. Kailash Satyarthi Research Center.', href: '/academics/phd' },
+  { code: 'Ph.D.', tone: 'm', duration: 'Research', sub: 'Usually 3 years, full time', segments: 0, title: 'Doctor of Philosophy in Social Work', text: 'Guided research through the Dr. Kailash Satyarthi Research Center.', href: '/research/research-centre#phd' },
 ] as const;
 
 export const steps = [
