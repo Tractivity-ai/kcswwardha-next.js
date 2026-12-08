@@ -1662,7 +1662,7 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
     blocks: [
       P('The governing body, the Internal Quality Assurance Cell and the examination cell have their own pages.'),
       { t: 'related', links: [{ label: 'Governing body', href: '/about/leadership' }, { label: 'Internal Quality Assurance Cell (IQAC)', href: '/quality/iqac' }, { label: 'Examination cell', href: '/academics/calendar-examinations' }, { label: 'Research Center', href: '/research/research-centre' }] },
-      H('College Development Committee'),
+      { t: 'h', text: 'College Development Committee', id: 'college-development-committee' },
       P('Constituted under Section 97(1) of the Maharashtra Public Universities Act, 2016. Tenure: 2022 to 2027.'),
       { t: 'table', head: ['Member', 'Role'], rows: [
         ['Mr. Yugant Y. Kumbhalkar', 'Chairperson'],
@@ -1680,6 +1680,15 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
         ['Dr. Rameshwar Vhandkar', 'IQAC co-ordinator'],
         ['Ms. Tanuja D. Gavhale', 'Student representative'],
       ], caption: 'From the 2026-27 prospectus.' },
+      { t: 'docs', title: 'Resolutions of the College Development Committee', items: [
+        { label: 'Meeting of 29 August 2025', href: '/documents/cdc/CDC-resolutions-2025-08-29.pdf' },
+        { label: 'Meeting of 19 October 2024', href: '/documents/cdc/CDC-resolutions-2024-10-19.pdf' },
+        { label: 'Meeting of 13 June 2024', href: '/documents/cdc/CDC-resolutions-2024-06-13.pdf' },
+        { label: 'Meeting of 28 October 2023', href: '/documents/cdc/CDC-resolutions-2023-10-28.pdf' },
+        { label: 'Meeting of 16 May 2023', href: '/documents/cdc/CDC-resolutions-2023-05-16.pdf' },
+        { label: 'Meeting of 16 January 2023', href: '/documents/cdc/CDC-resolutions-2023-01-16.pdf' },
+        { label: 'General body meeting of 20 September 2022', href: '/documents/cdc/CDC-resolutions-2022-09-20.pdf' },
+      ] },
       TODO('Members and meeting dates of the academic council, board of studies, finance committee and examination committee, as required for the UGC mandatory disclosure.'),
     ],
   },
