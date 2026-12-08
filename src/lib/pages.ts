@@ -1702,12 +1702,9 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
       ] },
     ],
   },
-  '+bodies': {
-    title: 'Governing, academic and quality bodies',
+  '+cdc': {
+    title: 'College Development Committee',
     blocks: [
-      P('The governing body, the Internal Quality Assurance Cell and the examination cell have their own pages.'),
-      { t: 'related', links: [{ label: 'Governing body', href: '/about/leadership' }, { label: 'Internal Quality Assurance Cell (IQAC)', href: '/quality/iqac' }, { label: 'Examination cell', href: '/academics/calendar-examinations' }, { label: 'Research Center', href: '/research/research-centre' }] },
-      { t: 'h', text: 'College Development Committee', id: 'college-development-committee' },
       P('Constituted under Section 97(1) of the Maharashtra Public Universities Act, 2016. Tenure: 2022 to 2027.'),
       { t: 'table', head: ['Member', 'Role'], rows: [
         ['Mr. Yugant Y. Kumbhalkar', 'Chairperson'],
@@ -1734,6 +1731,13 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
         { label: 'Meeting of 16 January 2023', href: '/documents/cdc/CDC-resolutions-2023-01-16.pdf' },
         { label: 'General body meeting of 20 September 2022', href: '/documents/cdc/CDC-resolutions-2022-09-20.pdf' },
       ] },
+    ],
+  },
+  '+bodies': {
+    title: 'Governing, academic and quality bodies',
+    blocks: [
+      P('The governing body, the Internal Quality Assurance Cell and the examination cell have their own pages.'),
+      { t: 'related', links: [{ label: 'Governing body', href: '/about/leadership' }, { label: 'Internal Quality Assurance Cell (IQAC)', href: '/quality/iqac' }, { label: 'Examination cell', href: '/academics/calendar-examinations' }, { label: 'Research Center', href: '/research/research-centre' }] },
       TODO('Members and meeting dates of the academic council, board of studies, finance committee and examination committee, as required for the UGC mandatory disclosure.'),
     ],
   },

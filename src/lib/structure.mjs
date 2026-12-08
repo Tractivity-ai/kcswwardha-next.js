@@ -66,7 +66,7 @@ export const layout = [
   { path: '/committees', group: 'committees', owner: 'IQAC and the respective committees', title: 'Committees',
     desc: 'Committees of Kumbhalkar College of Social Work, Wardha: grievance redressal, ombudsperson, internal complaints, anti-ragging, equal opportunity, SEDG, counselling, with members and contacts.',
     lead: 'Each committee has its own section: who is on it, how to reach it and what it does.', toc: true,
-    sources: ['+bodies', '+allcommittees', '/quality/grievance-redressal', '/quality/ombudsperson', '/quality/internal-complaints-committee', '/quality/sexual-harassment-committee',
+    sources: ['+bodies', '+cdc', '+allcommittees', '/quality/grievance-redressal', '/quality/ombudsperson', '/quality/internal-complaints-committee', '/quality/sexual-harassment-committee',
       '/quality/anti-ragging', '/quality/equal-opportunity-cell', '/quality/sedg-cell', '/quality/counselling-committee'] },
   // Student life
   { path: '/student-life', group: 'student', owner: 'Student section', title: 'Student Welfare', sources: ['/campus/students-zone'] },
