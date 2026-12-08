@@ -16,7 +16,7 @@ export const site = {
   /** Every number on the old site, for the contact page and search data. */
   allPhones: ['94033 39741', '86058 79792', '96377 55310'],
   emails: ['info@kcswwardha.in', 'kcswwardha@rediffmail.com'],
-  address: ['Sevagram Road, Opp. Mahila Ashram,', 'Wardha 442001, Maharashtra'],
+  address: ['Kakawadi, Sevagram Road,', 'Wardha 442001, Maharashtra'],
   mapsUrl: 'https://share.google/ZOgc9cMSBkWabFOzF',
 } as const;
 

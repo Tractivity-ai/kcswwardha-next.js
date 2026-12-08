@@ -39,5 +39,5 @@ export const seo: Record<string, { title: string; desc: string; h1?: string }> =
   '/information/magazine': { title: 'College Magazine: Sankalp', desc: 'Sankalp, the annual magazine of Kumbhalkar College of Social Work, Wardha, with messages, student articles and committee reports.' },
   '/information/gallery': { title: 'Photo Gallery', desc: 'Photographs of study tours, NSS camps, field work, the annual gathering and programmes at Kumbhalkar College of Social Work, Wardha.', h1: 'Photo gallery' },
   '/information/rti': { title: 'Right to Information (RTI)', desc: 'Right to Information (RTI) details of Kumbhalkar College of Social Work, Wardha: public information officers, appellate authority and documents.' },
-  '/contact': { title: 'Contact Us and Location in Wardha', desc: 'Address, phone, email and map of Kumbhalkar College of Social Work, Sevagram Road, Opp. Mahila Ashram, Wardha 442001, Maharashtra.', h1: 'Contact Kumbhalkar College of Social Work' },
+  '/contact': { title: 'Contact Us and Location in Wardha', desc: 'Address, phone, email and map of Kumbhalkar College of Social Work, Kakawadi, Sevagram Road, Wardha 442001, Maharashtra.', h1: 'Contact Kumbhalkar College of Social Work' },
 };

@@ -126,7 +126,7 @@ export const faqs = [
   { tag: 'Campus', q: 'Is hostel accommodation available?', a: 'No. The college does not have hostel facilities for students, as recorded in the NAAC peer team report of 2022.' },
   { tag: 'Ph.D.', q: 'How do I apply for the Ph.D. in Social Work?', a: 'Ph.D. admission follows the directions of Nagpur University and is held at the Dr. Kailash Satyarthi Higher Education and Research Center. The programme usually takes three years full time. The latest notices, admission schedule and vacant seat status are on the Ph.D. page.' },
   { tag: 'Accreditation', q: 'Is the college accredited, and which university is it affiliated to?', a: 'Yes. Kumbhalkar College of Social Work is accredited by NAAC with grade A+ (CGPA 3.35, second cycle), valid up to 25 October 2027. It is affiliated to Rashtrasant Tukadoji Maharaj Nagpur University and has run since 1993.' },
-  { tag: 'Location', q: 'Where is the college?', a: 'The college is on Sevagram Road, Opp. Mahila Ashram, Wardha 442001, Maharashtra. The contact page has the map, phone numbers and email addresses.' },
+  { tag: 'Location', q: 'Where is the college?', a: 'The college is at Kakawadi, Sevagram Road, Wardha 442001, Maharashtra. The contact page has the map, phone numbers and email addresses.' },
   { tag: 'After the degree', q: 'What can I do after the BSW or MSW?', a: 'Social work graduates work with NGOs, companies, hospitals, schools and government offices. The Training and Placement Cell supports internships and placements and offers competitive exam guidance for final-year BSW and MSW students.' },
 ] as const;
 

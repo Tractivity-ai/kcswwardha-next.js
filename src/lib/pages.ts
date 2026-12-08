@@ -1224,8 +1224,8 @@ const rawPages: RawPage[] = [
   /* ---------------------------------------------------------------- Contact */
   {
     path: '/contact', title: 'Contact us', group: 'contact',
-    desc: 'Address, phone numbers and email of Kumbhalkar College of Social Work, Sevagram Road, Wardha.',
-    lead: 'We are on Sevagram Road, opposite Mahila Ashram, Wardha.',
+    desc: 'Address, phone numbers and email of Kumbhalkar College of Social Work, Kakawadi, Sevagram Road, Wardha.',
+    lead: 'We are at Kakawadi, Sevagram Road, Wardha.',
     blocks: [{ t: 'contact' }],
   },
 ];
@@ -1241,7 +1241,7 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
     title: 'Privacy policy',
     lead: 'What we collect on this website, why, and the choices you have.',
     blocks: [
-      P('This policy covers the website kcswwardha.in of Kumbhalkar College of Social Work, Sevagram Road, Wardha 442001 (the college). It applies to what you share through the website. It does not cover other sites we link to.'),
+      P('This policy covers the website kcswwardha.in of Kumbhalkar College of Social Work, Kakawadi, Sevagram Road, Wardha 442001 (the college). It applies to what you share through the website. It does not cover other sites we link to.'),
       H('What we collect'),
       P('You can read every page without giving us anything. We collect details only when you choose to send them.'),
       L(
@@ -1280,7 +1280,7 @@ const extras: Record<string, { title: string; blocks: Block[]; lead?: string; de
       ),
       P('Write to kcswwardha@rediffmail.com or info@kcswwardha.in with your name and the mobile number you used. We will reply within 30 days. If you are not satisfied with our reply, you may complain to the Data Protection Board of India under the Digital Personal Data Protection Act, 2023.'),
       H('Who to contact'),
-      P('Privacy requests and complaints are handled by the Principal, Dr. Chandu K. Popatkar, Kumbhalkar College of Social Work, Sevagram Road, Opp. Mahila Ashram, Wardha 442001, Maharashtra. Email: kcswwardha@rediffmail.com. Phone: 94033 39741 or 86058 79792.'),
+      P('Privacy requests and complaints are handled by the Principal, Dr. Chandu K. Popatkar, Kumbhalkar College of Social Work, Kakawadi, Sevagram Road, Wardha 442001, Maharashtra. Email: kcswwardha@rediffmail.com. Phone: 94033 39741 or 86058 79792.'),
       H('Changes to this policy'),
       P('If we change how we handle your details, we will update this page and its date.'),
       TODO('The college\'s legal adviser should read this policy before launch.'),

@@ -44,7 +44,7 @@ const jsonLd = {
     'Social work college in Sevagram, Wardha, offering BSW, MSW and Ph.D. programmes. Accredited by NAAC with grade A+. Affiliated to Rashtrasant Tukadoji Maharaj Nagpur University.',
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'Sevagram Road, Opp. Mahila Ashram',
+    streetAddress: 'Kakawadi, Sevagram Road',
     addressLocality: 'Wardha',
     addressRegion: 'Maharashtra',
     postalCode: '442001',
