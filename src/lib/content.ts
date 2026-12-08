@@ -25,7 +25,7 @@ const navRaw: readonly { label: string; href: string; items: readonly Item[] }[]
     ['How to apply', '/admissions'], ['Apply online', '/admissions/apply'], ['Fee structure', '/admissions#fee-structure'],
     ['Prospectus (PDF)', docs.prospectus.href], ['Admission procedure (PDF)', docs.admissionProcedure.href],
   ] },
-  { label: 'Research', href: '/research/research-centre', items: [
+  { label: 'Research & Consultancy', href: '/research/research-centre', items: [
     ['Dr. Kailash Satyarthi Higher Learning and Research Center', '/research/research-centre'], ['SEVARTH CSR and Social Impact Cell', '/research/sevarth-csr'], ['Publications and projects', '/research/projects-publications'],
   ] },
   { label: 'IQAC', href: '/quality/iqac', items: [
@@ -50,7 +50,7 @@ const menuGroupsRaw = [
   { title: 'About', sub: 'College, leadership, governance', href: '/about' },
   { title: 'Academics', sub: 'Programmes, calendar, faculty, library', href: '/academics' },
   { title: 'Admissions', sub: 'How to apply, fees, prospectus', href: '/admissions' },
-  { title: 'Research', sub: 'Research Center, Ph.D., projects', href: '/research/research-centre' },
+  { title: 'Research & Consultancy', sub: 'Research Center, Ph.D., CSR cell, projects', href: '/research/research-centre' },
   { title: 'Quality', sub: 'IQAC, feedback, NAAC, NIRF, AQAR', href: '/quality/iqac' },
   { title: 'Committees', sub: 'Grievance, anti-ragging, internal complaints', href: '/committees' },
   { title: 'Student Welfare', sub: 'Health, NSS, placement, alumni', href: '/student-life' },
