@@ -33,7 +33,7 @@ export type Block =
 
 export type PhotoKey = 'bsw' | 'msw' | 'tour' | 'gathering' | 'counselling' | 'admissions' | 'bus1' | 'bus2' | 'toilet' | 'cricket' | 'nssTeam' | 'convocation' | 'faculty' | 'mou';
 
-export type GroupId = 'about' | 'academics' | 'admissions' | 'research' | 'quality' | 'committees' | 'student' | 'info' | 'contact';
+export type GroupId = 'about' | 'academics' | 'admissions' | 'research' | 'quality' | 'committees' | 'student' | 'info' | 'other' | 'contact';
 /** Groups of the first build. Pages are still written under these and regrouped by structure.mjs. */
 type RawGroup = 'about' | 'programmes' | 'admissions' | 'campus' | 'quality' | 'notices' | 'contact';
 
@@ -70,7 +70,8 @@ const groupsRaw: Record<GroupId, { label: string; sub: string; href: string }> =
   quality: { label: 'IQAC', sub: 'IQAC, feedback, NAAC, NIRF, AQAR', href: '/quality/iqac' },
   committees: { label: 'Committees', sub: 'Grievance, anti-ragging, internal complaints and more', href: '/committees' },
   student: { label: 'Student Welfare', sub: 'Support cells, NSS, placement, alumni', href: '/student-life' },
-  info: { label: 'RTI and Other', sub: 'Notices, news, gallery, RTI', href: '/information/notices' },
+  info: { label: 'RTI and Media', sub: 'RTI, college magazine, news and events', href: '/information/rti' },
+  other: { label: 'Notices and gallery', sub: 'Notices, circulars, gallery', href: '/information/notices' },
   contact: { label: 'Contact', sub: 'Address, phone, map', href: '/contact' },
 };
 export const groups = Object.fromEntries(Object.entries(groupsRaw).map(([k, g]) => [k, { ...g, label: tc(g.label) }])) as typeof groupsRaw;
