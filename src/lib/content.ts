@@ -32,7 +32,7 @@ const navRaw: readonly { label: string; href: string; items: readonly Item[] }[]
     ['IQAC', '/quality/iqac'], ['Feedback', '/quality/feedback'], ['NAAC', '/quality/naac'], ['NIRF', '/quality/nirf'], ['AQAR', '/quality/aqar'],
   ] },
   { label: 'Committees', href: '/committees', items: [
-    ['All committees', '/committees'], ['Grievance redressal', '/committees#grievance-redressal'], ['Anti-ragging', '/committees#anti-ragging'],
+    ['All committees', '/committees'], ['College Development Committee', '/committees#cdc'], ['Grievance redressal', '/committees#grievance-redressal'], ['Anti-ragging', '/committees#anti-ragging'],
     ['Internal complaints', '/committees#internal-complaints-committee'], ['Counselling', '/committees#counselling-committee'],
   ] },
   { label: 'Student Welfare', href: '/student-life', items: [
