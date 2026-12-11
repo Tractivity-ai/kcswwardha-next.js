@@ -3,9 +3,10 @@
 import { useRef } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { menuGroups } from '@/lib/content';
+import { nav } from '@/lib/content';
 import { T } from '@/lib/i18n';
 import { Arrow, Icon } from './Icon';
+import { SmartLink } from './SmartLink';
 import { site } from '@/lib/site';
 
 const dial = (p: string) => {
@@ -48,15 +49,20 @@ export function MobileMenu() {
           </button>
         </div>
         <nav aria-label="Menu">
-          {menuGroups.map((g) => (
-            <Link key={g.title} href={g.href} onClick={close}>
-              <span className="rt">
-                <span className="serif">{g.title}</span>
-                <small>{g.sub}</small>
-              </span>
-              <Arrow />
-            </Link>
+          {nav.map((n) => (
+            <details className="sheet__grp" key={n.label} name="menu">
+              <summary>
+                <span className="serif">{n.label}</span>
+                <Icon name="down" />
+              </summary>
+              <div className="sheet__sub">
+                {n.items.map(([label, href, sub]) => (
+                  <SmartLink key={label} href={href} className={sub ? 'is-sub' : undefined} onClick={close}>{label}</SmartLink>
+                ))}
+              </div>
+            </details>
           ))}
+          <Link className="sheet__one" href="/contact" onClick={close}><span className="serif">Contact</span><Arrow /></Link>
         </nav>
         <div className="sheet__foot">
           <div className="sheet__contact">
